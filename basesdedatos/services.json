@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-25T13:18:57.475Z",
+  "updated_at": "2026-11-30T18:57:18.195Z",
   "services": [
     {
       "id": "cisterna-agua",
@@ -265,7 +265,7 @@
       "id": "umaps",
       "name": "UMAPS",
       "category": "Agua Potable",
-      "description": "Distribución de Agua Las Uvas Octubre 2026\n\nUvas Parte Baja - 2, 11, 20, 29 de noviembre 3:00pm - 12:00am,\nUvas Lado Derecho - 1, 10, 19, 28 de noviembre 8:00am - 8:00 am\nUvas Parte Alta (Servicio General) - 6, 15, 24 de noviembre (No aparece horario)",
+      "description": "Distribución de Agua Las Uvas Octubre 2026\n\nUvas Parte Baja - 8,17,26 de diciembre 8:00am - 8:00am\nUvas Lado Derecho - 7,16,25 de diciembre 3:00pm - 12:00mn,\nUvas Parte Alta (Servicio General) - 3,12,21,30 de diciembre 8:00am - 8:00am,",
       "phone": "+504 9398-7054",
       "whatsapp": "50493987054",
       "price": "Gratis",
