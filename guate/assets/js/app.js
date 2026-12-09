@@ -56,6 +56,29 @@ function showPhoto(place){
 function closePlace(restoreFocus=false){clearTimeout(hoverTimer);clearTimeout(hideTimer);dialog.hidden=true;backdrop.hidden=true;pinned=false;if(restoreFocus&&lastTrigger)list.querySelector(`[data-id="${CSS.escape(selected)}"]`)?.focus()}
 list.addEventListener('click',e=>{const remove=e.target.closest('[data-remove]');if(remove){removePlace(remove.dataset.remove);return}const button=e.target.closest('[data-id]');if(button){focusPlace(button.dataset.id);openPlace(button.dataset.id,true,button)}});
 $('#restore-places').addEventListener('click',restorePlaces);
+$('#export-data').addEventListener('click',()=>{
+  const data={format:'guatemala-2026-seleccion',version:1,hiddenPlaces:[...removed]};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+  const link=document.createElement('a');link.href=url;link.download='guatemala-2026-seleccion.json';link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+  $('#transfer-status').textContent='Selección exportada. Comparte el archivo para importarlo en otro dispositivo.';
+});
+$('#import-data').addEventListener('change',async e=>{
+  const file=e.target.files?.[0];if(!file)return;
+  try{
+    if(file.size>100000)throw new Error('El archivo es demasiado grande.');
+    const data=JSON.parse(await file.text());
+    if(!data||data.format!=='guatemala-2026-seleccion'||data.version!==1||!Array.isArray(data.hiddenPlaces)||data.hiddenPlaces.some(id=>typeof id!=='string'||!PLACES.some(p=>p.id===id)))throw new Error('El archivo no es una selección válida de esta guía.');
+    removed=new Set(data.hiddenPlaces);saveRemoved();closePlace();selected=null;
+    if(mapInstance)for(const [id,marker] of placeMarkers){
+      if(removed.has(id)&&mapInstance.hasLayer(marker))mapInstance.removeLayer(marker);
+      else if(!removed.has(id)&&!mapInstance.hasLayer(marker))marker.addTo(mapInstance);
+    }
+    render();updateMapStatus();
+    $('#transfer-status').textContent=`Selección importada: ${removed.size} sitios ocultos. Se reemplazó la selección anterior de este navegador.`;
+  }catch(error){$('#transfer-status').textContent=error instanceof SyntaxError?'No se pudo leer el JSON. La selección anterior sigue igual.':error.message+' La selección anterior sigue igual.'}
+  finally{e.target.value=''}
+});
 $('#hidden-list').addEventListener('click',e=>{const button=e.target.closest('[data-restore]');if(button)restorePlace(button.dataset.restore)});
 $('#remove-dialog-place').addEventListener('click',e=>{e.stopPropagation();if(selected){removePlace(selected);$('#restore-places').focus()}});
 list.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse'||pinned)return;const button=e.target.closest('[data-id]');if(!button||button.contains(e.relatedTarget))return;clearTimeout(hoverTimer);clearTimeout(hideTimer);hoverTimer=setTimeout(()=>openPlace(button.dataset.id,false,button),350)});
@@ -112,6 +135,7 @@ function initMap(){
   updateMapStatus();
 }
 initMap();
+
 
 
 
