@@ -1,29 +1,65 @@
 {
-  "updatedAt": "2026-12-10T18:00:00Z",
+  "updatedAt": "2026-12-10T20:27:30+00:00",
   "sourcesSucceeded": 4,
   "items": [
     {
       "id": "dolar",
-      "label": "Dólar BCH",
-      "value": "L 00.0000 compra · L 00.0000 venta",
+      "label": "Dólar ref.",
+      "value": "L 26.8926",
       "date": "2026-12-10",
       "until": "2026-12-17T23:59:59-06:00",
-      "source": "BCH · promedio diario",
-      "url": "https://www.bch.hn/estadisticas-y-publicaciones-economicas/tipo-de-cambio-nominal"
+      "source": "Cambio Catracho · BCH",
+      "url": "https://dolarhn.com/"
     },
     {
       "id": "euro",
-      "label": "Euro ref. BCH/BCE",
-      "value": "L 00.0000",
+      "label": "Euro ref.",
+      "value": "L 29.1919",
       "date": "2026-12-10",
       "until": "2026-12-17T23:59:59-06:00",
-      "source": "BCH · BCE",
-      "url": "https://www.ecb.europa.eu/"
+      "source": "Cambio Catracho · BCH/BCE",
+      "url": "https://dolarhn.com/"
     },
     {
       "id": "super",
       "label": "Súper TGU",
-      "value": "L 00.00/gal",
+      "value": "L 130.64/gal",
+      "date": "2026-12-07",
+      "until": "2026-12-14T05:59:59-06:00",
+      "source": "Zona Maje · SEN",
+      "url": "https://zonamaje.com/precios-combustibles-honduras/"
+    },
+    {
+      "id": "regular",
+      "label": "Regular TGU",
+      "value": "L 116.37/gal",
+      "date": "2026-12-07",
+      "until": "2026-12-14T05:59:59-06:00",
+      "source": "Zona Maje · SEN",
+      "url": "https://zonamaje.com/precios-combustibles-honduras/"
+    },
+    {
+      "id": "diesel",
+      "label": "Diésel TGU",
+      "value": "L 141.66/gal",
+      "date": "2026-12-07",
+      "until": "2026-12-14T05:59:59-06:00",
+      "source": "Zona Maje · SEN",
+      "url": "https://zonamaje.com/precios-combustibles-honduras/"
+    },
+    {
+      "id": "kerosene",
+      "label": "Kerosene TGU",
+      "value": "L 128.27/gal",
+      "date": "2026-12-07",
+      "until": "2026-12-14T05:59:59-06:00",
+      "source": "Zona Maje · SEN",
+      "url": "https://zonamaje.com/precios-combustibles-honduras/"
+    },
+    {
+      "id": "glp",
+      "label": "GLP vehicular TGU",
+      "value": "L 60.89/gal",
       "date": "2026-12-07",
       "until": "2026-12-14T05:59:59-06:00",
       "source": "Zona Maje · SEN",
@@ -32,7 +68,7 @@
     {
       "id": "cafe",
       "label": "Café NY Dic'26",
-      "value": "000.00 ¢US$/lb",
+      "value": "278.75 ¢US$/lb",
       "date": "2026-12-09",
       "until": "2026-12-16T23:59:59-06:00",
       "source": "Cifras Cafeteras · ICE/IHCAFE",
@@ -41,11 +77,11 @@
     {
       "id": "inflacion",
       "label": "Inflación interanual",
-      "value": "0.00%",
+      "value": "6.98%",
       "date": "2026-10-01",
       "until": "2027-01-14T23:59:59-06:00",
       "source": "SECMCA · BCH",
-      "url": "https://www.secmca.org/"
+      "url": "https://www.secmca.org/inflacion-de-honduras-78/"
     }
   ]
 }
