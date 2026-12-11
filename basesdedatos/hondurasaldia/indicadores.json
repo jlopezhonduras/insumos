@@ -1,33 +1,18 @@
 {
-  "updatedAt": "2026-12-10T20:27:30+00:00",
+  "updatedAt": "2026-12-11T15:44:36+00:00",
   "sourcesSucceeded": 4,
   "items": [
     {
-      "id": "dolar",
-      "label": "Dólar ref.",
-      "value": "L 26.8926",
-      "date": "2026-12-10",
-      "until": "2026-12-17T23:59:59-06:00",
-      "source": "Cambio Catracho · BCH",
-      "url": "https://dolarhn.com/"
-    },
-    {
       "id": "euro",
-      "label": "Euro ref.",
-      "value": "L 29.1919",
-      "date": "2026-12-10",
-      "until": "2026-12-17T23:59:59-06:00",
-      "source": "Cambio Catracho · BCH/BCE",
-      "url": "https://dolarhn.com/"
-    },
-    {
-      "id": "super",
-      "label": "Súper TGU",
-      "value": "L 130.64/gal",
-      "date": "2026-12-07",
-      "until": "2026-12-14T05:59:59-06:00",
-      "source": "Zona Maje · SEN",
-      "url": "https://zonamaje.com/precios-combustibles-honduras/"
+      "label": "Euro ref. (compra)",
+      "value": "L 29.0793",
+      "date": "2026-12-11",
+      "until": "2026-12-18T23:59:59-06:00",
+      "source": "Banco Central",
+      "url": "https://bch.hn",
+      "eurUsd": 1.081454,
+      "euroDate": "2026-12-11",
+      "dollarDate": "2026-12-11"
     },
     {
       "id": "regular",
@@ -35,8 +20,10 @@
       "value": "L 116.37/gal",
       "date": "2026-12-07",
       "until": "2026-12-14T05:59:59-06:00",
-      "source": "Zona Maje · SEN",
-      "url": "https://zonamaje.com/precios-combustibles-honduras/"
+      "source": "Secretaría de Energía",
+      "url": "https://sen.hn/",
+      "provider": "Zona Maje",
+      "providerUrl": "https://zonamaje.com/precios-combustibles-honduras/"
     },
     {
       "id": "diesel",
@@ -44,8 +31,10 @@
       "value": "L 141.66/gal",
       "date": "2026-12-07",
       "until": "2026-12-14T05:59:59-06:00",
-      "source": "Zona Maje · SEN",
-      "url": "https://zonamaje.com/precios-combustibles-honduras/"
+      "source": "Secretaría de Energía",
+      "url": "https://sen.hn/",
+      "provider": "Zona Maje",
+      "providerUrl": "https://zonamaje.com/precios-combustibles-honduras/"
     },
     {
       "id": "kerosene",
@@ -53,8 +42,10 @@
       "value": "L 128.27/gal",
       "date": "2026-12-07",
       "until": "2026-12-14T05:59:59-06:00",
-      "source": "Zona Maje · SEN",
-      "url": "https://zonamaje.com/precios-combustibles-honduras/"
+      "source": "Secretaría de Energía",
+      "url": "https://sen.hn/",
+      "provider": "Zona Maje",
+      "providerUrl": "https://zonamaje.com/precios-combustibles-honduras/"
     },
     {
       "id": "glp",
@@ -62,26 +53,42 @@
       "value": "L 60.89/gal",
       "date": "2026-12-07",
       "until": "2026-12-14T05:59:59-06:00",
-      "source": "Zona Maje · SEN",
-      "url": "https://zonamaje.com/precios-combustibles-honduras/"
-    },
-    {
-      "id": "cafe",
-      "label": "Café NY Dic'26",
-      "value": "278.75 ¢US$/lb",
-      "date": "2026-12-09",
-      "until": "2026-12-16T23:59:59-06:00",
-      "source": "Cifras Cafeteras · ICE/IHCAFE",
-      "url": "https://thenexuscoffee.github.io/cifrascafeteras/"
+      "source": "Secretaría de Energía",
+      "url": "https://sen.hn/",
+      "provider": "Zona Maje",
+      "providerUrl": "https://zonamaje.com/precios-combustibles-honduras/"
     },
     {
       "id": "inflacion",
       "label": "Inflación interanual",
-      "value": "6.98%",
-      "date": "2026-10-01",
-      "until": "2027-01-14T23:59:59-06:00",
-      "source": "SECMCA · BCH",
-      "url": "https://www.secmca.org/inflacion-de-honduras-78/"
+      "value": "6.61%",
+      "date": "2026-11-01",
+      "until": "2027-02-13T23:59:59-06:00",
+      "source": "BCH",
+      "url": "https://bch.hn/",
+      "documentUrl": "https://www.bch.hn/estadisticos/GIE/LIBIPC/Cuadros%20%C3%8Dndice%20de%20Precios%20al%20Consumidor%20Noviembre%202026.xlsx?download=1"
+    },
+    {
+      "id": "dolar",
+      "label": "Dólar BCH",
+      "value": "L 26.8891 compra · L 27.0235 venta",
+      "date": "2026-12-11",
+      "until": "2026-12-18T23:59:59-06:00",
+      "source": "Banco Central",
+      "url": "https://bch.hn",
+      "buy": 26.8891,
+      "sell": 27.0235
+    },
+    {
+      "id": "super",
+      "label": "Súper TGU",
+      "value": "L 130.64/gal",
+      "date": "2026-12-07",
+      "until": "2026-12-14T05:59:59-06:00",
+      "source": "Secretaría de Energía",
+      "url": "https://sen.hn/",
+      "provider": "Zona Maje",
+      "providerUrl": "https://zonamaje.com/precios-combustibles-honduras/"
     }
   ]
 }
