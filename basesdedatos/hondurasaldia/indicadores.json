@@ -17,7 +17,7 @@
     {
       "id": "regular",
       "label": "Regular TGU",
-      "value": "L 116.37/gal",
+      "value": "L 115.30/gal",
       "date": "2026-12-07",
       "until": "2026-12-14T05:59:59-06:00",
       "source": "Secretaría de Energía",
@@ -28,7 +28,7 @@
     {
       "id": "diesel",
       "label": "Diésel TGU",
-      "value": "L 141.66/gal",
+      "value": "L 135.09/gal",
       "date": "2026-12-07",
       "until": "2026-12-14T05:59:59-06:00",
       "source": "Secretaría de Energía",
@@ -39,7 +39,7 @@
     {
       "id": "kerosene",
       "label": "Kerosene TGU",
-      "value": "L 128.27/gal",
+      "value": "L 120.53/gal",
       "date": "2026-12-07",
       "until": "2026-12-14T05:59:59-06:00",
       "source": "Secretaría de Energía",
@@ -50,7 +50,7 @@
     {
       "id": "glp",
       "label": "GLP vehicular TGU",
-      "value": "L 60.89/gal",
+      "value": "L 249.62/gal",
       "date": "2026-12-07",
       "until": "2026-12-14T05:59:59-06:00",
       "source": "Secretaría de Energía",
@@ -82,7 +82,7 @@
     {
       "id": "super",
       "label": "Súper TGU",
-      "value": "L 130.64/gal",
+      "value": "L 129.32/gal",
       "date": "2026-12-07",
       "until": "2026-12-14T05:59:59-06:00",
       "source": "Secretaría de Energía",
