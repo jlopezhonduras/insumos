@@ -1,62 +1,54 @@
 {
-  "updatedAt": "2026-12-16T19:47:53+00:00",
+  "updatedAt": "2026-12-17T14:10:35+00:00",
   "sourcesSucceeded": 4,
   "items": [
     {
       "id": "euro",
       "label": "Euro ref. (compra)",
-      "value": "L 28.7785",
-      "date": "2026-12-16",
-      "until": "2026-12-23T23:59:59-06:00",
+      "value": "L 28.8003",
+      "date": "2026-12-17",
+      "until": "2026-12-24T23:59:59-06:00",
       "source": "Banco Central",
       "url": "https://bch.hn",
-      "eurUsd": 1.070362,
-      "euroDate": "2026-12-16",
-      "dollarDate": "2026-12-16"
+      "eurUsd": 1.071405,
+      "euroDate": "2026-12-17",
+      "dollarDate": "2026-12-17"
     },
     {
       "id": "regular",
       "label": "Regular TGU",
       "value": "L 116.37/gal",
-      "date": "2026-12-07",
-      "until": "2026-12-14T05:59:59-06:00",
+      "date": "2026-12-14",
+      "until": "2026-12-20T05:59:59-06:00",
       "source": "Secretaría de Energía",
-      "url": "https://sen.hn/",
-      "provider": "Zona Maje",
-      "providerUrl": "https://zonamaje.com/precios-combustibles-honduras/"
+      "url": "https://sen.hn/"
     },
     {
       "id": "diesel",
       "label": "Diésel TGU",
       "value": "L 141.66/gal",
-      "date": "2026-12-07",
-      "until": "2026-12-14T05:59:59-06:00",
+      "date": "2026-12-14",
+      "until": "2026-12-20T05:59:59-06:00",
       "source": "Secretaría de Energía",
-      "url": "https://sen.hn/",
-      "provider": "Zona Maje",
-      "providerUrl": "https://zonamaje.com/precios-combustibles-honduras/"
+      "url": "https://sen.hn/"
     },
     {
       "id": "kerosene",
       "label": "Kerosene TGU",
       "value": "L 128.27/gal",
-      "date": "2026-12-07",
-      "until": "2026-12-14T05:59:59-06:00",
+      "date": "2026-12-14",
+      "until": "2026-12-20T05:59:59-06:00",
       "source": "Secretaría de Energía",
-      "url": "https://sen.hn/",
-      "provider": "Zona Maje",
-      "providerUrl": "https://zonamaje.com/precios-combustibles-honduras/"
+      "url": "https://sen.hn/"
     },
     {
       "id": "glp",
       "label": "GLP vehicular TGU",
       "value": "L 60.89/gal",
-      "date": "2026-12-07",
-      "until": "2026-12-14T05:59:59-06:00",
+      "date": "2026-12-14",
+      "until": "2026-12-20T05:59:59-06:00",
       "source": "Secretaría de Energía",
-      "url": "https://sen.hn/",
-      "provider": "Zona Maje",
-      "providerUrl": "https://zonamaje.com/precios-combustibles-honduras/"
+      "url": "https://sen.hn/"
     },
     {
       "id": "inflacion",
@@ -71,24 +63,22 @@
     {
       "id": "dolar",
       "label": "Dólar BCH",
-      "value": "L 26.8867 compra · L 27.0211 venta",
-      "date": "2026-12-16",
-      "until": "2026-12-23T23:59:59-06:00",
+      "value": "L 26.8809 compra · L 27.0153 venta",
+      "date": "2026-12-17",
+      "until": "2026-12-24T23:59:59-06:00",
       "source": "Banco Central",
       "url": "https://bch.hn",
-      "buy": 26.8867,
-      "sell": 27.0211
+      "buy": 26.8809,
+      "sell": 27.0153
     },
     {
       "id": "super",
       "label": "Súper TGU",
       "value": "L 130.64/gal",
-      "date": "2026-12-07",
-      "until": "2026-12-14T05:59:59-06:00",
+      "date": "2026-12-14",
+      "until": "2026-12-20T05:59:59-06:00",
       "source": "Secretaría de Energía",
-      "url": "https://sen.hn/",
-      "provider": "Zona Maje",
-      "providerUrl": "https://zonamaje.com/precios-combustibles-honduras/"
+      "url": "https://sen.hn/"
     }
   ]
 }
