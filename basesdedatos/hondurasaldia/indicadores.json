@@ -1,14 +1,14 @@
 {
-    "updatedAt": "2026-12-18T05:59:08+00:00",
+    "updatedAt": "2026-12-18T11:57:17+00:00",
     "sourcesSucceeded": 4,
     "items": [
         {
             "id": "euro",
             "label": "Euro ref. BCH/BCE",
-            "value": "L 28.7921",
+            "value": "L 28.7868",
             "date": "2026-12-17",
             "until": "2026-12-24T23:59:59-06:00",
-            "source": "BCH 2026-12-17 · BCE 2026-12-17",
+            "source": "BCH 2026-12-18 · BCE 2026-12-17",
             "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
         },
         {
@@ -61,13 +61,13 @@
         {
             "id": "dolar",
             "label": "Dólar BCH",
-            "value": "L 26.8809 compra · L 27.0153 venta",
-            "date": "2026-12-17",
-            "until": "2026-12-24T23:59:59-06:00",
+            "value": "L 26.8759 compra · L 27.0103 venta",
+            "date": "2026-12-18",
+            "until": "2026-12-25T23:59:59-06:00",
             "source": "BCH · promedio diario",
             "url": "https://www.bch.hn/estadisticas-y-publicaciones-economicas/tipo-de-cambio-nominal",
-            "buy": 26.8809,
-            "sell": 27.0153
+            "buy": 26.8759,
+            "sell": 27.0103
         },
         {
             "id": "super",
