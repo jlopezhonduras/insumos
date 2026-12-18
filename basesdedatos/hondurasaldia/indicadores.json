@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-17T14:10:35+00:00",
+  "updatedAt": "2026-12-18T15:33:24+00:00",
   "sourcesSucceeded": 4,
   "items": [
     {
       "id": "euro",
       "label": "Euro ref. (compra)",
-      "value": "L 28.8003",
-      "date": "2026-12-17",
-      "until": "2026-12-24T23:59:59-06:00",
+      "value": "L 28.7850",
+      "date": "2026-12-18",
+      "until": "2026-12-25T23:59:59-06:00",
       "source": "Banco Central",
       "url": "https://bch.hn",
-      "eurUsd": 1.071405,
-      "euroDate": "2026-12-17",
-      "dollarDate": "2026-12-17"
+      "eurUsd": 1.071035,
+      "euroDate": "2026-12-18",
+      "dollarDate": "2026-12-18"
     },
     {
       "id": "regular",
@@ -63,13 +63,13 @@
     {
       "id": "dolar",
       "label": "Dólar BCH",
-      "value": "L 26.8809 compra · L 27.0153 venta",
-      "date": "2026-12-17",
-      "until": "2026-12-24T23:59:59-06:00",
+      "value": "L 26.8759 compra · L 27.0103 venta",
+      "date": "2026-12-18",
+      "until": "2026-12-25T23:59:59-06:00",
       "source": "Banco Central",
       "url": "https://bch.hn",
-      "buy": 26.8809,
-      "sell": 27.0153
+      "buy": 26.8759,
+      "sell": 27.0103
     },
     {
       "id": "super",
