@@ -1,14 +1,14 @@
 {
-    "updatedAt": "2026-12-18T11:57:17+00:00",
+    "updatedAt": "2026-12-18T17:55:23+00:00",
     "sourcesSucceeded": 4,
     "items": [
         {
             "id": "euro",
             "label": "Euro ref. BCH/BCE",
-            "value": "L 28.7868",
-            "date": "2026-12-17",
-            "until": "2026-12-24T23:59:59-06:00",
-            "source": "BCH 2026-12-18 · BCE 2026-12-17",
+            "value": "L 28.7680",
+            "date": "2026-12-18",
+            "until": "2026-12-25T23:59:59-06:00",
+            "source": "BCH 2026-12-18 · BCE 2026-12-18",
             "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
         },
         {
