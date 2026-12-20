@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-20T11:16:47+00:00",
+    "updatedAt": "2026-12-20T13:00:32+00:00",
     "sourcesSucceeded": 4,
     "items": [
         {
@@ -14,38 +14,38 @@
         {
             "id": "regular",
             "label": "Regular TGU",
-            "value": "L 116.37/gal",
+            "value": "L 115.30/gal",
             "date": "2026-12-14",
-            "until": "2026-12-20T05:59:59-06:00",
-            "source": "Secretaría de Energía",
-            "url": "https://sen.hn/"
+            "until": "2026-12-21T05:59:59-06:00",
+            "source": "Secretaría de Energía (SEN)",
+            "url": "https://sen.hn/wp-content/uploads/2026/12/Precios-de-los-Combustibles-11-de-diciembre-web-scaled.jpg"
         },
         {
             "id": "diesel",
             "label": "Diésel TGU",
-            "value": "L 141.66/gal",
+            "value": "L 135.09/gal",
             "date": "2026-12-14",
-            "until": "2026-12-20T05:59:59-06:00",
-            "source": "Secretaría de Energía",
-            "url": "https://sen.hn/"
+            "until": "2026-12-21T05:59:59-06:00",
+            "source": "Secretaría de Energía (SEN)",
+            "url": "https://sen.hn/wp-content/uploads/2026/12/Precios-de-los-Combustibles-11-de-diciembre-web-scaled.jpg"
         },
         {
             "id": "kerosene",
             "label": "Kerosene TGU",
-            "value": "L 128.27/gal",
+            "value": "L 120.53/gal",
             "date": "2026-12-14",
-            "until": "2026-12-20T05:59:59-06:00",
-            "source": "Secretaría de Energía",
-            "url": "https://sen.hn/"
+            "until": "2026-12-21T05:59:59-06:00",
+            "source": "Secretaría de Energía (SEN)",
+            "url": "https://sen.hn/wp-content/uploads/2026/12/Precios-de-los-Combustibles-11-de-diciembre-web-scaled.jpg"
         },
         {
             "id": "glp",
             "label": "GLP vehicular TGU",
-            "value": "L 60.89/gal",
+            "value": "L 59.35/gal",
             "date": "2026-12-14",
-            "until": "2026-12-20T05:59:59-06:00",
-            "source": "Secretaría de Energía",
-            "url": "https://sen.hn/"
+            "until": "2026-12-21T05:59:59-06:00",
+            "source": "Secretaría de Energía (SEN)",
+            "url": "https://sen.hn/wp-content/uploads/2026/12/Precios-de-los-Combustibles-11-de-diciembre-web-scaled.jpg"
         },
         {
             "id": "inflacion",
@@ -72,11 +72,11 @@
         {
             "id": "super",
             "label": "Súper TGU",
-            "value": "L 130.64/gal",
+            "value": "L 129.32/gal",
             "date": "2026-12-14",
-            "until": "2026-12-20T05:59:59-06:00",
-            "source": "Secretaría de Energía",
-            "url": "https://sen.hn/"
+            "until": "2026-12-21T05:59:59-06:00",
+            "source": "Secretaría de Energía (SEN)",
+            "url": "https://sen.hn/wp-content/uploads/2026/12/Precios-de-los-Combustibles-11-de-diciembre-web-scaled.jpg"
         }
     ]
 }
