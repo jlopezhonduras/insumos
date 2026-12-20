@@ -4,7 +4,7 @@
     "items": [
         {
             "id": "euro",
-            "label": "Euro ref. BCH/BCE",
+            "label": "Euro de referencia",
             "value": "L 28.7680",
             "date": "2026-12-18",
             "until": "2026-12-25T23:59:59-06:00",
