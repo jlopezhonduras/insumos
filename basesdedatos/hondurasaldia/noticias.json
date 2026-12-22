@@ -1,10 +1,100 @@
 {
-    "updatedAt": "2026-12-22T12:23:53Z",
+    "updatedAt": "2026-12-22T13:05:18Z",
     "articles": [
+        {
+            "id": "f5adb314cbd204c7466e5842",
+            "title": "Estrella Roja reinicia los trabajos con miras al Clausura",
+            "summary": "",
+            "source": "Diario La Tribuna",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXdJUndhUzdWMVBaN3l2NHdrREdlWEo3a3l3ak5laVdQVzJNa0ZLbHBSTkYwdnBSeUlqRmZjcU5KQTl0NGpCazBnQmViN25LaUZrZktuMG95bjc1cTJSLTFNLTlhLVVFLUh1QlN1dzlGamxNRVNNeFM1Tk5nZi1qQnZfWmVRM1BrVjdoYk1wSU5zZjg?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-22T13:00:17Z"
+        },
+        {
+            "id": "fb7ae0312fd79f5cd981f170",
+            "title": "¡Violencia no da tregua! Muere en el hospital tras ser tiroteado en Olanchito",
+            "summary": "Walter Paz fue atacado a balazos cerca del puente que comunica Olanchito con la comunidad de Agalteca, en Yoro. Murió en el hospital.",
+            "source": "HCH",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OS3lMQzBtNTRuTF9iVnFKcmlYTlBfYWZTNVhxQ3hZQ3ZjNzlSX1ZLTTFfX2F1aTBoT1RoYU5LbXpSR1huZ3lFMThJNTlWV2NqdEFPQk95U3QyWjVWbnc?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-22T12:57:19Z"
+        },
+        {
+            "id": "7f92221b75f69496721b98e4",
+            "title": "¡Brutal! A machetazos matan a empleado de ferretería en San Juan, Intibucá",
+            "summary": "Félix Rafael Gómez Méndez, de 54 años, fue asesinado con múltiples heridas de machete en el sector de El Zarzal, municipio de San Juan, Intibucá.",
+            "source": "HCH",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pSHpuMUZ1dVZILTZXdC1PbjZhS0RFWFYyby1wRlpVSTRVRDZSS19zb2hBX2hVbDZhQ2JKcG5RbnR2XzNIRUFSVzV2anRETmR1VnNvQzF5NGV0OUpvRVVRQ3NR?oc=5",
+            "category": "Sucesos",
+            "publishedAt": "2026-12-22T12:52:18Z"
+        },
+        {
+            "id": "44d806e296e5aac53a67a211",
+            "title": "Amplían hasta el 30 de junio de 2027 la emergencia por sequía a causa de «El Niño»",
+            "summary": "",
+            "source": "Diario La Tribuna",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYzg3WEhUMEUzb2owMEhRNUt6cDRXNkQ3MFRneTVVUVRYSUZBRDllMm5CZnJtTEg3TlplX2JTaDU3M2E4UHJVYWR4QjRZdnViN2d5c1RPaWNzSS1Oem5DaWJlR2ljNUM3OVctSnR5cmJIaDZBOG9TMU1yUng0VGdOMXE4MHFQTEJ3ZmFLSFp2VE9HS2JWRHpvSjRGZkRZbER1aUVGV0dzX0FTZ3pUbG0wRWxCX1lYZkdC?oc=5",
+            "category": "Tiempo",
+            "publishedAt": "2026-12-22T12:50:05Z"
+        },
+        {
+            "id": "d19921f5b8d8efc3129af5af",
+            "title": "Consejo de Secretarios de Estado amplía emergencia por sequía hasta junio de 2027",
+            "summary": "Radio América – El Consejo de Secretarios de Estado aprobó la ampliación de la emergencia por sequía en Honduras hasta el 30 de junio de 2027, mediante el decreto ejecutivo PCM-022-2026. La medida comprende aproximadamente 75 municipios…",
+            "source": "Radio America",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdTlLczVuTmRPNi1RckxPRWJETElaSVVIckdoSXdxZDdwN0dTSFB2V1JrNll4X3NNSlpSS1A4VWdTMGRmT0FFRHZnUy1WYmlMZDdRMjJEdUxha1YzZjd1VXNIQW9pU2ZpUm1YdDhJSkhKTDlKVU9GY21qR0g5TGNmX2NjaG4xWkd5bk9UVGV6OThncFdjTGZvR0QxZHYwTnY1dEJOaXVqRFQzbldrZlBV?oc=5",
+            "category": "Tiempo",
+            "publishedAt": "2026-12-22T12:48:58Z"
+        },
+        {
+            "id": "e135f1445fa7a7a9b1ab1ffb",
+            "title": "China rompe récord con más de 200,000 millones de paquetes enviados en 2026",
+            "summary": "",
+            "source": "ElHeraldo.hn",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHlaMC1BSk9OUjJEZzRLeFBhYV9VR0l3UllOdXQzdFlpcC1tc0NZYU1tOUpzY09Jb1ZZa3dhMUVhSVBPbUllamNHZXE5M2xfbF9HWmpaR2taOU5wbURtQThyNEg1SkIybE9oMFNLam9EMV9mUk5wRFFJN0tDSThPZWxoOTQ4ZG92U3hoc3k0QXJySGtoUU1ZRDB5c2RldkNRZUdKTDB5bDV2Wkxy?oc=5",
+            "category": "Internacionales",
+            "publishedAt": "2026-12-22T12:34:45Z"
+        },
+        {
+            "id": "13b4635c91c723b7e6b8422e",
+            "title": "Amor propio: un amor para siempre",
+            "summary": "La mayor conquista de nuestra existencia quizás no sea conseguir que alguien nos ame, sino aprender a amarnos nosotros mismos.- ¿Cuántos años de nuestra vida...",
+            "source": "Criterio.hn",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45UEVIbFNKN3c4XzhjY0lpRkxiZDd5a3FReGo4ei10bU1yLWRsbmR3XzY0eXMxOFBuYldscGs1M3NMdnprelVOd2JuUUZNeTk5Y0RKS1h1bWFwRGlmbG1Vb0twVQ?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-22T12:32:00Z"
+        },
+        {
+            "id": "467b0a369fc8d5d2ff1720c0",
+            "title": "Se mantienen las condiciones secas con lluvias aisladas en el oriente",
+            "summary": "",
+            "source": "Diario La Tribuna",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHRpdTlNVG9YTjdYRlVnckFPclZOYnp4RGxOdWJUQjRRcktmODFNU3BuU0JMNm42YXE5TnU5ZzVNaHJoMzZWcmZrODkzb1RxLW9GS25QaHNQYm1selhWcUtiekZHODdYeU9heHZ5dEJjVGVldloxcmwzRmFTZnJ0SUtBSnB3VDMwTDZOTHZxRDBqRXdUbHd5WXRacTR0azJlWkt0azZKZlZZQQ?oc=5",
+            "category": "Tiempo",
+            "publishedAt": "2026-12-22T12:30:09Z"
+        },
+        {
+            "id": "41549629c3a145a15cc899dc",
+            "title": "Merz teme que Putin use la tregua navideña para reagruparse y golpear Ucrania",
+            "summary": "",
+            "source": "www.laprensa.hn",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGtmd2lncFpQNzhLY3hmUjFoeWhudW9kaDJFX2JJMlpGWjY1NHhTN2pTSjUwWHBoR1F0cnFRR0R0Tl9Tai1JRGRvVEhERHRHaGMtb01fSzFRcXhOTzRKcFpwSWpXWmUwRDNpYkhpWmhzUjNCcTYtU2VENWZnNEh0RFBKVXRUVzk1X0FsYXpSdEdkbUg4M3U1OFhBNmlGTUtRLU53?oc=5",
+            "category": "Internacionales",
+            "publishedAt": "2026-12-22T12:25:57Z"
+        },
+        {
+            "id": "2079d63fe5f33874ef01d5b4",
+            "title": "México impone cien años de suspensión",
+            "summary": "",
+            "source": "Diario La Tribuna",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hSnlwR0RtMzVFbDQybmpEbHhjY2R6NjhGTU5lV1ZwN0hRUmJhajN5Mnh5d0xYMW9vS09IQ2M3MC1YcjgzaV9ILXVPcWhETzI4bnFtdVVzVkxmV2trdW5qMHlxQUpaWUtTTG9QZW9jR1lla2NwdTdHbU9zTk5XVFE?oc=5",
+            "category": "Internacionales",
+            "publishedAt": "2026-12-22T12:20:42Z"
+        },
         {
             "id": "58119f391323414425a22363",
             "title": "¡Se prolonga la crisis! Gobierno extiende emergencia por sequía y alcanza a 75 municipios",
-            "summary": "",
+            "summary": "El Gobierno extendió por seis meses más la emergencia nacional por sequía, que inicialmente vencía el próximo 31 de diciembre. La medida comprende aproximadamente 75 municipios del país.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lV0xMWEZBS0w2a1BMcmFKX0h5ZWNKTUQwc0VVZnVzc1VrRU52WHY1cWZFbDVKOS1najJ1cWg0N3FtNy1BMmZER3pTcFBnb2NmS2ZGQmh1aWRtWWdkRzNfc21tWQ?oc=5",
             "category": "Tiempo",
@@ -13,7 +103,7 @@
         {
             "id": "6740ff8a1d162e22b8f7dc93",
             "title": "¡Fatal cruce en La Era! Mujer muere atropellada en el Anillo Periférico",
-            "summary": "",
+            "summary": "Laura Jacinta Medina, de 78 años y originaria de Manto, Olancho, murió atropellada por un busito cuando intentaba cruzar el Anillo Periférico en Tegucigalpa.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbENIRHpTRU50UFJ3Tk1oUFFVdzJBVGVDNzJZeFNCTWh5QmwyYmVxYlp0T3dGMjNNWW9ieEZXSmp4RjNxYUNuRWRmZzZ0Yll0d2Q3Xy1ROGtXRmdGWlptczViUjFjRGFibjJCcmlMd051eFZRdy1nbGJFM09yM2NLdXM2TV9vbFpFQ3ZSR0Fn?oc=5",
             "category": "Sucesos",
@@ -65,6 +155,15 @@
             "publishedAt": "2026-12-22T10:15:15Z"
         },
         {
+            "id": "2da6217b59dacd6341413dd7",
+            "title": "Desde el Muro 863",
+            "summary": "",
+            "source": "Diario Tiempo de Honduras",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BMHZiandHZ3g3R2E1N21ZMlhQS0FLeFVpdlFwdnpiX3Z6RjFNeDBfSzE1TWlINkp3bXUyQlpyd1I1YzNEU1ZXdHdSc2xlV21ldDIzc2FhWlZlOU1xMVdPT29UNklaWE1VYUN0Z2xn?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-22T10:03:24Z"
+        },
+        {
             "id": "8d5b9b5ef94c3b68a907810a",
             "title": "“Cosas Sencillas” (Video) Editorial",
             "summary": "",
@@ -89,6 +188,15 @@
             "source": "Televicentro",
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMnVZZTRkbEtEMEEtRWpoY3o4czRyaEJsRXBWRFA2aTA2alpMMHhvSjF2YkNDaTNzZ1d5YUVRUndDRjJQSEctVEhjNjZaWG5CYy1KUk50VG8xNGMwYWtEN1FyTzdWNGhuVzVZTjZTOTdSOTlnTG5aZjMyYWNyZm9ocV9ZbVlXWXFCRFRN?oc=5",
             "category": "Nacionales",
+            "publishedAt": "2026-12-22T08:21:35Z"
+        },
+        {
+            "id": "33d40129515475a1fd764548",
+            "title": "¿Dónde hará más calor en Honduras este lunes? Así estará el clima",
+            "summary": "",
+            "source": "Televicentro",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXBUb0hESzY5Z2V0LTRSUmVCMkRCbm1FV01PVGZlek5Kd2RBZkFhZEFWUkJHa1BsaUdnS1V2YXY1NzUyMVNjbFJtRHpYaGx1YjlBNU4xX0V4WHQxbmozT1BJb3ZKZE50SHlpa2p3cGNJdVpiYUU4MlBGYTk2aTZiSWpseU5kcmI3bXVsT04xeHFzNFdDZnRQMnFhM2NGRnJCcDBEbDdn?oc=5",
+            "category": "Tiempo",
             "publishedAt": "2026-12-22T08:21:35Z"
         },
         {
@@ -143,7 +251,7 @@
             "source": "www.laprensa.hn",
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1NuQURNMEc4eHJkVFFmYTdFQWRwdHNST0VQdDQ5NHNKNnFEQl9SVXVIbXpKdmNIQkhXYmF3UnFiZkYyYlZtSkw2R1VNTzVNUlJ1VTBRcVBWTHNEUDJMQXpzWXZJdENoa0FLeldkTlFmSm90NGUxdi1wYUZ2dE9ObXpYTnp0Qk9oVHM1ZnBFYU5MaTNBN2cxajl3?oc=5",
             "category": "Nacionales",
-            "publishedAt": "2026-12-22T06:59:12Z"
+            "publishedAt": "2026-12-22T06:58:00Z"
         },
         {
             "id": "c8d16553436c02689ced1161",
@@ -245,6 +353,15 @@
             "publishedAt": "2026-12-22T06:00:38Z"
         },
         {
+            "id": "49af72ae8f0921e164c4ef28",
+            "title": "No queme su dinero",
+            "summary": "",
+            "source": "ElHeraldo.hn",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FV2JoamlsOW9STVdLMmlhT0hKR3JFVGVrYkZHMFFvdXg5SjY4d3QzTUFPRU11QTR5X2pkdl93RTF6c0xDMzJQcGVTY3N3OVlNQ3hVZm5RZWlFd1RmdGYyNVE1LTFEQWZFQUxoZkxMU0tEV3lCM3Y2OWl3N3o?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-22T06:00:38Z"
+        },
+        {
             "id": "2a24d335dd16c52c2d42a727",
             "title": "Los Villanos: “Los Pelones”",
             "summary": "",
@@ -268,15 +385,6 @@
             "summary": "",
             "source": "ElHeraldo.hn",
             "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VY1U4ZENYUWUxZm05aERRQ19CSmJ1RUhTMmk4MjNnMzFxWHo3RExQdktvOUNKbmQyTmNhNFhyYkRYWTIxZHJWVE1Sd3h1WVMzbnFrSmYwUDNQc3ZwVFFWSVlQQzJRbW5Tc1F4NktOTVRKYms?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-22T06:00:00Z"
-        },
-        {
-            "id": "49af72ae8f0921e164c4ef28",
-            "title": "No queme su dinero",
-            "summary": "",
-            "source": "ElHeraldo.hn",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FV2JoamlsOW9STVdLMmlhT0hKR3JFVGVrYkZHMFFvdXg5SjY4d3QzTUFPRU11QTR5X2pkdl93RTF6c0xDMzJQcGVTY3N3OVlNQ3hVZm5RZWlFd1RmdGYyNVE1LTFEQWZFQUxoZkxMU0tEV3lCM3Y2OWl3N3o?oc=5",
             "category": "Nacionales",
             "publishedAt": "2026-12-22T06:00:00Z"
         },
@@ -355,7 +463,7 @@
         {
             "id": "1a69191fc3dae560796d71e0",
             "title": "Cuba agradece a Sheinbaum su rechazo a una intervención de EE.UU.",
-            "summary": "",
+            "summary": "El Gobierno cubano agradeció a la presidenta de México, Claudia Sheinbaum, por expresar su solidaridad con la isla y rechazar una posible intervención militar estadounidense.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkaWxwYnNDZEtKNENNMXp3ZWU0ZnVFSGNrWUdoZ3F2TE9XanhfT3hJLUFHdHRxSXpXSTBpTTd4SUw5TkRWZUI1NEtwSk1PM3JwSW5XNndGc0JZLW9vdy1NNG0wcm1RcDJIN2M1LXNBT3ozbmxKakE?oc=5",
             "category": "Internacionales",
@@ -427,10 +535,10 @@
         {
             "id": "10a04c9d663473a5951a8dec",
             "title": "EE. UU. reconoce ataque con dron en Irak que dejó varios muertos",
-            "summary": "",
+            "summary": "Un funcionario estadounidense confirmó la participación de su país en un ataque contra un vehículo en el sur de Irak. Los reportes sobre el número de víctimas son distintos y señalan que entre los fallecidos habría ciudadanos iraníes.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzblo0U0tMd0ViRXkxb0FWbGpSMVM3T2FjR1doNXlvMVFPODF1andMbk5RNDFvckZacU9TaGhqUWNST1lWUkpfQlpVb1luRkROMWlmYXpkc0J3TDB4YWdsTg?oc=5",
-            "category": "Internacionales",
+            "category": "Sucesos",
             "publishedAt": "2026-12-22T04:04:45Z"
         },
         {
@@ -472,10 +580,10 @@
         {
             "id": "13aeb9196feaaaec91797c1a",
             "title": "Migrante mexicano muere bajo custodia de ICE en Tennessee",
-            "summary": "",
+            "summary": "Un mexicano de 37 años falleció en un hospital de Tennessee, Estados Unidos, después de permanecer detenido por el Servicio de Inmigración y Control de Aduanas (ICE).",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mRFVWQnppMm4xRWVBSllCbC1OSGYzOFpCN19CUzNOREthMHhkTlc3dnFYajVIZlNVaUJjVW9mc3UyYlM4MWxYUktOM1lMWE9DZVk4MEFmTHlqdHUzVXVNczFTRjF0clRDQWJYLWdhRQ?oc=5",
-            "category": "Nacionales",
+            "category": "Sucesos",
             "publishedAt": "2026-12-22T03:55:58Z"
         },
         {
@@ -490,7 +598,7 @@
         {
             "id": "58cd8bde176ecd4cee4d72a6",
             "title": "Fatal accidente cobra la vida de un hombre conocido como “Yuyo” en El Progreso",
-            "summary": "",
+            "summary": "Un hombre perdió la vida en un accidente vial registrado en El Progreso, Yoro, en un hecho que vuelve a enlutar a una familia hondureña.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDhCVU8yNDdtMmhubzlRWk53OTRyQjZuSGdCMFd5cGx4UmJMamFPN2NYcTI3eTdxRmw0aU8tQ291cXhMTzFvTmtvVFd0OWlQaU1nS0JidW5zaDZtTWtVWEJZdnF1N09QNkN6Z1VUeFFLWDQ3NHA5WVhxX3NNS3NzM3l5NDBiMmx1b252WUhoYVFleXpWLTZR?oc=5",
             "category": "Sucesos",
@@ -508,7 +616,7 @@
         {
             "id": "67ddcc7052990a14c4b1a2d3",
             "title": "Virus MERS reaparece en China con tres casos y una muerte",
-            "summary": "",
+            "summary": "China notificó a la Organización Mundial de la Salud (OMS) tres casos confirmados del síndrome respiratorio de Oriente Medio (MERS-CoV), uno de ellos mortal.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZNFVqNWNqdEtUd1RkQi1ueUxzVkp5ZzNKVGNxWmRBSFppX3lGYWY3bkhySU5JeWUwcUtfT1BGTVg0NkRlbk9CekRuV3BsUGN4UjU2X0FWQ193eU9WSWZKVWNR?oc=5",
             "category": "Internacionales",
@@ -551,15 +659,6 @@
             "publishedAt": "2026-12-22T03:24:03Z"
         },
         {
-            "id": "0eab3be59a906a71fdf2064b",
-            "title": "Juristas exigen garantizar el debido proceso en propuesta de juicios expeditos",
-            "summary": "",
-            "source": "ElHeraldo.hn",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3VockppR0c4MW1wemEzQWNkVVZqWXlGMEsxQm9QcWJUU19PeGs3cVF4elBndEFBQ0xXWkJreXBKQjN6XzVXUzNVdVJEemEtRlVQTTBfVUhsem9iSXZxYUlCSWJBa2ZSVHVQNkVtQzJfWFRUVl9qcmthUV8tQzBPX2R6SXVTTjhYMmEyZGw2bm80WkpVaGh1YzJLT21ibFVXcXRwVW1ZeHh3VmJTQjU3V3NiZV9QUWQyMnlHdkhqU0U?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-22T03:23:58Z"
-        },
-        {
             "id": "e5e1d4c2c8e02e76faafd079",
             "title": "¿Nueva pandemia? ¿Qué es el coronavirus MERS, resurgido en China tras 11 años?",
             "summary": "",
@@ -589,10 +688,10 @@
         {
             "id": "b1cd86c7c66f3d1e20257932",
             "title": "La relación con China y los intereses nacionales",
-            "summary": "",
+            "summary": "La relación diplomática y económica que Honduras ha establecido con la República Popular China. No se trata de una preferencia ideológica ni de una adhesión...",
             "source": "Criterio.hn",
             "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RV3VOdFI3N3B5YkZPV0tKdUloU21uQnhMRGZXRzhEWVhfNFB5Nk1JdEdCLURLTC1TcWpQN25lSWQ3QlhVWm42clUxQUltU1B1SDZzUkhkNkxsNW9JUEYwMzRfbXhGNFI5QlVhd3U3Rk1CaGl3OG1CcA?oc=5",
-            "category": "Internacionales",
+            "category": "Economía",
             "publishedAt": "2026-12-22T03:14:00Z"
         },
         {
@@ -625,7 +724,7 @@
         {
             "id": "bcf75cf8409f16ea1dab6c13",
             "title": "¡Continúa la violencia! De varios plomazos asesinan a un hombre en el interior de su vehículo en Choloma",
-            "summary": "",
+            "summary": "Un nuevo hecho violento se registró en la colonia Buen Samaritano, en Choloma, Cortés, donde un hombre fue asesinado en el interior de un vehículo.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXFsQ3B6ck50anNiR3N0SWxOZjFIWGc4SS16d3dvekphN0x0X1kzdHU1SHhOQWJzWm4tbUpGRjloQ01wbDdEYkVpX3gxMmdJLUdGMUZNY3lhaEMzOWJUOTYxeU9YV2lMTm1RUkpRdXFmU1FKR0dqYi1OdzJzcG55bkNhQjRyM3dCZE9Kd2hqLWI1QnhHSE1nelhKeWtjeDk5eVFxa3JOVF9kc0k5UUZ4YkV6VGl5bUlSWlE?oc=5",
             "category": "Sucesos",
@@ -796,10 +895,10 @@
         {
             "id": "da65f93d5e24eb5ca61a9fb0",
             "title": "Explosión al pintar un carro deja un muerto y a su esposa en coma en Australia",
-            "summary": "",
+            "summary": "Una pareja sufrió quemaduras en más del 90 % de sus cuerpos tras incendiarse los vapores de pintura en aerosol dentro del garaje de su vivienda. El hombre falleció en el hospital, mientras su esposa permanece en estado crítico.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93cGRrU19NaFBHSXpYN1FWUEhLTjFuNXhHRmNJZFNqZVVkWHgtS3FwZ2huRjRRYTN3dktmdjFQMTZWbDZBenE3TjcxN1RCX0Z5T2pRUU1GZDBORjRFSDdnblVJQmZUSDBKalo4?oc=5",
-            "category": "Nacionales",
+            "category": "Cultura",
             "publishedAt": "2026-12-22T02:17:56Z"
         },
         {
@@ -839,15 +938,6 @@
             "publishedAt": "2026-12-22T02:12:34Z"
         },
         {
-            "id": "3f0d5c7aea1a85c04f7f56f5",
-            "title": "¿Qué atenciones darán los hospitales públicos de Honduras en Navidad y Año Nuevo?",
-            "summary": "",
-            "source": "ElHeraldo.hn",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV3NMaHhpMEs3SlFUanVJVW03dDk1eTU4TjdKRV84alBHLTJsMjdUZW51OEZEdlpsLUl0NmhMQUdUWW8xYXNub3ByMW4ya3ZpR1BlcWJNWDM1YU0yRDJoTWR5ZS1JLWRfZVlMempuVkExWFRadEpIUU1zemh6RjBRREdvc285VThvMVBESmRTRXJkTEM0UDI1aFlNSHJwNHV6LXFlMFdqdlJySVBrcmZGamgtbHl2d1ZLVXRqbFZiYw?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-22T02:10:34Z"
-        },
-        {
             "id": "4692304f114bd838de07c144",
             "title": "¿Quién es 'Gia Lover'? La amiga de Sondra Blust que todos buscan en internet",
             "summary": "",
@@ -868,7 +958,7 @@
         {
             "id": "b66d18f808583dca0f5fa0ae",
             "title": "Tribunal de Estados Unidos revoca la orden de Libertad a excónsul de Honduras en Georgia",
-            "summary": "",
+            "summary": "Radio América. El Tribunal para el Distrito Norte de Georgia, Atlanta, Estados Unidos, ordenó revocar la Orden de Libertad a la excónsul general de Honduras, Ada Evila Serrano Núñez quien se declaró no culpable de los tres cargos federales…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGdUcjY3Y2pwWlZvMTFXaVQtcUtqdXg1OUxxT1JESGhkY1NHaG1VYUI3Z2I2MXVSRHRpOTZ3enhrV3BvQy1KMnZETGdLWG1VSnFjUkI2UWFYWHBZU1ZJeWpHX2RUY1ZLbEt1UHJwaXJUeGlhWTZPVHNQSk5GaThIeFdIeGh3NWx3cU9STEVZYVUzTWZJemNLbVFVSS12OHZFLXVZZnR0WFZUeGJTck5zbUhYYzFhNm11?oc=5",
             "category": "Nacionales",
@@ -877,10 +967,10 @@
         {
             "id": "eef9cb32d327759a9ae199be",
             "title": "Fuerzas Armadas da baja deshonrosa a cuatro oficiales de la Naval investigados por narcotráfico",
-            "summary": "",
+            "summary": "Radio América. El director de comunicaciones de las Fuerzas Armadas de Honduras, el coronel Héctor Fajardo, este lunes informó que un miembro activo de la Policía Militar del Orden Público fue detenido en Yoro por supuestos vínculos con el…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWxDVEFEYkJzMDFWZjZ6elktQW10SG1LbXBqRHlWMXdfU3FSOVNiNGx3ZURhV3doYmJxVjBrb3IxaDAxTzFyeHJRaWV2UUhOV1JYMnVjT1I5NEVJZnlMS2RsWi0teW4xcmJoR3JXa3E5WHdnNzFKWV9MbjZZN256SDAxSE52V0pHb25qbmt0X0htUlJLY05MMjIzbFFXbTNEVE1QaWp6ekwzMll0TUl4QmxtMFJEa29kVlpxTHlMZ2Jydw?oc=5",
-            "category": "Nacionales",
+            "category": "Sucesos",
             "publishedAt": "2026-12-22T02:07:56Z"
         },
         {
@@ -922,10 +1012,10 @@
         {
             "id": "00393e8664c5e8577cb23ca1",
             "title": "Declaran zona catastrófica en el norte de Chile al impacto en la pesca por El Niño",
-            "summary": "",
+            "summary": "Chile declaró este lunes zona catastrófica en cinco regiones del norte del país debido a los impactos que está produciendo el fenómeno meteorológico de El Niño en la pesca artesanal por el aumento de la temperatura del mar. La medida…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZTEzUUg2dmRlQ0JNd2Y4MV9teF94QnUwaVVDYzVzdTdfV3VhUDh4eV9TbTVHVURPbkVXQUF6U1hXeHppbDBZNHJlRkdFQ19FZjEtN2JZQTh4Uldia2ZUTlk4SzVIZEhzWE1KLWEzSFo5LXRGaGNpdmdMaWdfajBibk0xQU5IQjVMSF8yWWpvUU4xS0J4ZWdCU0VvdmdQclFfOFNhakRkWHFEbGJ1SDFhOA?oc=5",
-            "category": "Nacionales",
+            "category": "Tiempo",
             "publishedAt": "2026-12-22T01:37:54Z"
         },
         {
@@ -974,15 +1064,6 @@
             "publishedAt": "2026-12-22T01:16:45Z"
         },
         {
-            "id": "0bff702195fdc5fc3451291f",
-            "title": "Olimpia, Motagua y Marathón ya tienen rival en la Concachampions",
-            "summary": "",
-            "source": "Diario La Tribuna",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS1UxVllWdkpRMC1CTUF6WERLdjFSOVV0QmltWFFxZkRpRHBfUElmbE4xM2dOMk9JX2c1dFhzY1ZMNGZUb2dtTkFBRXlSREJLVXdhUW0zVnRHd2Q3ZXB1Y2l6VlBFWHdlUmhRbzJRLXVmLXNpQ0c5anpUT0RrRHp4cE80ZnJCRUp0VUJrQ3hXTjNTUHFXdTYwaWF0cnBBM2puUUE?oc=5",
-            "category": "Deportes",
-            "publishedAt": "2026-12-22T01:13:22Z"
-        },
-        {
             "id": "106265486931a5f87343a6db",
             "title": "UNAH denuncia más de dos mil intentos diarios de hackeo a sus sistemas",
             "summary": "",
@@ -1021,7 +1102,7 @@
         {
             "id": "1e92ea3014646e1beee06193",
             "title": "El Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de la ONU",
-            "summary": "",
+            "summary": "(EFE).- El Consejo de Seguridad de la ONU acordó este lunes proponer a la guyanesa Catherine Pollard como secretaria general interina de la organización, ante el bloqueo en la elección del sucesor de António Guterres, cuyo mandato expira…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSnNDTWJ6RkxvRTVYZ0x4YmpzRHRhcnBFT1ZfbE16OTdqOFhibFpacFJZSm15dWVRYS0tQkY4S2FVUzVjZktqb2FvcHpscjh5VkpHQ3RmX2RWT0dpN2ZoLVAtUjdsNjBzN3FLT0pmTWtOSktzQVoyRXBZMzlRZVY1djNENmlKbGVZRk1NTi1IUG5sLVZ1b2JOSEZVc0RQVm9yck5EenFwUVRrd284QklFRFJrTWRNLTg2ZjQ4Z28tcVY?oc=5",
             "category": "Internacionales",
@@ -1048,20 +1129,20 @@
         {
             "id": "6b1cd6bf7fd7b22a068534bd",
             "title": "Dos farmacéuticas acaparan el 72.9% de compras del IHSS, que superan los L2,500 millones",
-            "summary": "",
+            "summary": "El Instituto Hondureño de Seguridad Social (IHSS) erogó más de 2,501 millones de lempiras en compras de medicamentos e insumos médicos bajo la declaratoria de...",
             "source": "Criterio.hn",
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0ZoSGd1cXBBd2s3YUlhdVhCZ21uZ2dveG1nekJBbzVFUEV6OFlPcVJJb1FLRm9nR2VabTUxYkdZemdDQVBHOEdiOUxjS0FGY3BkRnJYNFRiU0pmOW9mczZqdzFwRUZKVHh2N0ZnbEUyZTdRbGJBM3hTOHlSYzA4NGpMdDNSa01LbHR3WVp2dmxBd2lvMVB4OXRwVlRtQkNpdC0taERzZkxQUQ?oc=5",
-            "category": "Nacionales",
+            "category": "Economía",
             "publishedAt": "2026-12-22T00:38:06Z"
         },
         {
-            "id": "d46cc261429b0d21cb6f8a34",
-            "title": "Comisión de Disciplina llama a declarar a Michaell Chirinos por visitas de árbitros a su casa",
+            "id": "e2df3f3f361c5537beeb4869",
+            "title": "Rescatan a dos personas en alta mar entre La Ceiba y las Islas de la Bahía (Video)",
             "summary": "",
-            "source": "www.laprensa.hn",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaERhY1VwVWwyVDJRdmU0SjViTG9GRHFlVkNfTWxtdlZpZjVlcGFQbHpqdkdpQWRKUG1rMEt0MmRQSjE0REJBbGNodVVZZ0E5bFlKRjBQdzJWUTFseFF2MWVzTFVlOHNmQmVuOU1sRGJxc0VXVFlQY0psUkV2VUc2REpldGYyd1puQk9TVnNUVThOWnNCU1M4MUYxLVA3Y1ZwUXlCRWNxVnlfeENhX1RnSy1pVUtPSl8wOGZrWl9vR2tDVUJtd1BjZC1xbFM0QQ?oc=5",
+            "source": "Diario La Tribuna",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSFVGQWR6bjdCREVpVEphRzRBdmJuSUFmTXNjNy1zU281QktzeTVPdl83RFhDakxVWEJjcEJPWUYyeGJfUmg5ZzJaZ3pvZXZOY01GTnREWFBxem9icDNBeGJ0M015SUdMVXl4cW5vdTF2YjVDZGdTaEhJcndMbFpic0FMcDJhdHp1eHJpeDM0aUlrbkVOMW5XVU5IaDBnNGpYdXNTQmdrYThXUC1KUDVMQ1hsakhHVld6?oc=5",
             "category": "Nacionales",
-            "publishedAt": "2026-12-22T00:31:49Z"
+            "publishedAt": "2026-12-22T00:35:06Z"
         },
         {
             "id": "19f24e49b2048299c9a0bfc9",
@@ -1098,6 +1179,15 @@
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PVnNybHRrb3hpb2NHTFdZUFFTY3BfVS1XNUZyS3lqcmRSdVRodm12SjR4emN5cFI5R0N1ZmtqR2ZIaDFzVk5qa3h2MENDbU43QTVGTFJFNmFZTjB3NDVTZ0FPRFRONXQwRlVheGhCYWRYN3ZpVmc?oc=5",
             "category": "Nacionales",
             "publishedAt": "2026-12-22T00:25:09Z"
+        },
+        {
+            "id": "df9fb81252f111eac009a474",
+            "title": "Estos son los horarios de atención de los bancos para Navidad y Año Nuevo",
+            "summary": "",
+            "source": "Televicentro",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmdaa2ktNFJsOTVTdTJ1Rm51b2VPTGkxcGhjYUZpUWFhYXhyWVpvZXJDVzU1VE5McHdtNVhiUS1TenNPMFJBaWVKd3FkLTZpdWN4R1FvLTlPUTVseVAxVExWRWpZM3h6NXlMSWY3RXhadi13NEtDd3dxc05nVVEycXJ1WVBpbnE1MTRVUF9uVEVFc2F4MUVtejRncnEtZXM2R0pESF94aWxpVXRlTlE?oc=5",
+            "category": "Economía",
+            "publishedAt": "2026-12-22T00:21:34Z"
         },
         {
             "id": "4793018cd24c8ac850c8d0b6",
@@ -1163,6 +1253,15 @@
             "publishedAt": "2026-12-22T00:00:42Z"
         },
         {
+            "id": "d46cc261429b0d21cb6f8a34",
+            "title": "Comisión de Disciplina llama a declarar a Michaell Chirinos por visitas de árbitros a su casa",
+            "summary": "",
+            "source": "www.laprensa.hn",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaERhY1VwVWwyVDJRdmU0SjViTG9GRHFlVkNfTWxtdlZpZjVlcGFQbHpqdkdpQWRKUG1rMEt0MmRQSjE0REJBbGNodVVZZ0E5bFlKRjBQdzJWUTFseFF2MWVzTFVlOHNmQmVuOU1sRGJxc0VXVFlQY0psUkV2VUc2REpldGYyd1puQk9TVnNUVThOWnNCU1M4MUYxLVA3Y1ZwUXlCRWNxVnlfeENhX1RnSy1pVUtPSl8wOGZrWl9vR2tDVUJtd1BjZC1xbFM0QQ?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-21T23:59:00Z"
+        },
+        {
             "id": "88608fc2fe6624320551a143",
             "title": "Clases de natación gratis en Tegucigalpa: horarios, cuándo y dónde inscribirte",
             "summary": "",
@@ -1192,7 +1291,7 @@
         {
             "id": "c06bea96f0eac0b86985f256",
             "title": "¡Macabro hallazgo en Nueva Suyapa! Encuentran cuerpo en descomposición dentro de un baño",
-            "summary": "",
+            "summary": "Un hombre fue encontrado sin vida y en avanzado estado de descomposición dentro de un baño ubicado en un solar abandonado de la colonia Nueva Suyapa, en Tegucigalpa.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWhCdGg4c1dnWjNxSVVsbXpCcklRbnp5RWxQOXFlMDJwQ0o3dEJmX01pZ1NzQlVOaXE3Qkw0N2FuMjBLcnJTOVZNLU9YbGhLWUZySDJrUy1zTFZ1V0pBWU5hM1piTjRDWXBfcTIta1l6R1lmSHN2X2kyMUR1QlNQRzJNSzNyNkF0T1ZyUDVXYUVmbldhdjVpU1Ayc2RpeGlnd2Q0Mw?oc=5",
             "category": "Nacionales",
@@ -1233,6 +1332,15 @@
             "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDBmazhTVDZBeDFvVnZZRXRFTm0yQWJEOUtCYkVBc051elFXY1h2dnliZVkyUE1KUDEyd25ScWFpYU1BMEJwd296Tk1qZnRvbWZUZ0ttcGRiRjl1V2lyNHRtZ2VteVR1R3JVcFUxdXV2UExkRXdxTG1YMHpxLUxVVzgxeDBkOVZ1MnV0bGRCSFJPaHQ1WGUzQzdBdw?oc=5",
             "category": "Sucesos",
             "publishedAt": "2026-12-21T23:37:15Z"
+        },
+        {
+            "id": "b2433f9e13b1202608a80f42",
+            "title": "La Guaruma celebra inauguración de nuevo tramo pavimentado",
+            "summary": "",
+            "source": "Diario La Tribuna",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbEV5c0NyQTlqUGxjakcyMHFQT2ZPanhRcHBuelpYNDZHUC1fazM2Vkk0YlpqREtJbU9OcjVLYk5mVHc3YXNyNUcxeUFueUVZY2tMXzhBQlprNWE3RU5naGYwbUxOVEF0NW45aGlYSy10bm0tQXdSRXUyWnMtRXpRN1ppdk9CNkRzazg3cGZVcFB5dC1pT24zYW9wVQ?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-21T23:35:41Z"
         },
         {
             "id": "43885d80ed597de0f4d2a86b",
@@ -1298,15 +1406,6 @@
             "publishedAt": "2026-12-21T23:15:30Z"
         },
         {
-            "id": "80c11f6c9994dd459d64d9aa",
-            "title": "Médicos residentes del Hospital Escuela exigen seguridad y más personal",
-            "summary": "",
-            "source": "ElHeraldo.hn",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnVmWkt0SHRLUjVLRUVTMHJyZExzM0V2SHphU1FoYWpOb0V5VlpHRjNJbkwxOWY4Ql9vWGZaYzhyOUUteC1FNkFtMVU5bGJTbldBZDhBeUM0cW13MklWbjd0NkV4Ty0wZHQyck9NU3h3R0w4WmJXbklBRnM1UnRCcEVubVFnc1Zhc2lZYm5RNnpSTk1MQjJJRElfTHN2YU1jZzY3aTJnTFJaSWxqX01N?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-21T23:14:00Z"
-        },
-        {
             "id": "2286776cdf6763d08697f992",
             "title": "Aston Villa conquista Stamford Bridge con un doblete de Alysson y agrava la crisis del Chelsea",
             "summary": "",
@@ -1318,10 +1417,10 @@
         {
             "id": "4d2a6d9c8e472723310b96f1",
             "title": "PRONADERS reporta 220 proyectos y más de 20 mil familias atendidas durante 2026",
-            "summary": "",
+            "summary": "RADIO AMÉRICA_. El Programa Nacional de Desarrollo Rural y Urbano Sostenible (PRONADERS) cerró 2026 con 220 proyectos ejecutados, 20,740 familias atendidas y una inversión de 589.7 millones de lempiras, según el informe de resultados…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9TenBYaWVuMURLaUVIOXA4eWU2ZnV4VjREU21EcmRUcG5BcWNwc0FBdnY0cENkVl9PMHJmLUNQelZhTHdPbDdVeG5DVHQ4c3lfbXpKdEFWOHpsWTZiekxrMnVxeHRIVXRJUWlMWFlJMHdsMkJob2lfRjNpb04waThFa1kwb2ZRRll6QmZrVHZ1Zm1Cc3A3bjJYS1RucHB0aGhNcEN1SldFRHZj?oc=5",
-            "category": "Nacionales",
+            "category": "Economía",
             "publishedAt": "2026-12-21T23:12:42Z"
         },
         {
@@ -1433,9 +1532,18 @@
             "publishedAt": "2026-12-21T22:35:54Z"
         },
         {
+            "id": "3f0d5c7aea1a85c04f7f56f5",
+            "title": "¿Qué atenciones darán los hospitales públicos de Honduras en Navidad y Año Nuevo?",
+            "summary": "",
+            "source": "ElHeraldo.hn",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV3NMaHhpMEs3SlFUanVJVW03dDk1eTU4TjdKRV84alBHLTJsMjdUZW51OEZEdlpsLUl0NmhMQUdUWW8xYXNub3ByMW4ya3ZpR1BlcWJNWDM1YU0yRDJoTWR5ZS1JLWRfZVlMempuVkExWFRadEpIUU1zemh6RjBRREdvc285VThvMVBESmRTRXJkTEM0UDI1aFlNSHJwNHV6LXFlMFdqdlJySVBrcmZGamgtbHl2d1ZLVXRqbFZiYw?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-21T22:35:00Z"
+        },
+        {
             "id": "87ae7598e328b9f712f87ee4",
             "title": "Más de 300 efectivos de Bangladés llegan a Haití para reforzar la Fuerza antipandillas",
-            "summary": "",
+            "summary": "(EFE).- Más de 300 militares y policías de Bangladés llegaron este lunes a Haití para incorporarse a la Fuerza de Supresión de Pandillas (GSF, por sus siglas en inglés), en un nuevo paso para reforzar el despliegue internacional destinado…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQalEzNVJRcDd4SG5KN2htQU43M2xaTWNrSWhDdXk3YkxZNFllc1hJZDIzT3JoT1NjQUdlZGV3VGh4NU4zUGs5V2M1bTdjaHRyMHNUWlFFZ2RwUjNjOFNlOTNWMURDU3FqSmFnLUd3YVNONS1mbmUxYzdxbUFmUnA0R1llZ21FSWFCZS13ejFsUTFMb1dnVFM3YWdXMV9wRVJxVW05M19lQlJsNXZST2ZxUUwxNXJ3dw?oc=5",
             "category": "Nacionales",
@@ -1525,7 +1633,7 @@
         {
             "id": "5063ce17faf58c9214d73cb8",
             "title": "Más de 297.000 haitianos devueltos a la fuerza a su país este año, según la OIM",
-            "summary": "",
+            "summary": "(EFE).- Más de 297.000 haitianos han sido devueltos por la fuerza a Haití desde otros países de América a lo largo de 2026, mientras la violencia armada ha obligado a 30.000 personas a abandonar sus hogares desde finales de noviembre, dijo…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTF3bm9ILXhnbUp3RFQ4SWZhT3VSRE9yUUdEZjQzM19jQ3VGSHkzM3o1aWM1LTAtLXpHSmN2LUQzLUNNd0VNaHBFSmd5UTl1MTNkXzZwNzllMjA3aFFGU2psZmlJUXY3M01FSFlUOFNqMnJlZHNvcHdBejR1eFUzcXRIVjRKdVlMNU90Y3VtZXZ0OGx4UDBya2Z3ZDh5OG1CM2dGMmRyZWpmeTQ?oc=5",
             "category": "Nacionales",
@@ -1570,7 +1678,7 @@
         {
             "id": "f9270017bfdcbe3c316fe67c",
             "title": "Demócratas acusan a Trump de «conspirar» para lanzar una operación militar en Cuba",
-            "summary": "",
+            "summary": "(EFE).- La representación del Partido Demócrata en el Comité de Asuntos Exteriores de la Cámara de Representantes de EE.UU. acusó este lunes al presidente, Donald Trump, de estar «conspirando» para iniciar una «ilegal e innecesaria»…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQTJsVy14TS1hR2JVLTYzeEstZjFINVVzSGh4T2tCendiMGxOU3lCSi1rZDhNS2RVN1pHdjNPYUR4dExGTlNpS0lpUHJTOFlDVHl3Q1liUmZBc2xHb0JKakREQktadFl1dHBydGVPLWFXTEVWb1hCMnA5SVJ1dmU5ZGtVNG5jUXF3SkE1VDFOX1hjanRwNko0NC1acWdydkkzZXRBYjJUTUpDNFZxOWc?oc=5",
             "category": "Nacionales",
@@ -1588,7 +1696,7 @@
         {
             "id": "00241893c0506262a853f6b6",
             "title": "En libertad se defenderán los tres imputados por fraude en el IHSS",
-            "summary": "",
+            "summary": "Los tres acusados por presuntas irregularidades en compras del Seguro Social recibieron auto de formal procesamiento, pero no irán a prisión.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0RMbkQ4dHJHUFhlYlkwYkRZXy1mSW1RajdyY01XRXVyYWowRUNYRUtDM01ac3ZweEQ1bklMaFhfdkdEU0JJM1NWS2NxUXhIaS1HNThqSmZVNkZNNDdmRWY0MjRxTmVKdnNIMkhQVnNsbkx6Yi16MlMyLTNBX3lLd0RYb0lHN19KaGc?oc=5",
             "category": "Nacionales",
@@ -1696,7 +1804,7 @@
         {
             "id": "385c21c997b3ed4b7855ef7f",
             "title": "¡Que no lo agarren desprevenido! IHSS confirma asuetos de Navidad y Año Nuevo",
-            "summary": "",
+            "summary": "El Instituto Hondureño de Seguridad Social (IHSS) confirmó los días de asueto para su personal durante las fiestas de Navidad y Año Nuevo. Sin embargo, varios servicios médicos continuarán funcionando con normalidad para garantizar la…",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fQV9Qam95UmV0QlpCTjZPNkFWZFdYMWhWbFpLaFMwMGp4aTNwSU8xeEZMbWJFc2JSd1E0OTBNdUhrZnRNd1dJbS0tUk9pZTlZVERYUVVPSUR3UERSZFphQ2Y3YU9Za2s?oc=5",
             "category": "Nacionales",
@@ -1750,10 +1858,10 @@
         {
             "id": "e31731d3a49baefc7049e440",
             "title": "Mexicano muere bajo custodia del ICE en Tennessee y ya suman más de 30 fallecidos en 2026",
-            "summary": "",
+            "summary": "(EFE).- Un mexicano de 37 años falleció por una supuesta hemorragia cerebral bajo custodia del Servicio de Inmigración y Aduanas de Estados Unidos (ICE) en Tennessee, por lo que suman más de 30 decesos de migrantes detenidos por esta…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORmVNdDM1Y3dkd3M1TDJBUnE4eThFcGRhRHdEdzV0WUU5eXMwSG1kNmF3c0Q2MklfR2xZbHJvb3lzZ0owbERGUkVZamkxdmtNMkR2MWhuVXdTTHhiUnZzcUdCSktCSkxRQ1V5dUhHN2VCazNmNnpQVVZfd2pSemVzdWQ1SjdLLVlZZl9XMVBLNEx0d3V0aFc4am1zdnRaTVR2bXplUnNxZEFGcW52cEdOZkdfRHpvclB3aVE?oc=5",
-            "category": "Nacionales",
+            "category": "Sucesos",
             "publishedAt": "2026-12-21T21:12:42Z"
         },
         {
@@ -1804,7 +1912,7 @@
         {
             "id": "4ce17aeb81f0e0e5ba3cae3c",
             "title": "¡No para la cacería! Capturan a otros cinco supuestos integrantes de «Los Pelones» en Choluteca",
-            "summary": "",
+            "summary": "La ofensiva contra la estructura criminal «Los Pelones» continúa en Choluteca, donde la Policía Nacional reportó cinco nuevas capturas y advierte que no dará tregua a sus integrantes.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fQWQwUF9hUXFtN2tyNmdrdEM2T0ZseGw3ckl6WlBpb3BLbkxEdEdiSi1tT2c3TG1Bak1CcWVaeTdVTmp5R2tmZjNWUF9GdGlpdHcwT2QxVDZfQlNuRVVQS3B2b3RuMGt1aE80a2xTaVN6Zw?oc=5",
             "category": "Sucesos",
@@ -1867,10 +1975,10 @@
         {
             "id": "4735093a1aad9bbabc21ba29",
             "title": "\"En Honduras la Navidad llega puntual; la justicia no\": Gabriela Castellanos expone la crisis que sigue golpeando al país en plena temporada navideña",
-            "summary": "",
+            "summary": "La abogada Gabriela Castellanos publicó una reflexión sobre la realidad que enfrenta Honduras durante la temporada navideña. En su análisis cuestiona la corrupción, la extorsión, la impunidad y las promesas incumplidas de la clase política.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13SHhxUDRVLWVEcUtzZE5FNTFHdXNKYVB0T3ZHQkVlaDNCaWZmU1J4TmxTc3JDaTRNWktCQ281OWdkTnFab09DYk81MWhocVlaUF8wM2J3?oc=5",
-            "category": "Nacionales",
+            "category": "Sucesos",
             "publishedAt": "2026-12-21T20:17:19Z"
         },
         {
@@ -1948,10 +2056,10 @@
         {
             "id": "840814d054f31deadab902ff",
             "title": "Cuando los juguetes tenían alma",
-            "summary": "",
+            "summary": "De Pinocho a la realidad virtual: cuando para ser felices necesitábamos tan poco. Portada: yofuiaegb.blogspot.com Por: Rubén Basay Roberts En la imaginación del escritor italiano...",
             "source": "Criterio.hn",
             "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11SklYUW00WlRIMW9aOVVxNzlyQWVzUWRoWUsyb2RMbXhGbEhESG9acTVXZk81R2laNVl2b3BIblBsNUFMQUkzbWtIWFZsc1IxRTZMQ3l3azR2bjl4aEtSckFn?oc=5",
-            "category": "Nacionales",
+            "category": "Cultura",
             "publishedAt": "2026-12-21T20:01:29Z"
         },
         {
@@ -1966,7 +2074,7 @@
         {
             "id": "5fb3c592f81d02b358f8c598",
             "title": "Cuando falla el portal, la solicitud debe conservar su fecha",
-            "summary": "",
+            "summary": "Por: Douglas Vandergraph Una persona escribe una solicitud de información en el descanso del trabajo. Cuando intenta enviarla, la página no responde. Vuelve a entrar...",
             "source": "Criterio.hn",
             "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRzQxN2RqRXFEdmxqcURDMnVqekpFYTExLVVCUmNrZFp0UGU3LTJKRU5yV3JRNkx6UVJUOG9nVzF3QkhDSFFSMkg1blZGSkdzYVNlVFpWMzZDVHJaRnpPR2J6QUFnLW1BaDYxQWxlTkZGVGdYdWdJMklpeS05NVJQaF9xcDg4Mjg?oc=5",
             "category": "Nacionales",
@@ -2020,7 +2128,7 @@
         {
             "id": "f1c025c0a377711424bdf3ad",
             "title": "“No podemos atender solos”: Médicos del Hospital Escuela exigen refuerzos y seguridad",
-            "summary": "",
+            "summary": "Personal médico realizó una protesta pacífica en el Materno Infantil para exigir mejores condiciones de trabajo y atención segura para los pacientes.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPMzVyeUVEUmZCZ3I5VXZRbXFibXFXUElVQ1RGeTdsNzI0YjcxUlo0UzZMamRDc2o3WHVhQ2lvWV81MGJ4NkF6cXpvX05oTGNTNUEwb0h5YU8zN1FZRnc?oc=5",
             "category": "Nacionales",
@@ -2065,7 +2173,7 @@
         {
             "id": "e77726c858009ba11ade3808",
             "title": "18 presuntos integrantes de la banda Los Pelones ingresan a máxima seguridad en Támara",
-            "summary": "",
+            "summary": "América Noticias – El Instituto Nacional Penitenciario (INP) trasladó a 18 presuntos integrantes de la estructura criminal denominada «Los Pelones» al Módulo de Máxima Seguridad del Centro Penitenciario Nacional de Támara (CPNT). Los…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHhoSFpnMTVCS0V4a000WVd4MzhuTkNvNDJMSkRrX0tmSjJNQUx1SlZuUXNRZ2hKNndwSmVSaDRUTTlpSVBlUy1lS3R3YkZ0YzMwZGZtdHRSVmxQXzVPanNMenc3dS1HQXJJTjdGcFZ3RWNvaU5KeGRfbmlfMG02LTBXc0E2em93QXFkRmxxSXF2OVRSYUphWTlZMWVMWUtER1lNa1l6R2xKc1JtaTN2WEs2ZVB3UQ?oc=5",
             "category": "Nacionales",
@@ -2083,7 +2191,7 @@
         {
             "id": "41e60bbf71ebfe89bdab844d",
             "title": "“Tienen que aprender a respetar”! Rixi amenaza con frenar elecciones si Libre queda fuera de órganos electorales",
-            "summary": "",
+            "summary": "La excandidata presidencial, Rixi Moncada aseguró que el Partido Libertad y Refundación (Libre) no permitirá quedar fuera de los órganos electorales.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fb1VBalJMZDVIUmpfZGJfTWlFT1pQNkpSMWk1RTNuMk0wSmlfUllwQXQxbF9SUUJZRjc3ZG5pNktyeDJEU2RPRklFMS1TNWRzOTRIbVVDc2Z0c2JnUXpFWkd6MTgyZElUUXc?oc=5",
             "category": "Nacionales",
@@ -2110,10 +2218,10 @@
         {
             "id": "0869306f93f295e7dcd0d5dd",
             "title": "Caen otros ocho presuntos integrantes del Cartel del Diablo",
-            "summary": "",
+            "summary": "Ocho personas señaladas de pertenecer al denominado Cartel del Diablo fueron capturadas durante varios operativos policiales, mientras las autoridades continúan las acciones contra esta estructura criminal.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zUXZSNFR2UnV3UGoxM09DSUJZbWdnaVQ1OS1kN09PZFdxQzJ6Tl93d0taRHdKTlpNQVd5VzJBdkp6eUVhNjhIemdNS3RQRDdJb0FwakZn?oc=5",
-            "category": "Nacionales",
+            "category": "Sucesos",
             "publishedAt": "2026-12-21T19:05:57Z"
         },
         {
@@ -2128,7 +2236,7 @@
         {
             "id": "978a1791ccc786ea50428b3b",
             "title": "“No era un animal; era un ser humano”: Justicia exigen padres de hondureño que murió en custodia de ICE",
-            "summary": "",
+            "summary": "Los padres de Wilmer Omar Rivera Yanes denuncian presunta negligencia médica durante su detención en Estados Unidos y piden ayuda para repatriar su cuerpo.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYWlnSTJ0ek54azIxV0lEWmF6XzREdjYtbWpVUWV6S25Ia1hrNG1tZ2ViM3JZMUoyMWJuR3JtUlNGNWNsWFJXNXZuLTZPdU9yT0c5ZE9aZm9TNmJOakdOWm9KVmY1WFcwQlhKajhJV1ZhYUxOcGVOVjJpQjBjRVBCLTNUdHlyVmFzV09ZMmlZeTdpeGhHTlFLNTliQnh0VzllbERNbU1mTDkybWpNUHR4UUdINkhDdw?oc=5",
             "category": "Nacionales",
@@ -2200,7 +2308,7 @@
         {
             "id": "7920db75f5d8971047690d99",
             "title": "¡No se salvó! Joven herido en Choloma muere antes de llegar al Seguro Social",
-            "summary": "",
+            "summary": "Un joven de 18 años murió mientras era trasladado de emergencia desde los bajos de Choloma hasta San Pedro Sula, tras ser atacado con un arma blanca.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHFiWG1XNlZYMnRlWUhyWTh4TzlQUFRjZlAzR3hTSVZxeHlLck0yeTF2aGNTQW0xQVowRlVKRTItNkVPa3ZsbHdmX0E1VnpjdVZkWFRPUW1zSGx2b3pJb3NMdVd6cHhsYk5PN3RrcVdFUUEwRnVQQ2pGbGNTc05JVTFmeWVpeHJaM2NrN1FhaGZzZ2N3?oc=5",
             "category": "Sucesos",
@@ -2209,10 +2317,10 @@
         {
             "id": "fddc57e8156b7ea07ca0bb6b",
             "title": "¡Tragedia en carretera a Olancho! Conductor perece tras arrancar poste y caer a un abismo",
-            "summary": "",
+            "summary": "Un conductor perdió la vida en un aparatoso accidente ocurrido en la aldea Río Hondo, kilómetro 10 de la carretera hacia Olancho. La camioneta terminó en una hondonada tras impactar contra un poste de concreto.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CRDVtSGc0UDlEZUxyMjh3em9jQy1Od0tNeUVHMkVHUkg1LVdGaHJ6Q191TVlhelN4Q1Q0a2lYMW8wajZoNjRGYWVKdkhURlVDWnpoNzE1YlYwQURpblA5R1YyUQ?oc=5",
-            "category": "Nacionales",
+            "category": "Sucesos",
             "publishedAt": "2026-12-21T18:25:54Z"
         },
         {
@@ -2353,7 +2461,7 @@
         {
             "id": "1ef7d67be390695fc718ebe5",
             "title": "Juan Ramón Molina sigue hospitalizado y su defensa pide que enfrente el proceso en libertad",
-            "summary": "",
+            "summary": "La defensa del exadministrador de la Tasa de Seguridad asegura que su condición cardíaca le impide permanecer en un centro penitenciario y solicita un cambio de medidas.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wc3pwVGljOEFVN3pYTGdMaUVIZUs0N1JKQnRKejlfWkJiR3IySk1HRk9UT1U2ejBPS2Z3b2RRQjVra3FTdG5PMGtPZ2w0XzJBOXYtSXdxZHBjakpwYTFWdU9oYzVPUldQRDU5Nkk5dlJUdw?oc=5",
             "category": "Nacionales",
@@ -2513,15 +2621,6 @@
             "publishedAt": "2026-12-21T16:53:39Z"
         },
         {
-            "id": "168e17fe9b2ae2366714056a",
-            "title": "Trump dice que el inédito fracaso de la ley anual de Defensa da «esperanza» a Irán",
-            "summary": "",
-            "source": "Diario La Tribuna",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUFZXanlZT2xidktKOFRadm5EeWdJYVAtUzZtYnNHeGtWcTY5VnZyWlVrb0sxS0E2ejVFbXNKa0w5ZmJidHBYdXh4MmNWWjRFZmZGTXBwazBQel9YNTlPbHNpV1NRbU96UFBNbFh5VXJDa2RkX3dsRUpSWGc0ME9TVGRaTWRSRkRWMjgtbF9CckZnM3FQcVltemFXeTlXcFdheEZnRU8ybkNRb1BVVHFqRVlTcUFSVmt1?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-21T16:50:32Z"
-        },
-        {
             "id": "57c4e09dd78833258139da30",
             "title": "Wimbledon gana una batalla judicial contra vecinos opuestos al proyecto de ampliación",
             "summary": "",
@@ -2594,15 +2693,6 @@
             "publishedAt": "2026-12-21T16:30:34Z"
         },
         {
-            "id": "65d40371b05ea6731331d938",
-            "title": "Capturan a alias «La Bruja» por presuntos vínculos con el Cartel del Diablo (Video)",
-            "summary": "",
-            "source": "Diario La Tribuna",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUTJ4THhLMFR1dE1XdF85NGNGb0VsOUt2R3RmTmZDM3dMSExNaEl6R293eEpTY19UelVRTm5XQ1dKZ1ZkMGVleHVmbWQ3Znc0WVBMTGtUSTlmU2VfbmxRN3VRZGJPbkRaaGRBdUVIRFhXYWpacktfQUFXc3JYa0JUZ3VkQWY2aldCX3NBTUlDbDA5NldCc1g0UWh2U1BYY2p5TlVGUHI4aWtvYWJFVWNjQlU4emF6c1k?oc=5",
-            "category": "Sucesos",
-            "publishedAt": "2026-12-21T16:30:06Z"
-        },
-        {
             "id": "d2620ef113fa25afb8e456b2",
             "title": "Sheinbaum rechaza posible intervención militar en Cuba ante las amenazas de EEUU",
             "summary": "",
@@ -2610,24 +2700,6 @@
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOWMzLUF4VGZWOHVsZm85ajZIZnhVd0VtV3EyMHEzUkdlWGlleTByTE5LbElsLUhDT0ZZMzBYbG1fTGxFNDZkYkxydEplNWN3MnpsbTFJQm91ZTcxTGNZZVZfYXo3M0NkbnhyZ2FkNGgwTFE1QzVTMDIzLUY4Y1NHTlN5YjJNUklRLUtxZW05dEt0Q3ptTjBYZERwUjFNS2kwQ1E?oc=5",
             "category": "Internacionales",
             "publishedAt": "2026-12-21T16:30:00Z"
-        },
-        {
-            "id": "df9fb81252f111eac009a474",
-            "title": "Estos son los horarios de atención de los bancos para Navidad y Año Nuevo",
-            "summary": "",
-            "source": "Televicentro",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmdaa2ktNFJsOTVTdTJ1Rm51b2VPTGkxcGhjYUZpUWFhYXhyWVpvZXJDVzU1VE5McHdtNVhiUS1TenNPMFJBaWVKd3FkLTZpdWN4R1FvLTlPUTVseVAxVExWRWpZM3h6NXlMSWY3RXhadi13NEtDd3dxc05nVVEycXJ1WVBpbnE1MTRVUF9uVEVFc2F4MUVtejRncnEtZXM2R0pESF94aWxpVXRlTlE?oc=5",
-            "category": "Economía",
-            "publishedAt": "2026-12-21T16:25:51Z"
-        },
-        {
-            "id": "33d40129515475a1fd764548",
-            "title": "¿Dónde hará más calor en Honduras este lunes? Así estará el clima",
-            "summary": "",
-            "source": "Televicentro",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXBUb0hESzY5Z2V0LTRSUmVCMkRCbm1FV01PVGZlek5Kd2RBZkFhZEFWUkJHa1BsaUdnS1V2YXY1NzUyMVNjbFJtRHpYaGx1YjlBNU4xX0V4WHQxbmozT1BJb3ZKZE50SHlpa2p3cGNJdVpiYUU4MlBGYTk2aTZiSWpseU5kcmI3bXVsT04xeHFzNFdDZnRQMnFhM2NGRnJCcDBEbDdn?oc=5",
-            "category": "Tiempo",
-            "publishedAt": "2026-12-21T16:21:56Z"
         },
         {
             "id": "5760fa44ac821f86bd5039ea",
@@ -2657,6 +2729,15 @@
             "publishedAt": "2026-12-21T16:15:30Z"
         },
         {
+            "id": "80c11f6c9994dd459d64d9aa",
+            "title": "Médicos residentes del Hospital Escuela exigen seguridad y más personal",
+            "summary": "",
+            "source": "ElHeraldo.hn",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnVmWkt0SHRLUjVLRUVTMHJyZExzM0V2SHphU1FoYWpOb0V5VlpHRjNJbkwxOWY4Ql9vWGZaYzhyOUUteC1FNkFtMVU5bGJTbldBZDhBeUM0cW13MklWbjd0NkV4Ty0wZHQyck9NU3h3R0w4WmJXbklBRnM1UnRCcEVubVFnc1Zhc2lZYm5RNnpSTk1MQjJJRElfTHN2YU1jZzY3aTJnTFJaSWxqX01N?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-21T16:14:00Z"
+        },
+        {
             "id": "e7a80380d94232a77a0083c2",
             "title": "Hernán Martínez, chef Sandra y Julio Núñez: las muertes de famosos que impactaron a Honduras en 2026",
             "summary": "",
@@ -2668,7 +2749,7 @@
         {
             "id": "1b4ea36849b0cb8582467f96",
             "title": "La guerra comercial de Trump contra China y la UE continúa pese a treguas y pactos",
-            "summary": "",
+            "summary": "(EFE) – El presidente de Estados Unidos, Donald Trump, mantiene el pulso arancelario con sus principales socios comerciales, como China y la Unión Europea (UE), pese a los reveses judiciales que anularon buena parte de sus gravámenes, los…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaXZmME1xOGJqMTNtankzWlVPVmpPQjlGSTlZcDZrYWxDbW0wck1vS05BQ3N1M1NaUVQ4UnFBTTZUOXZRM3pUcy1rMkxTaTBKTkxDYTJGcWdkYVlrNDV2cWxfT2tIbld0a095Q3k5R2Q0N0hWalhWYldCWnFqeDhwLWpYUU1DVUZfbVh5dTVlNnNLWEtseHdyc3pxWTRDUHUyVi1kZFBVNTdQcEVlRWVERQ?oc=5",
             "category": "Internacionales",
@@ -2713,10 +2794,10 @@
         {
             "id": "ddf1f843a41a8d69d0e461ed",
             "title": "Niña baleada en San Pedro Sula durante pelea de conductores",
-            "summary": "",
+            "summary": "Una discusión entre conductores terminó en tragedia cuando un guardia de seguridad intervino y un disparo de su escopeta alcanzó a una menor de edad.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWEhTZHlzaWVfV0sxM2U4ZEs4SldkbUF1SW84WUJUaldXR1RQeTUxM2laX19ZSFRQTVg3dzU5ekFvdDVlMjRyNTczbjUyWjFyM0IwV1JTMUgwb01nODR5R28yUExhbGxhTmd1WGtlZjE3YzdscDM2eDhjWEtOaHZLMFlPUGdWSF9UX0IyNmpUM2I2VXJvNk9sLWx1d0ZSOU1CXzdMOUVPczA4d3Va?oc=5",
-            "category": "Nacionales",
+            "category": "Sucesos",
             "publishedAt": "2026-12-21T15:52:50Z"
         },
         {
@@ -2927,6 +3008,15 @@
             "publishedAt": "2026-12-21T14:05:45Z"
         },
         {
+            "id": "0eab3be59a906a71fdf2064b",
+            "title": "Juristas exigen garantizar el debido proceso en propuesta de juicios expeditos",
+            "summary": "",
+            "source": "ElHeraldo.hn",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3VockppR0c4MW1wemEzQWNkVVZqWXlGMEsxQm9QcWJUU19PeGs3cVF4elBndEFBQ0xXWkJreXBKQjN6XzVXUzNVdVJEemEtRlVQTTBfVUhsem9iSXZxYUlCSWJBa2ZSVHVQNkVtQzJfWFRUVl9qcmthUV8tQzBPX2R6SXVTTjhYMmEyZGw2bm80WkpVaGh1YzJLT21ibFVXcXRwVW1ZeHh3VmJTQjU3V3NiZV9QUWQyMnlHdkhqU0U?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-21T14:05:00Z"
+        },
+        {
             "id": "446c5b39b2d1ae7ab2e1c6c3",
             "title": "Pago de aguinaldo al magisterio comienza este lunes",
             "summary": "",
@@ -2956,16 +3046,16 @@
         {
             "id": "3885260d13eedb9307a80f7f",
             "title": "BANADESA proyecta colocar L2,500 millones en créditos para el sector agroalimentario en 2027",
-            "summary": "",
+            "summary": "Radio América – El presidente del Banco Nacional de Desarrollo Agrícola (BANADESA), Héctor Vidal Cerrato, informó que la institución cerrará el año con aproximadamente 1,200 millones de lempiras colocados en créditos para el sector…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPenZYM2ZsWFUzWDRxNGJ0SHBRMjhValVfN3JldVFQR25VaGFoWVVobmRmUFhpc2Z0ajhHTGpIVUJHM0o0YzQ3VjBCMXMxdWlVcXNkSmhXQjFWY1VzajJOOVBjV3JLT3pQTTNUS3VoMHAxUG5FbloycVppUTFFSDVGQ2V5QnlPOGdERktqemJjbEdxUjJKX3ZwSV9qMzJMWUNhN2lQdUdfeHJIcXkxMFF5b29GOTduRzFQOEtuNQ?oc=5",
-            "category": "Nacionales",
+            "category": "Economía",
             "publishedAt": "2026-12-21T13:42:31Z"
         },
         {
             "id": "2714bb09b59f69943dbd8490",
             "title": "¡Navidad es compartir! HCH y la AMDC llevan 2,000 deliciosos nacatamales a El Pedregal",
-            "summary": "",
+            "summary": "Familias de la colonia El Pedregal y sectores aledaños disfrutan de una nueva jornada de solidaridad con la entrega gratuita de nacatamales y café, como parte de la campaña navideña de HCH Multimedios.",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3OWx5bTh5UEZuX1ZJcVZYNUp3c3p0OG5jdEdMUHJvSmFXSWZJWm5iRVdlY2NteXRpRUdLNGNmM3p0clc5UVhKREhuRkcyMFZ5TE0wb2FIdlp4blYyd2Fab21RTEpXUWJlVkFlb2prelMyd00?oc=5",
             "category": "Nacionales",
@@ -3118,7 +3208,7 @@
         {
             "id": "d9b16586d31d5004c75f1884",
             "title": "Pescadores del caribe hondureño rechazan los cantos de sirena del petróleo",
-            "summary": "",
+            "summary": "«Hemos vivido sin petróleo», dice Héctor Raúl Rosales. «Después de Dios, dependemos del mar». Cortés y Atlántida, Honduras. La petrolera Talos Energy ya inició los...",
             "source": "Criterio.hn",
             "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTXZQNWpnX2xDN2FqemNCdXc4S1h0cXhmWUpzbm80NmJnOUNtX2ZLWFNaNENnQ2w3eDZScm5yODdtRDdNY3Vwd0tsck9scVRtYjIzM1N5UGxDb1J5UHowV3dJTmQ5Ujg0LV8ycWJ1NFV6U1pnb1RmaG1hYlRoVVowWDVnTXRVZWJDWlA4ZTB6ZDdEcHhkdXlRYXV0VQ?oc=5",
             "category": "Nacionales",
@@ -3296,6 +3386,15 @@
             "publishedAt": "2026-12-21T06:11:17Z"
         },
         {
+            "id": "7e8027ff4b10fb59e4f3ef79",
+            "title": "Motores de la productividad (II)",
+            "summary": "",
+            "source": "www.laprensa.hn",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLXQtdFQ3MWNlR0NJX1g4VVNGd0tZdEhGblZtc1ZQMmRhb1oyLUZGMVNtTkZiWGNDcFBxOHVzamg3Sk14R3J1R0ZmTmtuWmQzT3BfcC00NjBnX3pXeVFXSHBWZG9CNjJ0WGluX0lXQ3dodlZCYWNNZXM0SVkwV2hjUG00bTh6RmlEd1E?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-21T06:11:17Z"
+        },
+        {
             "id": "c9d83ba075115546c2836c8f",
             "title": "Apoyo a lo nuestro: Confianza abre más oportunidades a pequeños empresarios",
             "summary": "",
@@ -3391,24 +3490,6 @@
             "summary": "",
             "source": "ElHeraldo.hn",
             "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16TTJDRE8tYV9xZzNWcWh6bWR2N2E5dHhiVExpbWtrU3NZMHVvbjNmank5cU9wQVNVTW1WdU9KcC1XZ1pSSW13SDJFSFotc1ROMEhIR2NSc0pNRFRaaEhONm4xcjRfc0FpRHhnMmIxQnVjZzJiUVpwRG5LUQ?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-21T06:00:00Z"
-        },
-        {
-            "id": "079ff2c07c727e81ec88b69b",
-            "title": "Horóscopo de hoy anuncia dinero para Leo y un compromiso para Géminis",
-            "summary": "",
-            "source": "ElHeraldo.hn",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUxFa3Jkak5lZ0t1NVFCUDlQcEtEUmNCNW5mZENMN0ZoR2xuWHgtMDZtb2VlZXR6WU5BalFWVXYwQUQ3eUllMHdEbWlyUnc1a00tQ2g5cmpLcjJoMGlKV0xMM3lwWE1RQVprSmlpVlphY2lzUjRsV29QMnQtclVUSmdqYUpqMmhUay1ZUjFYa0l4dXZJdnFMTlE4MlpUZzI5VmJzRg?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-21T06:00:00Z"
-        },
-        {
-            "id": "7e8027ff4b10fb59e4f3ef79",
-            "title": "Motores de la productividad (II)",
-            "summary": "",
-            "source": "www.laprensa.hn",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLXQtdFQ3MWNlR0NJX1g4VVNGd0tZdEhGblZtc1ZQMmRhb1oyLUZGMVNtTkZiWGNDcFBxOHVzamg3Sk14R3J1R0ZmTmtuWmQzT3BfcC00NjBnX3pXeVFXSHBWZG9CNjJ0WGluX0lXQ3dodlZCYWNNZXM0SVkwV2hjUG00bTh6RmlEd1E?oc=5",
             "category": "Nacionales",
             "publishedAt": "2026-12-21T06:00:00Z"
         },
@@ -3677,7 +3758,7 @@
             "id": "86784e81d5d383a87c015c60",
             "title": "Eufórico festejo de los leoncitos, el llanto de Platense: Dubón el invitado de lujo",
             "summary": "",
-            "source": "LaPrensa.hn",
+            "source": "www.laprensa.hn",
             "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUEJhOVZsYjF0djRvNnNkWnVsSlAtdmxqQ3Q0cmdTRERMMXl2bmFXU3VyeTREXzh1OTFYWWZKcnJNWEU1blhsRjBDaU1ycmQ2eTJxVlJRTjhCU1pOYXA0OVA5anJ3TDJFWHlTM0tnSmhyWWx5d2RMcmc3ZHQwUS1SZ0poeVg2eVpLRVpuVThwTzRFdWtNTUc0RlhTUGRpYWNiY0NnYkxBS1d0QUFSMXhVazBXbElLUUVKNmticlpnWjN2Vlk?oc=5",
             "category": "Nacionales",
             "publishedAt": "2026-12-21T01:12:00Z"
@@ -3699,15 +3780,6 @@
             "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHU3am4yVkxYbno1dmJ4M2MxV3NVNGFvdGJoYVEyZzVYc0ZiaUMzOWF5S3JWZlQxNzVkVFN4Ukh3cmVoTE1OWUk4M2ZiVjgwZXp2WHI5TEJXeVdnNmJHMzlHMGNYZ1hPY2EzS1JXcU1uVWdKelVpeXBoUVdKR2tuTXFLMGk?oc=5",
             "category": "Nacionales",
             "publishedAt": "2026-12-21T01:03:18Z"
-        },
-        {
-            "id": "a79eb03ebd5a08c1be229375",
-            "title": "Eufórico festejo de los leoncitos, el llanto de Platense: Dubón el invitado de lujo",
-            "summary": "",
-            "source": "www.laprensa.hn",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2ZTOXV0Sk5zRUh5eUt1cGhuUjQ5MGticnhENHhNMENMc20tUHZ4Qm4yRnZxMVdkZ282clA3Y2p1anJNT0V6QTJNWTNRdVo5U0hVck1YR2FWb1pnUnZyWF9ucmRPS0p0MUhBZUFZcW1pSERxTnlrYnY0aUFiOVVBNVJKenRtT3BMUC0xdXprS24tTlRzVWpDb2YtcDQyYWtqM0pMWnlTYWJsM2c0VnRXUzIyN3B5OHVDNkZTT2V1Sk9rd2ZX?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-21T01:02:00Z"
         },
         {
             "id": "dbcac294539b8407a3f95585",
@@ -3739,7 +3811,7 @@
         {
             "id": "ea520e581f76bba8b72a6f32",
             "title": "¡Lo delató un video! Detienen en El Salvador a hondureño por presunto robo",
-            "summary": "",
+            "summary": "Un hondureño fue ubicado por las autoridades salvadoreñas luego de que un video difundido en redes sociales lo mostrara presuntamente hurtando una joya en un establecimiento comercial. El caso ocurrió en Sensuntepeque, departamento de…",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51akh1cXFlVkVSejV1YVNrV2xuZndWSU51Mmt6TVA0WnQwMGE1M1FKQWlGZmtsejFocm1Ba3YtQkQ5Rk1Zb091VHN3QUlNMEwwaGQwaFp5clY3UkpzZkpDM0ZlVUFPQzQ?oc=5",
             "category": "Sucesos",
@@ -3748,7 +3820,7 @@
         {
             "id": "b74aeaea882fe26f7e39e2b1",
             "title": "Cristiano Ronaldo guía al Al Nassr a la final con asistencia",
-            "summary": "",
+            "summary": "Cristiano Ronaldo volvió a demostrar su calidad futbolística al participar con una brillante asistencia en la victoria del Al Nassr sobre Al Kholood. El conjunto saudí ganó 2-0 y consiguió su clasificación a la final de la Supercopa de…",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TbVI3UjJ0dkxqbU91ZFA3TlQ4Ri1DMDVoOHJ2ZGwzbkJQeHR1X3hFWWlkcFBhWDI4REtFUE9KNnRIMVdFd1o1VlloUU9jYzZ2N1dIYVVueUxxMkczc1pRSTFUNm5GN2Y5YUk4?oc=5",
             "category": "Nacionales",
@@ -3784,7 +3856,7 @@
         {
             "id": "43382361c52bff0b7bc31003",
             "title": "Ocho muertos y siete heridos deja ataque armado en Colombia",
-            "summary": "",
+            "summary": "Una agresión armada en una zona rural del departamento de Risaralda dejó ocho personas muertas y otras siete heridas. Las autoridades investigan lo ocurrido, mientras crece la preocupación por la presencia de grupos criminales en esta…",
             "source": "HCH",
             "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xMTlvTHZKLVVGbm11YlJ2a19lNkhxWUc5bC1CQ2tpNVNkOHdEam1fa0lBVmFRbmpIZTRmMDdXTEN3eVZEcDRMM1RobVNyREczSHQwLXMtYWdNMXBvZEJ1Vzk0LWRjOEgwWUhxb0h3?oc=5",
             "category": "Sucesos",
@@ -3802,7 +3874,7 @@
         {
             "id": "406bdd55c9e704670f37ba91",
             "title": "Daniel Ortega cierra un 2026 de crisis, purgas y hermetismo sobre su salud, dicen expertos",
-            "summary": "",
+            "summary": "(EFE).- El presidente de Nicaragua, Daniel Ortega, de 81 años de edad y en el poder desde 2007, cierra 2026 en medio de una profunda crisis política, nuevas purgas internas en su círculo de poder y un estricto hermetismo oficial sobre su…",
             "source": "Radio America",
             "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRlVHRnBTOTliMU9qR1Vyd3pLUjhNdE5nZnN5VUZUZ3VLWlJGc0xfbnhubjVwekRxVjJmMGhuUFdSU0NrSC1GRVNPSmlERnhvMnVfbWhwVHNVZ2F1WndqNG5EdHdmN19zclFpdHdQeV9wS2F2d3NBQXdjYm5WY0gycmc3ZVRfcXdjNUxzaGJha3d5NmFmWTc4eTJHVE9QS0l2dFE5cUVkNy14eDhPRC1ZUjIzaDRHUzN4?oc=5",
             "category": "Nacionales",
@@ -4259,6 +4331,15 @@
             "publishedAt": "2026-12-20T21:01:53Z"
         },
         {
+            "id": "b8005023f5569bf348d91aa7",
+            "title": "Ambientazo en Trojes: Dos chicas roban suspiros, banderas y llenazo en el Raúl Moncada",
+            "summary": "",
+            "source": "www.laprensa.hn",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTGtRZTA2aUoybHZKVGltOWZXc29qWDhLOE9pR2pXZ3VNQ2ptMmZkLWlwYTZPUW9RSDZWN09oQXFwclQzSzJPS05LQ2oycE9GLXVUMWJmU1hVY0YyMlB0cXlmcU5Ea3NqM1praTZDeGotUGc5Y2V2aEpMbzg2eXJtUEowbU5IV0s3b3FGdFdGOXNUeWg5Y3pxcW1RYlZrSG02RmNyUmx3SzgwRFVJYmxQRlFoeWdWWnVCU0VVMkd4SkNkWkFV?oc=5",
+            "category": "Nacionales",
+            "publishedAt": "2026-12-20T20:58:00Z"
+        },
+        {
             "id": "f0c82f4439e956ac4b82e63f",
             "title": "Escándalo tras la final: influencer denuncia a esposa de futbolista del Olimpia",
             "summary": "",
@@ -4475,15 +4556,6 @@
             "publishedAt": "2026-12-20T18:31:00Z"
         },
         {
-            "id": "99eb82ad98f4a21a09452633",
-            "title": "Fin de temporada por lesión para defensa del AC Milan Mario Gila",
-            "summary": "",
-            "source": "Diario La Tribuna",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORHR2aEQtNG5yTmFpSmxJUUlnVXNCUkpwb2dkZUFUeDAwSDdKLU15dzBFelNGUVF1M0dWQnRwcXdZcWdwNXUtejBWS0ZjdzRqX2QycEt2M0s4YVZVd0VjMlZXc0hyUE40cE83NmdubV8zVVlJMlRKZ2NvdGxYaWhyQkxUdXdOTGhYV2FxQmpuSXBCS0RZSm10WjJuMU5ISlpZYk1r?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-20T18:30:57Z"
-        },
-        {
             "id": "9fd2aaa41fcc2f8b2d7a8cfd",
             "title": "¿Va al Marathon? Yustin Arboleda se despide entre lágrimas del Olimpia",
             "summary": "",
@@ -4655,15 +4727,6 @@
             "publishedAt": "2026-12-20T16:20:00Z"
         },
         {
-            "id": "b0dcc4b3eaceb0c59d492e76",
-            "title": "Terzic: «Nuestro mejor momento está por llegar, vamos por el buen camino»",
-            "summary": "",
-            "source": "Diario La Tribuna",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWJPZ3o3R3pVWlJtZTJlSm5ScWFZUGJPS2ViXzlIV0pzYUVXYUlabmpxYm11SHdUQmJHclJteGhGRXRjYzFrYm85ZjhMNFU5WHVOUkFjOVA4cnVkMTdNYnlhR2RRaDd5ajVTOWZzeUVYUHJneW1vblJfQXFzUzlZS0lFZ211TzBycFkwQi1JamVxUnFpT2kzVXRjd2s3a3VRODlnMzRXQmdoQQ?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-20T16:15:26Z"
-        },
-        {
             "id": "352368cbbbd67a10077bea20",
             "title": "Ejército de Estados Unidos destruye supuesta narcolancha en el Pacífico",
             "summary": "",
@@ -4763,15 +4826,6 @@
             "publishedAt": "2026-12-20T15:01:42Z"
         },
         {
-            "id": "7e2d52ad9ec2438d1e72134c",
-            "title": "El papa desea que la tregua de la guerra en Ucrania se convierta en permanente",
-            "summary": "",
-            "source": "Diario La Tribuna",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc0cyWjRXekhvekVCNkJWaXRQZ2hoMlE3cHdiZ3h3cTFVWjRUa0w1RE1WbDJYVkFONWlOZGVqdnFveFYzMFlOUmZ1NENzUTVWUjhDQW9wYjZYTVRaUmlKOHQ3dlNXVEQyVnVPRkVHbzk3aUNNcTZKaXpickZMR0x5Z1FOTi1tV3VZZVl2MV9WQVpPdUI0MTJxYUZ2dk9jTjBmYUg4NHFCTXZ4OEdZMVJYZmNPYTB0dw?oc=5",
-            "category": "Internacionales",
-            "publishedAt": "2026-12-20T15:00:32Z"
-        },
-        {
             "id": "e1ca79b5d7ea787c169762ac",
             "title": "Asociación Artículo 19 sitúa la canasta básica hondureña en 17 mil lempiras mensuales y no como asegura la SDE",
             "summary": "Radio América. El presidente de la Asociación de Protección al Consumidor Artículo 19, Darwin Ponce, este domingo se refirió sobre lo manifestado por el ministro de Desarrollo Económico, Eddy Ordóñez, quien aseguró que la canasta básica de…",
@@ -4825,15 +4879,6 @@
             "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXlRVjJUZmJmWjU3Qy0xTnlXT0RlSXdEcl90enI0MDNVSTFPMGJKV1pPRDNhTjFjeG8zOTZKdHNPSmR6WGlYaU81anFobzFoMlJtNDlXejFBVEZFTTZKd3ZOdktHSzgtWmdNYzVSMG92M3drdzRyei1tQUNmbFQ2RDBXbnlvMWY5dkxsSFlQSFE4bENyemJyYTBSNVQ4N2NLbVgwS3RteDNRVVVxUFcwM2Z5OHZMSUZtNmlLM3U5dTZDaUE?oc=5",
             "category": "Tiempo",
             "publishedAt": "2026-12-20T14:20:31Z"
-        },
-        {
-            "id": "5cc00b055e190102510b036b",
-            "title": "Domingo 20 de diciembre de 2026",
-            "summary": "",
-            "source": "HCH",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdm0yd2p0QW9WNUIzZjlHR0VmQUFpZUozbEJ1SWxWSHFaVW9wM0pMNGpTTjdZVThhVjRSMS1IMFdqb2hvZHhiYzlCd2ZFekU1dmcxdkxnMEM5LTJhWWFaZ2xkZEhqYm5IQXh2SVY0YTJsMHMtOVpfbVBfTE5PQkFNQUdR?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-20T14:12:42Z"
         },
         {
             "id": "d518f80da3ed2e0537a236b0",
@@ -4906,61 +4951,6 @@
             "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmp2ZnB0ZjBMSnZJOUN2Tmt0NzMzYXZQV1BZRm9GSTdVYUlwWTRCa0FpMVBWNHhHS2YwaHVpTm1xUEZYVXE4NGxUSEFWRGNwcHJhZlZUdk1qZUIxNzhHSnRvMEtHbkRnQzNGZm1rd1l6V2dpcWFHbEJEWnc4QzRyaS1Kd1dGd0g2V1lZVjB1UHR4LXc?oc=5",
             "category": "Sucesos",
             "publishedAt": "2026-12-20T13:30:51Z"
-        },
-        {
-            "id": "e1975c4d0cb0e09faf481074",
-            "title": "¿Lluvia o sol? Así estará el clima en Honduras este domingo",
-            "summary": "",
-            "source": "Diario Tiempo de Honduras",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16b2toTmtLOTg4Tkc2VEZRYUR5eElubmpBMXo0Yi0zMldEV3NSMzBNTjQzQjNwdzN1dV9WVkZfTWNlUERDSWhTbVlodk82cy1XNXRVeUZlV0NnMi03TUN6Q1RZRUgxN0Q1WFF1cjhUVGxDbW1xZ2c?oc=5",
-            "category": "Tiempo",
-            "publishedAt": "2026-12-20T13:00:06Z"
-        },
-        {
-            "id": "875be0d59d6cbf197eef2255",
-            "title": "Marco Rubio dice que el cambio en Cuba «tomará tiempo» y no sucederá en un solo evento",
-            "summary": "(EFE).- El secretario de Estado de Estados Unidos, Marco Rubio, expresó que el cambio en Cuba «tomará tiempo» y no sucederá en un solo evento, según una entrevista publicada por Fox News este sábado, en medio de crecientes reportes sobre…",
-            "source": "Radio America",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHBHUWNCdmFHeEQxTUZNT2NYV2ktcE5ZMXZkNkVTSGpuT1RVTUZTVEptdDMyc3RfWEkwQlA1TGROcUJDWkE5RDdDLU5UMXB2aEpuMkt6ODg1dVFfNzBsaE5KUjlKazBCQVZpMTZRVGxiRUFVQTg2Y3ZCX0dudkMtbmNVWkdiX1lfXzZSYWdVakFkblhLc2g5TWw5d1hYY0Z3a0g5VllhcWI1anpobWZ5dA?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-20T12:56:15Z"
-        },
-        {
-            "id": "c61194f00fadc6c86a55d74b",
-            "title": "Supremo y Alofoke protagonizan tenso momento en pleno en vivo",
-            "summary": "",
-            "source": "Televicentro",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzRFcXBhSDVmb3A3LVkwblVDRUxnRmpvbXptX3VUMXRSN0RQWUxqNWUteHo0RWFHbmRDNUZLaGsxd1dtM3ExRnA5eEE4MFdVZi02bkRUVlotLWcwSjdDLVpHWl91dWFpSWx6RnVqX2RiVW9qamVKczZhNmp4V21iVmNaZ05qSG0tYUdndm8wcmkzeWJMa3FETGoxdXpnRE1fYVdF?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-20T12:54:00Z"
-        },
-        {
-            "id": "55596fac0fcea1dae7411cc1",
-            "title": "autoridades unag",
-            "summary": "",
-            "source": "www.laprensa.hn",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZYlBqbXVlZTdKWUFYWnZXeE4tOFNiYVRZNzNfZXVGUk5YMXltb3JkM2ItdGtWNXQwRlB5N2ZCbkQ2SEp0WEZEYWxvWjVYR2FGcTRqbnRCN2E3V1c2TWd1SVVUTHotUnNpS0E?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-20T12:52:46Z",
-            "categoryReviewed": true
-        },
-        {
-            "id": "af66f14c86224d8dc0029bbe",
-            "title": "Clima en Honduras: estas zonas tendrán lluvias y temperaturas de hasta 38 grados",
-            "summary": "",
-            "source": "Radio HRN",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDd6MUZ5d2hIZWdjeEVVMGdiVnRxSVhNX25oN0NrQUNKb3NwdVZHanlETzRBbkw0WVJTOUhWSVFDcEc0OVV1aUV2aWFGSDVhUFNUOGNxRGpzbVVueVU5RXRqR2JFQ2JJMU9NNUhBZ0VFQ3I1WGQ0a1kxNVdFa2hKX3lGOUlXLWl5V2hLMThxVGZVLTBhMzk2VmFWbXJWUjYydnN1RGZzOA?oc=5",
-            "category": "Tiempo",
-            "publishedAt": "2026-12-20T12:41:42Z"
-        },
-        {
-            "id": "f88df0ef4b0029008f2a1865",
-            "title": "Honduras celebró el tercer Guante de Oro de Mauricio Dubón en 2026",
-            "summary": "(EFE).- El beisbolista hondureño Mauricio Dubón, quien a los quince años de edad viajó a Estados Unidos para continuar con sus estudios secundarios, ha cerrado 2026 con un tercer Guante de Oro y un nuevo contrato, por tres temporadas, con…",
-            "source": "Radio America",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLU5CaE1BV1hWWWxORjRhTEl6M0pGT0ZVdmJ3cDVHWUhzbFZFaUt6TjFoSmhLVHZhUVpEVGdVZ2lVeEtBdmhqZGtZOGd1Q2FUOUh2ZGZUZG9USTNGR0dINmFHQmVUS2dfWVQwQXRJcTZLRlhCWUFaSDhxZldkb2FZcERPTGxaNmJLVDA5RXFoNDVLOFVqUzVBbzlKQQ?oc=5",
-            "category": "Nacionales",
-            "publishedAt": "2026-12-20T12:26:15Z"
         }
     ]
 }
