@@ -529,14 +529,14 @@
   },
   {
     "fecha": "2026-12-24",
-    "valor": "7,179,176",
-    "complemento": "Poblacion edad de Trabajar",
-    "fuente": "Instituto Nacional de Estadística (INE).  Encuesta Permanente de Hogares de Propósitos Múltiples, LXI 2018.",
-    "enlace": "",
-    "periodo": "Año estadístico 2018",
+    "valor": "2,353",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
     "lugar": "Honduras",
-    "datoc": "Honduras · 2018",
-    "interpretacion": "Poblacion edad de Trabajar para Honduras, según el cuadro estadístico de 2018. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "datoc": "Honduras · ene-nov 2026",
+    "interpretacion": "Total nacional de registros de homicidios reportados por SEPOL del 1 de enero al 30 de noviembre de 2026. Corresponde a la suma de los 298 municipios; cifra preliminar, no tasa de homicidios."
   },
   {
     "fecha": "2026-12-25",
@@ -573,14 +573,14 @@
   },
   {
     "fecha": "2026-12-28",
-    "valor": "2,353",
-    "complemento": "Homicidios registrados",
-    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
-    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
-    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "valor": "7,179,176",
+    "complemento": "Poblacion edad de Trabajar",
+    "fuente": "Instituto Nacional de Estadística (INE).  Encuesta Permanente de Hogares de Propósitos Múltiples, LXI 2018.",
+    "enlace": "",
+    "periodo": "Año estadístico 2018",
     "lugar": "Honduras",
-    "datoc": "Honduras · ene-nov 2026",
-    "interpretacion": "Total nacional de registros de homicidios reportados por SEPOL del 1 de enero al 30 de noviembre de 2026. Corresponde a la suma de los 298 municipios; cifra preliminar, no tasa de homicidios."
+    "datoc": "Honduras · 2018",
+    "interpretacion": "Poblacion edad de Trabajar para Honduras, según el cuadro estadístico de 2018. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
   },
   {
     "fecha": "2026-12-29",
@@ -914,14 +914,14 @@
   },
   {
     "fecha": "2027-01-28",
-    "valor": "1,602,446",
-    "complemento": "Poblacion Economicamente Activa: Mujer",
-    "fuente": "Instituto Nacional de Estadística (INE). LXV Encuesta Permanente de Hogares de Propósitos Múltiples, 2019.",
-    "enlace": "",
-    "periodo": "Año estadístico 2019",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2019",
-    "interpretacion": "Poblacion Economicamente Activa: Mujer para Honduras, según el cuadro estadístico de 2019. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "27",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Roatán, Islas de la Bahía",
+    "datoc": "Roatán · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 27 registros de homicidios en el municipio de Roatán, departamento de Islas de la Bahía, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-01-29",
@@ -1090,14 +1090,14 @@
   },
   {
     "fecha": "2027-02-13",
-    "valor": "6.7%",
-    "complemento": "Tasa de Desempleo Abierto",
-    "fuente": "Instituto Nacional de Estadística (INE). LVIII Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2017.",
-    "enlace": "https://ine.gob.hn/wp-content/uploads/2025/04/Cuadro-Resumen-2017.xlsx",
-    "periodo": "Año estadístico 2017",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2017",
-    "interpretacion": "Tasa de Desempleo Abierto para Honduras, según el cuadro estadístico de 2017. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "14",
+    "complemento": "Homicidios más registrados respecto a 2025",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "Enero-noviembre de 2025 y 2026",
+    "lugar": "Choloma, Cortés",
+    "datoc": "Choloma · ene-nov 2025/2026",
+    "interpretacion": "En Choloma, Cortés, SEPOL registró 36 homicidios de enero a noviembre de 2025 y 50 en los mismos meses de 2026. Diferencia absoluta de 14 registros; datos 2026 preliminares. No es una comparación de tasas ni de años completos."
   },
   {
     "fecha": "2027-02-14",
@@ -1222,14 +1222,14 @@
   },
   {
     "fecha": "2027-02-25",
-    "valor": "74.0%",
-    "complemento": "Tasa de Participación Masculina",
-    "fuente": "Instituto Nacional de Estadística (INE). LIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2016.",
-    "enlace": "",
-    "periodo": "Año estadístico 2016",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2016",
-    "interpretacion": "Tasa de Participación Masculina para Honduras, según el cuadro estadístico de 2016. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "16",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Nacaome, Valle",
+    "datoc": "Nacaome · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 16 registros de homicidios en el municipio de Nacaome, departamento de Valle, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-02-26",
@@ -1365,14 +1365,14 @@
   },
   {
     "fecha": "2027-03-10",
-    "valor": "9,898,279",
-    "complemento": "Población Total",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXI Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2024.",
-    "enlace": "",
-    "periodo": "Año estadístico 2024",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2024",
-    "interpretacion": "Población Total para Honduras, según el cuadro estadístico de 2024. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "4",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Ocotepeque, Ocotepeque",
+    "datoc": "Ocotepeque · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 4 registros de homicidios en el municipio de Ocotepeque, departamento de Ocotepeque, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-03-11",
@@ -1486,14 +1486,14 @@
   },
   {
     "fecha": "2027-03-21",
-    "valor": "4,618,183",
-    "complemento": "Poblacion Total: Hombre",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2023.",
-    "enlace": "",
-    "periodo": "Año estadístico 2023",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2023",
-    "interpretacion": "Poblacion Total: Hombre para Honduras, según el cuadro estadístico de 2023. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "4",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Puerto Lempira, Gracias a Dios",
+    "datoc": "Puerto Lempira · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 4 registros de homicidios en el municipio de Puerto Lempira, departamento de Gracias a Dios, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-03-22",
@@ -1563,14 +1563,14 @@
   },
   {
     "fecha": "2027-03-28",
-    "valor": "3.4",
-    "complemento": "Personas por Hogar",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2026.",
-    "enlace": "",
-    "periodo": "Año estadístico 2026",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2026",
-    "interpretacion": "Personas por Hogar para Honduras, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "47",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Choluteca, Choluteca",
+    "datoc": "Choluteca · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 47 registros de homicidios en el municipio de Choluteca, departamento de Choluteca, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-03-29",
@@ -1640,14 +1640,14 @@
   },
   {
     "fecha": "2027-04-04",
-    "valor": "1,233,163",
-    "complemento": "Poblacion en edad de 5 a 17 años: Mujer",
-    "fuente": "Instituto Nacional de Estadística (INE). LVIII Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2017.",
-    "enlace": "https://ine.gob.hn/wp-content/uploads/2025/04/Cuadro-Resumen-2017.xlsx",
-    "periodo": "Año estadístico 2017",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2017",
-    "interpretacion": "Poblacion en edad de 5 a 17 años: Mujer para Honduras, según el cuadro estadístico de 2017. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "19",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Gracias, Lempira",
+    "datoc": "Gracias · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 19 registros de homicidios en el municipio de Gracias, departamento de Lempira, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-04-05",
@@ -1827,14 +1827,14 @@
   },
   {
     "fecha": "2027-04-21",
-    "valor": "1,683,644",
-    "complemento": "No Asalariados",
-    "fuente": "Instituto Nacional de Estadística (INE). LXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Octubre 2021",
-    "enlace": "",
-    "periodo": "Año estadístico 2021",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2021",
-    "interpretacion": "No Asalariados para Honduras, según el cuadro estadístico de 2021. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "25",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Guaimaca, Francisco Morazán",
+    "datoc": "Guaimaca · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 25 registros de homicidios en el municipio de Guaimaca, departamento de Francisco Morazán, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-04-22",
@@ -2003,14 +2003,14 @@
   },
   {
     "fecha": "2027-05-07",
-    "valor": "981,452",
-    "complemento": "Poblacion edad de Trabajar",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2026.",
-    "enlace": "",
-    "periodo": "Año estadístico 2026",
-    "lugar": "Distrito Central",
-    "datoc": "Distrito Central · 2026",
-    "interpretacion": "Poblacion edad de Trabajar para Distrito Central, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "22",
+    "complemento": "Homicidios más registrados respecto a 2025",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "Enero-noviembre de 2025 y 2026",
+    "lugar": "El Progreso, Yoro",
+    "datoc": "El Progreso · ene-nov 2025/2026",
+    "interpretacion": "En El Progreso, Yoro, SEPOL registró 42 homicidios de enero a noviembre de 2025 y 64 en los mismos meses de 2026. Diferencia absoluta de 22 registros; datos 2026 preliminares. No es una comparación de tasas ni de años completos."
   },
   {
     "fecha": "2027-05-08",
@@ -2124,14 +2124,14 @@
   },
   {
     "fecha": "2027-05-18",
-    "valor": "2,441,067",
-    "complemento": "Asalariados",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Julio 2025.",
-    "enlace": "",
-    "periodo": "Año estadístico 2025",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2025",
-    "interpretacion": "Asalariados para Honduras, según el cuadro estadístico de 2025. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "62",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Comayagua, Comayagua",
+    "datoc": "Comayagua · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 62 registros de homicidios en el municipio de Comayagua, departamento de Comayagua, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-05-19",
@@ -2179,14 +2179,14 @@
   },
   {
     "fecha": "2027-05-23",
-    "valor": "53.6%",
-    "complemento": "Tasa de Participación Total",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2026.",
-    "enlace": "",
-    "periodo": "Año estadístico 2026",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2026",
-    "interpretacion": "Tasa de Participación Total para Honduras, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "13",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Santa Rosa de Copán, Copán",
+    "datoc": "Santa Rosa de Copán · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 13 registros de homicidios en el municipio de Santa Rosa de Copán, departamento de Copán, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-05-24",
@@ -2267,14 +2267,14 @@
   },
   {
     "fecha": "2027-05-31",
-    "valor": "3,722,370",
-    "complemento": "Ocupados",
-    "fuente": "Instituto Nacional de Estadística (INE). LXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Octubre 2021",
-    "enlace": "",
-    "periodo": "Año estadístico 2021",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2021",
-    "interpretacion": "Ocupados para Honduras, según el cuadro estadístico de 2021. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "61",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "La Ceiba, Atlántida",
+    "datoc": "La Ceiba · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 61 registros de homicidios en el municipio de La Ceiba, departamento de Atlántida, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-06-01",
@@ -2476,14 +2476,14 @@
   },
   {
     "fecha": "2027-06-19",
-    "valor": "3.8",
-    "complemento": "Personas por Hogar",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXI Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2024.",
-    "enlace": "",
-    "periodo": "Año estadístico 2024",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2024",
-    "interpretacion": "Personas por Hogar para Honduras, según el cuadro estadístico de 2024. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "5",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Intibucá, Intibucá",
+    "datoc": "Intibucá · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 5 registros de homicidios en el municipio de Intibucá, departamento de Intibucá, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-06-20",
@@ -2520,14 +2520,14 @@
   },
   {
     "fecha": "2027-06-23",
-    "valor": "223,829",
-    "complemento": "Trabajo infantil: Niños",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2022.",
-    "enlace": "",
-    "periodo": "Año estadístico 2022",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2022",
-    "interpretacion": "Trabajo infantil: Niños para Honduras, según el cuadro estadístico de 2022. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "16",
+    "complemento": "Homicidios más registrados respecto a 2025",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "Enero-noviembre de 2025 y 2026",
+    "lugar": "Nueva Arcadia, Copán",
+    "datoc": "Nueva Arcadia · ene-nov 2025/2026",
+    "interpretacion": "En Nueva Arcadia, Copán, SEPOL registró 36 homicidios de enero a noviembre de 2025 y 52 en los mismos meses de 2026. Diferencia absoluta de 16 registros; datos 2026 preliminares. No es una comparación de tasas ni de años completos."
   },
   {
     "fecha": "2027-06-24",
@@ -2674,14 +2674,14 @@
   },
   {
     "fecha": "2027-07-07",
-    "valor": "194,944",
-    "complemento": "Trabajo infantil",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2026.",
-    "enlace": "",
-    "periodo": "Año estadístico 2026",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2026",
-    "interpretacion": "Trabajo infantil para Honduras, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "46",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Danlí, El Paraíso",
+    "datoc": "Danlí · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 46 registros de homicidios en el municipio de Danlí, departamento de El Paraíso, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-07-08",
@@ -2773,14 +2773,14 @@
   },
   {
     "fecha": "2027-07-16",
-    "valor": "58.2%",
-    "complemento": "Tasa de Participación Total",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Julio 2025.",
-    "enlace": "",
-    "periodo": "Año estadístico 2025",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2025",
-    "interpretacion": "Tasa de Participación Total para Honduras, según el cuadro estadístico de 2025. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "8",
+    "complemento": "Homicidios menos registrados respecto a 2025",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "Enero-noviembre de 2025 y 2026",
+    "lugar": "Catacamas, Olancho",
+    "datoc": "Catacamas · ene-nov 2025/2026",
+    "interpretacion": "En Catacamas, Olancho, SEPOL registró 58 homicidios de enero a noviembre de 2025 y 50 en los mismos meses de 2026. Diferencia absoluta de 8 registros; datos 2026 preliminares. No es una comparación de tasas ni de años completos."
   },
   {
     "fecha": "2027-07-17",
@@ -2927,14 +2927,14 @@
   },
   {
     "fecha": "2027-07-30",
-    "valor": "1,307,487",
-    "complemento": "Población en edad de 5 a 17 años: Mujer",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXI Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2024.",
-    "enlace": "",
-    "periodo": "Año estadístico 2024",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2024",
-    "interpretacion": "Población en edad de 5 a 17 años: Mujer para Honduras, según el cuadro estadístico de 2024. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "45",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Tocoa, Colón",
+    "datoc": "Tocoa · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 45 registros de homicidios en el municipio de Tocoa, departamento de Colón, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-07-31",
@@ -3059,14 +3059,14 @@
   },
   {
     "fecha": "2027-08-11",
-    "valor": "3,560,124",
-    "complemento": "Poblacion edad de Trabajar: Mujer",
-    "fuente": "Instituto Nacional de Estadística (INE). LXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Octubre 2021",
-    "enlace": "",
-    "periodo": "Año estadístico 2021",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2021",
-    "interpretacion": "Poblacion edad de Trabajar: Mujer para Honduras, según el cuadro estadístico de 2021. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "43",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Yoro, Yoro",
+    "datoc": "Yoro · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 43 registros de homicidios en el municipio de Yoro, departamento de Yoro, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-08-12",
@@ -3180,14 +3180,14 @@
   },
   {
     "fecha": "2027-08-22",
-    "valor": "225,179",
-    "complemento": "Trabajo infantil",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2023.",
-    "enlace": "",
-    "periodo": "Año estadístico 2023",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2023",
-    "interpretacion": "Trabajo infantil para Honduras, según el cuadro estadístico de 2023. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "8",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Santa Bárbara, Santa Bárbara",
+    "datoc": "Santa Bárbara · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 8 registros de homicidios en el municipio de Santa Bárbara, departamento de Santa Bárbara, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-08-23",
@@ -3356,14 +3356,14 @@
   },
   {
     "fecha": "2027-09-07",
-    "valor": "1,186,211",
-    "complemento": "Total Viviendas",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2026.",
-    "enlace": "",
-    "periodo": "Año estadístico 2026",
-    "lugar": "Resto urbano",
-    "datoc": "Resto urbano · 2026",
-    "interpretacion": "Total Viviendas para Resto urbano, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "4",
+    "complemento": "Homicidios menos registrados respecto a 2025",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "Enero-noviembre de 2025 y 2026",
+    "lugar": "Trujillo, Colón",
+    "datoc": "Trujillo · ene-nov 2025/2026",
+    "interpretacion": "En Trujillo, Colón, SEPOL registró 42 homicidios de enero a noviembre de 2025 y 38 en los mismos meses de 2026. Diferencia absoluta de 4 registros; datos 2026 preliminares. No es una comparación de tasas ni de años completos."
   },
   {
     "fecha": "2027-09-08",
@@ -3422,14 +3422,14 @@
   },
   {
     "fecha": "2027-09-13",
-    "valor": "211,015",
-    "complemento": "Desocupados",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Julio 2025.",
-    "enlace": "",
-    "periodo": "Año estadístico 2025",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2025",
-    "interpretacion": "Desocupados para Honduras, según el cuadro estadístico de 2025. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "5",
+    "complemento": "Homicidios más registrados respecto a 2025",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "Enero-noviembre de 2025 y 2026",
+    "lugar": "Teupasentí, El Paraíso",
+    "datoc": "Teupasentí · ene-nov 2025/2026",
+    "interpretacion": "En Teupasentí, El Paraíso, SEPOL registró 12 homicidios de enero a noviembre de 2025 y 17 en los mismos meses de 2026. Diferencia absoluta de 5 registros; datos 2026 preliminares. No es una comparación de tasas ni de años completos."
   },
   {
     "fecha": "2027-09-14",
@@ -3620,14 +3620,14 @@
   },
   {
     "fecha": "2027-10-01",
-    "valor": "3,269,481",
-    "complemento": "Poblacion edad de Trabajar: Hombre",
-    "fuente": "Instituto Nacional de Estadística (INE). LVIII Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2017.",
-    "enlace": "https://ine.gob.hn/wp-content/uploads/2025/04/Cuadro-Resumen-2017.xlsx",
-    "periodo": "Año estadístico 2017",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2017",
-    "interpretacion": "Poblacion edad de Trabajar: Hombre para Honduras, según el cuadro estadístico de 2017. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "3",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Marcala, La Paz",
+    "datoc": "Marcala · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 3 registros de homicidios en el municipio de Marcala, departamento de La Paz, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-10-02",
@@ -3752,14 +3752,14 @@
   },
   {
     "fecha": "2027-10-13",
-    "valor": "40.0%",
-    "complemento": "Tasa de Participación Femenina",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2023.",
-    "enlace": "",
-    "periodo": "Año estadístico 2023",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2023",
-    "interpretacion": "Tasa de Participación Femenina para Honduras, según el cuadro estadístico de 2023. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "50",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Juticalpa, Olancho",
+    "datoc": "Juticalpa · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 50 registros de homicidios en el municipio de Juticalpa, departamento de Olancho, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-10-14",
@@ -3873,14 +3873,14 @@
   },
   {
     "fecha": "2027-10-24",
-    "valor": "2,511,990",
-    "complemento": "Poblacion en edad de 5 a 17 años",
-    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Julio 2025.",
-    "enlace": "",
-    "periodo": "Año estadístico 2025",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2025",
-    "interpretacion": "Poblacion en edad de 5 a 17 años para Honduras, según el cuadro estadístico de 2025. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "37",
+    "complemento": "Homicidios registrados",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "1 de enero al 30 de noviembre de 2026",
+    "lugar": "Puerto Cortés, Cortés",
+    "datoc": "Puerto Cortés · ene-nov 2026",
+    "interpretacion": "SEPOL reporta 37 registros de homicidios en el municipio de Puerto Cortés, departamento de Cortés, entre enero y noviembre de 2026. Es un conteo preliminar, no una tasa ni una medida de riesgo individual."
   },
   {
     "fecha": "2027-10-25",
@@ -3939,14 +3939,14 @@
   },
   {
     "fecha": "2027-10-30",
-    "valor": "L 3,562.66",
-    "complemento": "Ingreso Percapita de los Hogares",
-    "fuente": "Instituto Nacional de Estadística (INE). LXV Encuesta Permanente de Hogares de Propósitos Múltiples, 2019.",
-    "enlace": "",
-    "periodo": "Año estadístico 2019",
-    "lugar": "Honduras",
-    "datoc": "Honduras · 2019",
-    "interpretacion": "Ingreso Percapita de los Hogares para Honduras, según el cuadro estadístico de 2019. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+    "valor": "7",
+    "complemento": "Homicidios menos registrados respecto a 2025",
+    "fuente": "Policía Nacional de Honduras, Sistema Estadístico Policial en Línea (SEPOL). Incidencia por municipio por tipo de incidencia/delito. Datos 2026 preliminares, sujetos a validación interinstitucional.",
+    "enlace": "https://www.sepol.hn/sepol-estadisticas-incidencia-delito-municipio.php",
+    "periodo": "Enero-noviembre de 2025 y 2026",
+    "lugar": "Siguatepeque, Comayagua",
+    "datoc": "Siguatepeque · ene-nov 2025/2026",
+    "interpretacion": "En Siguatepeque, Comayagua, SEPOL registró 27 homicidios de enero a noviembre de 2025 y 20 en los mismos meses de 2026. Diferencia absoluta de 7 registros; datos 2026 preliminares. No es una comparación de tasas ni de años completos."
   },
   {
     "fecha": "2027-10-31",
@@ -4123,5 +4123,280 @@
     "lugar": "Honduras",
     "datoc": "Honduras · 2026",
     "interpretacion": "Inactivos para Honduras, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-16",
+    "valor": "1,602,446",
+    "complemento": "Poblacion Economicamente Activa: Mujer",
+    "fuente": "Instituto Nacional de Estadística (INE). LXV Encuesta Permanente de Hogares de Propósitos Múltiples, 2019.",
+    "enlace": "",
+    "periodo": "Año estadístico 2019",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2019",
+    "interpretacion": "Poblacion Economicamente Activa: Mujer para Honduras, según el cuadro estadístico de 2019. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-17",
+    "valor": "6.7%",
+    "complemento": "Tasa de Desempleo Abierto",
+    "fuente": "Instituto Nacional de Estadística (INE). LVIII Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2017.",
+    "enlace": "https://ine.gob.hn/wp-content/uploads/2025/04/Cuadro-Resumen-2017.xlsx",
+    "periodo": "Año estadístico 2017",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2017",
+    "interpretacion": "Tasa de Desempleo Abierto para Honduras, según el cuadro estadístico de 2017. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-18",
+    "valor": "74.0%",
+    "complemento": "Tasa de Participación Masculina",
+    "fuente": "Instituto Nacional de Estadística (INE). LIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2016.",
+    "enlace": "",
+    "periodo": "Año estadístico 2016",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2016",
+    "interpretacion": "Tasa de Participación Masculina para Honduras, según el cuadro estadístico de 2016. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-19",
+    "valor": "9,898,279",
+    "complemento": "Población Total",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXI Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2024.",
+    "enlace": "",
+    "periodo": "Año estadístico 2024",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2024",
+    "interpretacion": "Población Total para Honduras, según el cuadro estadístico de 2024. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-20",
+    "valor": "4,618,183",
+    "complemento": "Poblacion Total: Hombre",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2023.",
+    "enlace": "",
+    "periodo": "Año estadístico 2023",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2023",
+    "interpretacion": "Poblacion Total: Hombre para Honduras, según el cuadro estadístico de 2023. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-21",
+    "valor": "3.4",
+    "complemento": "Personas por Hogar",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2026.",
+    "enlace": "",
+    "periodo": "Año estadístico 2026",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2026",
+    "interpretacion": "Personas por Hogar para Honduras, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-22",
+    "valor": "1,233,163",
+    "complemento": "Poblacion en edad de 5 a 17 años: Mujer",
+    "fuente": "Instituto Nacional de Estadística (INE). LVIII Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2017.",
+    "enlace": "https://ine.gob.hn/wp-content/uploads/2025/04/Cuadro-Resumen-2017.xlsx",
+    "periodo": "Año estadístico 2017",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2017",
+    "interpretacion": "Poblacion en edad de 5 a 17 años: Mujer para Honduras, según el cuadro estadístico de 2017. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-23",
+    "valor": "1,683,644",
+    "complemento": "No Asalariados",
+    "fuente": "Instituto Nacional de Estadística (INE). LXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Octubre 2021",
+    "enlace": "",
+    "periodo": "Año estadístico 2021",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2021",
+    "interpretacion": "No Asalariados para Honduras, según el cuadro estadístico de 2021. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-24",
+    "valor": "981,452",
+    "complemento": "Poblacion edad de Trabajar",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2026.",
+    "enlace": "",
+    "periodo": "Año estadístico 2026",
+    "lugar": "Distrito Central",
+    "datoc": "Distrito Central · 2026",
+    "interpretacion": "Poblacion edad de Trabajar para Distrito Central, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-25",
+    "valor": "2,441,067",
+    "complemento": "Asalariados",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Julio 2025.",
+    "enlace": "",
+    "periodo": "Año estadístico 2025",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2025",
+    "interpretacion": "Asalariados para Honduras, según el cuadro estadístico de 2025. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-26",
+    "valor": "53.6%",
+    "complemento": "Tasa de Participación Total",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2026.",
+    "enlace": "",
+    "periodo": "Año estadístico 2026",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2026",
+    "interpretacion": "Tasa de Participación Total para Honduras, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-27",
+    "valor": "3,722,370",
+    "complemento": "Ocupados",
+    "fuente": "Instituto Nacional de Estadística (INE). LXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Octubre 2021",
+    "enlace": "",
+    "periodo": "Año estadístico 2021",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2021",
+    "interpretacion": "Ocupados para Honduras, según el cuadro estadístico de 2021. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-28",
+    "valor": "3.8",
+    "complemento": "Personas por Hogar",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXI Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2024.",
+    "enlace": "",
+    "periodo": "Año estadístico 2024",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2024",
+    "interpretacion": "Personas por Hogar para Honduras, según el cuadro estadístico de 2024. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-29",
+    "valor": "223,829",
+    "complemento": "Trabajo infantil: Niños",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2022.",
+    "enlace": "",
+    "periodo": "Año estadístico 2022",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2022",
+    "interpretacion": "Trabajo infantil: Niños para Honduras, según el cuadro estadístico de 2022. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-11-30",
+    "valor": "194,944",
+    "complemento": "Trabajo infantil",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2026.",
+    "enlace": "",
+    "periodo": "Año estadístico 2026",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2026",
+    "interpretacion": "Trabajo infantil para Honduras, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-12-01",
+    "valor": "58.2%",
+    "complemento": "Tasa de Participación Total",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Julio 2025.",
+    "enlace": "",
+    "periodo": "Año estadístico 2025",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2025",
+    "interpretacion": "Tasa de Participación Total para Honduras, según el cuadro estadístico de 2025. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-12-02",
+    "valor": "1,307,487",
+    "complemento": "Población en edad de 5 a 17 años: Mujer",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXI Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2024.",
+    "enlace": "",
+    "periodo": "Año estadístico 2024",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2024",
+    "interpretacion": "Población en edad de 5 a 17 años: Mujer para Honduras, según el cuadro estadístico de 2024. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-12-03",
+    "valor": "3,560,124",
+    "complemento": "Poblacion edad de Trabajar: Mujer",
+    "fuente": "Instituto Nacional de Estadística (INE). LXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Octubre 2021",
+    "enlace": "",
+    "periodo": "Año estadístico 2021",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2021",
+    "interpretacion": "Poblacion edad de Trabajar: Mujer para Honduras, según el cuadro estadístico de 2021. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-12-04",
+    "valor": "225,179",
+    "complemento": "Trabajo infantil",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2023.",
+    "enlace": "",
+    "periodo": "Año estadístico 2023",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2023",
+    "interpretacion": "Trabajo infantil para Honduras, según el cuadro estadístico de 2023. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-12-05",
+    "valor": "1,186,211",
+    "complemento": "Total Viviendas",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2026.",
+    "enlace": "",
+    "periodo": "Año estadístico 2026",
+    "lugar": "Resto urbano",
+    "datoc": "Resto urbano · 2026",
+    "interpretacion": "Total Viviendas para Resto urbano, según el cuadro estadístico de 2026. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-12-06",
+    "valor": "211,015",
+    "complemento": "Desocupados",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Julio 2025.",
+    "enlace": "",
+    "periodo": "Año estadístico 2025",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2025",
+    "interpretacion": "Desocupados para Honduras, según el cuadro estadístico de 2025. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-12-07",
+    "valor": "3,269,481",
+    "complemento": "Poblacion edad de Trabajar: Hombre",
+    "fuente": "Instituto Nacional de Estadística (INE). LVIII Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2017.",
+    "enlace": "https://ine.gob.hn/wp-content/uploads/2025/04/Cuadro-Resumen-2017.xlsx",
+    "periodo": "Año estadístico 2017",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2017",
+    "interpretacion": "Poblacion edad de Trabajar: Hombre para Honduras, según el cuadro estadístico de 2017. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-12-08",
+    "valor": "40.0%",
+    "complemento": "Tasa de Participación Femenina",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXV Encuesta Permanente de Hogares de Propósitos Múltiples, Junio 2023.",
+    "enlace": "",
+    "periodo": "Año estadístico 2023",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2023",
+    "interpretacion": "Tasa de Participación Femenina para Honduras, según el cuadro estadístico de 2023. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-12-09",
+    "valor": "2,511,990",
+    "complemento": "Poblacion en edad de 5 a 17 años",
+    "fuente": "Instituto Nacional de Estadística (INE).  LXXXIII Encuesta Permanente de Hogares de Propósitos Múltiples, Julio 2025.",
+    "enlace": "",
+    "periodo": "Año estadístico 2025",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2025",
+    "interpretacion": "Poblacion en edad de 5 a 17 años para Honduras, según el cuadro estadístico de 2025. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
+  },
+  {
+    "fecha": "2027-12-10",
+    "valor": "L 3,562.66",
+    "complemento": "Ingreso Percapita de los Hogares",
+    "fuente": "Instituto Nacional de Estadística (INE). LXV Encuesta Permanente de Hogares de Propósitos Múltiples, 2019.",
+    "enlace": "",
+    "periodo": "Año estadístico 2019",
+    "lugar": "Honduras",
+    "datoc": "Honduras · 2019",
+    "interpretacion": "Ingreso Percapita de los Hogares para Honduras, según el cuadro estadístico de 2019. El valor es una estimación de encuesta y debe interpretarse junto con la metodología del INE."
   }
 ]
