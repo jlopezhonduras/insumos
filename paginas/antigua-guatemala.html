@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b35">
+  <title>Antigua a tu paso · mapa viajero</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <style>
+    :root{--ink:#1c302b;--muted:#697872;--green:#173b35;--lime:#d9ed9a;--paper:#f7f8f3;--line:#e2e7df;--amber:#e9a951;--red:#d95f4b;--shadow:0 10px 30px #162d2812}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input{font:inherit}button{cursor:pointer}
+    .top{height:68px;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,4vw,56px);gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.01em}.brand-mark{width:36px;height:36px;border-radius:12px;background:var(--lime);display:grid;place-items:center;color:var(--green);font-size:19px}.topnote{font-size:13px;color:#d5e1d9}
+    main{max-width:1460px;margin:0 auto;padding:28px clamp(14px,3vw,40px) 34px}.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:0 0 20px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:#658176;font-weight:800}.intro h1{font-size:clamp(27px,4vw,42px);line-height:1.05;letter-spacing:-.04em;margin:7px 0 9px}.intro p{margin:0;color:var(--muted);max-width:700px}.progress-pill{flex:none;border:1px solid var(--line);background:white;border-radius:18px;padding:12px 16px;box-shadow:var(--shadow);min-width:155px}.progress-pill b{font-size:19px;display:block}.progress-pill span{font-size:13px;color:var(--muted)}
+    .layout{display:grid;grid-template-columns:minmax(300px,365px) 1fr;gap:18px;align-items:stretch}.panel,.map-wrap{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}.panel{display:flex;flex-direction:column;max-height:calc(100vh - 225px);min-height:540px}.panel-head{padding:17px 17px 12px;border-bottom:1px solid var(--line)}.searchrow{display:flex;gap:8px}.search{width:100%;border:1px solid #d8dfd8;border-radius:11px;padding:11px 12px;background:#fbfcfa;color:var(--ink);outline:none}.search:focus{border-color:#668b7b;box-shadow:0 0 0 3px #668b7b20}.filters{display:flex;gap:7px;margin-top:11px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:white;color:#56685e;border-radius:999px;padding:7px 10px;font-size:13px}.chip.active{background:var(--green);color:white;border-color:var(--green)}.category-filters{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}.category-chip{display:inline-grid;place-items:center;width:38px;height:38px;flex:none;border:1px solid #dfe6de;border-radius:12px;background:#fff;color:#4e665a;padding:0;font-size:19px;line-height:1}.category-chip.active{background:#eaf1e8;border-color:#789887;color:#173b35;box-shadow:inset 0 0 0 1px #789887}.map-category-bar{position:absolute;z-index:550;top:62px;left:14px;right:14px;display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;padding:5px 6px;background:#ffffffed;border:1px solid #e0e6de;border-radius:13px;box-shadow:0 5px 20px #172a2419;scrollbar-width:none}.map-category-bar::-webkit-scrollbar{display:none}.map-category-bar .category-chip{width:37px;height:37px}.route-suggestions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.route-option{border:1px solid var(--line);border-radius:12px;background:#fbfcfa;padding:12px}.route-option h3{font-size:14px;margin:0 0 4px;display:flex;align-items:center;gap:7px}.route-swatch,.tour-swatch{display:inline-block;width:22px;height:5px;border-radius:9px;flex:none}.swatch-centro{background:#e8782e}.swatch-historia{background:#7654c9}.swatch-familia{background:#168b69}.route-option p{font-size:12px;color:var(--muted);margin:0 0 8px}.route-stops{font-size:12px;color:#52635a;line-height:1.5;margin:0 0 10px}.route-link{display:inline-block;border:0;cursor:pointer;text-decoration:none;border-radius:8px;background:var(--green);color:#fff;padding:7px 9px;font-size:12px;font-weight:700}.route-option.recommended{border-color:#b9cc9e;background:#f7faef}.route-actions{display:flex;flex-wrap:wrap;gap:6px}.route-foot{font-size:12px;color:var(--muted);margin:10px 0 0}.list-head{padding:12px 17px 5px;display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.places{overflow:auto;padding:4px 9px 12px}.place{display:grid;grid-template-columns:31px 1fr auto;align-items:start;gap:10px;padding:11px 9px;border-radius:12px}.place:hover{background:#f6f8f4}.place .pin{width:28px;height:28px;border-radius:9px;background:#edf2e7;display:grid;place-items:center;color:var(--green);font-size:14px}.place.visited .pin{background:var(--green);color:white}.place h3{font-size:14px;line-height:1.25;margin:1px 0 3px}.place p{font-size:12px;color:var(--muted);margin:0}.place .status{border:0;background:transparent;color:#718078;font-size:12px;padding:4px 3px;white-space:nowrap}.place.visited .status{color:#3b7560;font-weight:700}.place-actions{display:flex;gap:8px;margin-top:7px}.mini{border:0;background:transparent;color:#537767;padding:0;font-size:12px;text-decoration:underline;text-underline-offset:2px}
+    .map-wrap{position:relative;min-height:0}.map-head{position:absolute;z-index:500;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;pointer-events:none;gap:10px}.map-tag,.map-tools{pointer-events:auto;background:white;border:1px solid #e0e6de;border-radius:12px;padding:9px 12px;box-shadow:0 5px 20px #172a2419;font-size:13px}.map-tag b{color:var(--green)}.map-tools{display:flex;gap:6px}.tool{display:grid;place-items:center;width:36px;height:36px;border:1px solid #e3e9e1;border-radius:10px;background:white;color:#315648;font-size:18px;padding:0}.tool:hover{color:#102f27}.map{height:clamp(440px,65vh,680px);min-height:440px;background:#e7ece5}.leaflet-popup-content-wrapper{border-radius:13px}.popup-title{font-size:15px;font-weight:750;margin:0 0 5px}.popup-copy{font-size:13px;color:#56645d;margin:0 0 9px}.popup-photo{display:block;width:100%;height:145px;object-fit:cover;border-radius:10px;margin:8px 0 5px;background:#edf2e7}.photo-credit{font-size:10px;color:#6c7a71;margin:0 0 8px}.popup-btn{display:inline-block;background:var(--green);color:white!important;border-radius:8px;padding:7px 9px;text-decoration:none;font-weight:650;font-size:12px}.leaflet-control-attribution{font-size:10px!important}
+    .below{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:17px 19px;box-shadow:var(--shadow)}.card h2{font-size:16px;margin:0 0 11px}.route{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.stop{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:#fbfcfa;font-size:13px}.stop small{display:block;color:#728078;font-size:11px}.stop b{font-size:13px}.route-sep{color:#91a095}.trip{background:#f4f8e8;border-color:#e4edce}.note{margin:10px 0 0;color:var(--muted);font-size:13px}.foot{font-size:12px;color:#7b8880;margin-top:17px}
+    .map-controls{display:grid;gap:0;padding:0 14px 12px}.map-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}.map-tag{font-size:13px;color:#4e665a}.map-tag b{color:var(--green)}.map-category-row{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:12px;color:#607168}.map-category-bar{position:static;z-index:auto;flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;padding:4px 0;background:transparent;border:0;border-radius:0;box-shadow:none;scrollbar-width:none}.track-box{position:static;width:100%;background:transparent;border:0;border-radius:0;padding:10px 0 0;box-shadow:none}.add-fab{position:static;border:1px solid #dce4dc;border-radius:8px;padding:6px 10px;background:#fff;color:#315648;font-size:12px;font-weight:700;box-shadow:none}.track-title{font-size:12px;font-weight:800;color:var(--green)}.track-status{font-size:12px;color:#67766e;margin:2px 0 7px}.track-actions{display:flex;gap:6px;flex-wrap:wrap}.gps-btn{min-height:36px;border:1px solid #dce4dc;border-radius:8px;background:#fff;color:#315648;padding:6px 8px;font-size:12px;font-weight:650}.gps-btn.primary{background:var(--green);color:#fff;border-color:var(--green)}.gps-btn:disabled{opacity:.45;cursor:default}.modal-back{position:fixed;inset:0;background:#14241dcc;z-index:1500;display:none;align-items:center;justify-content:center;padding:18px}.modal-back.open{display:flex}.modal{width:min(430px,100%);background:white;border-radius:18px;padding:21px;box-shadow:0 18px 60px #08191355}.modal h2{margin:0 0 5px;font-size:20px}.place-detail-modal{position:relative;max-height:min(88vh,760px);overflow:auto}.detail-close{position:absolute;top:10px;right:10px;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:white;color:var(--ink);font-size:23px}.detail-photo{display:block;width:100%;max-height:260px;object-fit:cover;border-radius:12px;margin:14px 0 6px}.detail-credit{font-size:11px!important;margin:0 0 10px!important}.detail-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.detail-actions .popup-btn{border:0;cursor:pointer}.tour-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center;padding:12px;margin:10px 0 0;border:1px solid #dce7d3;border-radius:12px;background:#f7faef}.tour-panel[hidden]{display:none}.tour-copy{min-width:0}.tour-count{display:flex;align-items:center;gap:7px;font-size:11px;color:#607168}.tour-name{font-size:15px;font-weight:800;color:var(--green);margin:1px 0}.tour-description{font-size:12px;color:var(--muted);margin:0}.tour-hint{font-size:10px;color:#748078;margin:4px 0 0}.tour-buttons{display:flex;gap:6px}.tour-control{width:40px;height:40px;border:1px solid #d3dfcb;border-radius:10px;background:#fff;color:var(--green);font-size:17px}.tour-control:disabled{opacity:.45}.modal p{margin:0 0 15px;color:var(--muted);font-size:14px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:13px;font-weight:700}.field input{border:1px solid #d9e0d8;border-radius:9px;padding:10px}.modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:17px}.btn{border:1px solid var(--line);border-radius:10px;padding:9px 13px;background:white;color:var(--ink)}.btn.primary{background:var(--green);color:#fff;border-color:var(--green)}.small-disclaimer{font-size:11px;color:#77837c;margin-top:14px}
+    @media(max-width:900px){.route-suggestions{grid-template-columns:1fr}main{padding-top:20px}.layout{grid-template-columns:1fr}.panel{order:2;max-height:none;min-height:0}.places{max-height:340px}.map-wrap{order:1;min-height:450px}.map{min-height:450px}.below{grid-template-columns:1fr}.intro{align-items:flex-start;flex-direction:column}.progress-pill{padding:9px 13px}.progress-pill b{display:inline;margin-right:4px}}
+    @media(max-width:480px){.top{height:58px}.topnote{display:none}.map{height:clamp(360px,56svh,520px);min-height:360px}.map-toolbar{padding:8px 0}.map-tag{font-size:11px}.map-tag span{display:block}.map-tools{padding:0;gap:4px}.tool{width:40px;height:40px;font-size:18px}.map-controls{padding:0 10px 10px}.map-category-row{display:block;padding:8px 0}.map-category-bar{margin-top:5px;gap:6px}.map-category-bar .category-chip{width:40px;height:40px}.category-filters{gap:5px}.category-filters .category-chip{width:36px;height:36px}.track-box{padding:10px 0 0}.track-actions{gap:5px}.add-fab{min-height:38px;padding:6px 9px}.track-actions{gap:5px}.gps-btn{min-height:38px}.track-actions{gap:4px}.gps-btn{padding:6px}.route{gap:5px}.stop{padding:7px}}
+    .route-swatch{height:7px;width:40px}
+    .tour-overview .map-pin{scale:.29;transform-origin:50% 96%;opacity:.92;border-radius:50%!important;background:#173b35!important}
+    .tour-overview .map-pin span{visibility:hidden}
+    .tour-panel{--accent:#173b35;order:-1;background:#fbfcf9;border-color:var(--line);border-left:4px solid var(--accent);gap:10px;padding:12px}
+    .tour-count{font-size:12px;font-weight:650;color:#456057}
+    .tour-swatch{background:var(--accent);height:8px;width:8px;border-radius:50%}
+    .tour-name{font-size:16px;line-height:1.25;margin:4px 0}
+    .tour-progress{display:flex;gap:4px;height:6px;border-radius:4px;margin-top:10px;background:#e2e8e5}
+    .tour-progress span{flex:1;border-radius:4px;transform:scaleX(0);transform-origin:left;transition:none}
+    .map-pin.tour-current{animation:tourPulse 1.5s ease-in-out infinite;outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 7px white,0 4px 18px #152825aa!important}
+    .tour-paused .map-pin.tour-current{animation-play-state:paused}
+    @keyframes tourPulse{50%{scale:1.1;filter:brightness(1.12)}}
+    @media(prefers-reduced-motion:reduce){.map-pin.tour-current{animation:none}}
+    @media(max-width:640px){
+      .map-controls{grid-template-columns:minmax(0,1fr)}
+      .map.tour-playing{height:clamp(235px,calc(100svh - 224px),62svh);min-height:210px}
+      .tour-panel{grid-template-columns:1fr;gap:8px;padding:10px}
+      .tour-buttons{justify-content:center;gap:12px}
+      .tour-control{width:52px;height:42px}
+      .tour-description{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+      .tour-hint{font-size:11px}
+      .tour-name{font-size:15px}
+    }
+    .walk-total,.walk-leg,.compare-readout{display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .walk-total{background:#e7efdf;color:#234e40;padding:8px 10px;border-radius:9px;font-weight:650}
+    .walk-total strong{font-size:16px}
+    .walk-leg{display:grid;grid-template-columns:6px minmax(0,1fr) auto 13px;min-height:44px;padding:6px 3px;border-bottom:1px solid var(--line);color:#344d42;text-decoration:none;font-size:13px}
+    .walk-leg:hover,.walk-leg:focus-visible{background:#edf3ec}
+    .walk-leg i{height:20px;border-radius:4px}
+    .walk-leg b{white-space:nowrap;font-variant-numeric:tabular-nums}
+    .walk-leg span:last-child{color:#607968}
+    .route-option,.map-controls,.map-wrap,.layout>*{min-width:0}
+    .route-suggestions{grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr))}
+    #compareBox{border-bottom:1px solid var(--line);padding:0 0 4px;min-width:0}
+    #compareBox summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--green);padding:12px 0}
+    .compare-fields{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);gap:6px;align-items:end}
+    .compare-fields label{font-size:12px;font-weight:650;color:#4a6258}
+    .compare-fields select,#distSwap{height:44px;background:white;border-radius:10px;color:var(--green);border:1px solid #d6dfd6;padding:5px;font:inherit;font-size:16px;width:100%;margin-top:4px}
+    #distSwap{font-size:22px}
+    .compare-readout{margin:10px 0;background:#f2f6eb;padding:12px;flex-wrap:wrap;border-radius:10px}
+    #distResult{display:flex;gap:10px 20px;flex-wrap:wrap;font-size:12px;color:#4e665a}
+    #distResult strong{display:block;font-size:19px;color:var(--green)}
+    #distLink{color:var(--green);font-size:13px;font-weight:700}
+    #distNote{font-size:12px;color:#53685e;margin:7px 0}
+    .tour-distance{color:#173b35;font-size:13px;font-weight:750;margin:4px 0}
+    @media(max-width:540px){.compare-fields{grid-template-columns:minmax(0,1fr) 44px}.compare-fields label:last-child{grid-area:2/1}#distSwap{grid-area:1/2/3/3;align-self:center}.route-option{padding:10px}.walk-leg{font-size:12px}.card{padding:14px}.map-controls{min-width:0}.tour-playing.map{height:clamp(215px,calc(100svh - 250px),60svh)}}
+    .all-tour{border-bottom:1px solid var(--line);padding:12px 0;color:var(--green);min-width:0}
+    .full-head{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .full-head strong{display:flex;align-items:center;font-size:15px;gap:7px;line-height:1.25}
+    .full-head .swatch-completa{width:25px;height:12px;border-radius:3px}
+    .full-meta,.plan-help{font-size:12px;margin:4px 0 0;color:#54665d}
+    .full-head button{min-height:44px;padding:9px 12px;font-size:13px}
+    #fullPlan summary{cursor:pointer;min-height:42px;font-size:13px;padding:12px 0 6px;font-weight:650}
+    #fullStops{list-style:none;padding:0;margin:9px 0}
+    .stage{display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--line);padding:7px 0}
+    .stage-action,.leg-go{display:grid;place-items:center;min-width:42px;min-height:44px;font:inherit;text-decoration:none;border:1px solid var(--line);background:white;color:var(--green);border-radius:12px}
+    .stage-action{border:0;display:flex;gap:11px;flex:1;min-width:0;text-align:left;padding:3px}
+    .stage-action:hover,.leg-go:hover{background:#f3f7ed}
+    .num-stop{flex:none;width:31px;height:31px;display:grid;place-items:center;font-size:13px;font-weight:750;border:3px solid var(--leg);border-radius:50%;line-height:1}
+    .stage-text{font-size:14px;font-weight:700;line-height:1.3}
+    .stage-text small{display:block;font-weight:450;color:#54645d;font-size:12px;margin-top:4px}
+    .stage-text .special{color:#914619;font-weight:600}
+    .stage.done .num-stop{background:var(--green);color:white}
+    .stage.done .stage-text:after{content:'✓ Visitado';font-weight:650;color:#246253;font-size:11px}
+    .plan-help{margin:10px 0;line-height:1.5}
+    .plan-help a{color:var(--green)}
+    .tour-progress{gap:2px}
+    .tour-progress span{min-width:0}
+    .map-controls{grid-template-columns:minmax(0,1fr)}
+    @media(max-width:360px){.full-head .swatch-completa{display:none}.full-head button{padding:8px;font-size:12px}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="brand"><span class="brand-mark">✦</span><span>Antigua a tu paso</span></div><div class="topnote">Tu recorrido, a tu ritmo</div></header>
+  <main>
+    <section class="intro"><div><div class="eyebrow">Mapa viajero · Antigua Guatemala</div><h1>Descubre cada rincón</h1><p>Marca lo que ya visitaste, guarda lo que queda pendiente y abre indicaciones para llegar. Tu lista se conserva en este dispositivo.</p></div><div class="progress-pill"><b id="progressCount">0 de 0</b><span>lugares visitados</span></div></section>
+    <section class="layout">
+      <aside class="panel">
+        <div class="panel-head"><div class="searchrow"><input id="search" class="search" type="search" placeholder="Buscar un lugar…" aria-label="Buscar lugares"></div><div class="filters" role="group" aria-label="Filtrar lugares"><button class="chip active" data-filter="all" title="Todos los lugares" aria-label="Todos los lugares" aria-pressed="true">🗺️</button><button class="chip" data-filter="pending" title="Pendientes" aria-label="Pendientes" aria-pressed="false">○</button><button class="chip" data-filter="visited" title="Visitados" aria-label="Visitados" aria-pressed="false">✓</button></div><div class="category-filters" role="group" aria-label="Filtrar por categoría"><button class="category-chip active" data-category="all" title="Todos" aria-label="Filtrar: Todos" aria-pressed="true">🗺️</button><button class="category-chip" data-category="architecture" title="Arquitectura y ruinas" aria-label="Filtrar: Arquitectura y ruinas" aria-pressed="false">🏛️</button><button class="category-chip" data-category="museum" title="Museos y cultura" aria-label="Filtrar: Museos y cultura" aria-pressed="false">🎨</button><button class="category-chip" data-category="food" title="Restaurantes y chocolate" aria-label="Filtrar: Restaurantes y chocolate" aria-pressed="false">🍽️</button><button class="category-chip" data-category="kids" title="Niños y familia" aria-label="Filtrar: Niños y familia" aria-pressed="false">🧒</button><button class="category-chip" data-category="crafts" title="Artesanías y recuerdos" aria-label="Filtrar: Artesanías y recuerdos" aria-pressed="false">🧵</button><button class="category-chip" data-category="view" title="Miradores" aria-label="Filtrar: Miradores" aria-pressed="false">🌄</button><button class="category-chip" data-category="plaza" title="Plazas y espacios públicos" aria-label="Filtrar: Plazas y espacios públicos" aria-pressed="false">🌳</button><button class="category-chip" data-category="custom" title="Mis lugares" aria-label="Filtrar: Mis lugares" aria-pressed="false">📍</button></div></div>
+        <div class="list-head"><span>Lugares para explorar</span><span id="shownCount"></span></div><div id="places" class="places"></div>
+      </aside>
+      <section class="map-wrap" aria-label="Mapa de Antigua Guatemala">
+        <div id="map" class="map"></div>
+        <div class="map-controls">
+          <div class="all-tour" id="fullTour">
+            <div class="full-head">
+              <div><strong><span class="route-swatch swatch-completa"></span> Antigua completa</strong>
+              <div class="full-meta">20 lugares · 19 tramos</div></div>
+              <button class="route-link animate-route" data-animate-route="completa" aria-label="Reproducir recorrido de 20 lugares">▶ Recorrer los 20</button>
+            </div>
+            <details id="fullPlan">
+              <summary>Ver las 20 paradas y distancias</summary>
+              <div class="walk-total"><span>Tramos por el centro a pie</span><strong id="fullWalk"></strong></div>
+              <p class="plan-help">Ruta de sur a norte. Puedes empezar en San Francisco si vas directo al centro. Toca el nombre para abrir la ficha o la flecha para ver las indicaciones del tramo.</p>
+              <p class="plan-help">Las distancias del centro se estiman por cuadras. Para los traslados y la subida se indica la distancia en línea recta. Esos tramos quedan fuera del total a pie.</p>
+              <ol id="fullStops"></ol>
+              <p class="plan-help">Para Hobbitenango puedes volver al centro y salir desde la <a target="_blank" rel="noopener" href="https://hobbitenango.com.gt/es/day-pass/">oficina de transporte del parque</a>. La línea del mapa solo conecta las paradas.</p>
+            </details>
+          </div>
+          <div class="map-toolbar"><div class="map-tag"><b>Antigua Guatemala</b><span> · toca un marcador para ver su ficha</span></div><div class="map-tools"><button class="tool" id="fit" title="Ver los 20 lugares" aria-label="Ver los 20 lugares">⌖</button><button class="tool" id="locate" title="Mi ubicación" aria-label="Mi ubicación">◎</button><button class="tool" id="basemapToggle" aria-pressed="true" title="Cambiar a mapa de calles" aria-label="Cambiar a mapa de calles">🗺️</button></div></div>
+          <div class="map-category-row"><b>Categorías</b><div class="map-category-bar" role="group" aria-label="Filtrar marcadores por categoría"><button class="category-chip" data-category="all" title="Todos" aria-label="Filtrar: Todos" aria-pressed="true">🗺️</button><button class="category-chip" data-category="architecture" title="Arquitectura y ruinas" aria-label="Filtrar: Arquitectura y ruinas" aria-pressed="false">🏛️</button><button class="category-chip" data-category="museum" title="Museos y cultura" aria-label="Filtrar: Museos y cultura" aria-pressed="false">🎨</button><button class="category-chip" data-category="food" title="Restaurantes y chocolate" aria-label="Filtrar: Restaurantes y chocolate" aria-pressed="false">🍽️</button><button class="category-chip" data-category="kids" title="Niños y familia" aria-label="Filtrar: Niños y familia" aria-pressed="false">🧒</button><button class="category-chip" data-category="crafts" title="Artesanías y recuerdos" aria-label="Filtrar: Artesanías y recuerdos" aria-pressed="false">🧵</button><button class="category-chip" data-category="view" title="Miradores" aria-label="Filtrar: Miradores" aria-pressed="false">🌄</button><button class="category-chip" data-category="plaza" title="Plazas y espacios públicos" aria-label="Filtrar: Plazas y espacios públicos" aria-pressed="false">🌳</button><button class="category-chip" data-category="custom" title="Mis lugares" aria-label="Filtrar: Mis lugares" aria-pressed="false">📍</button></div></div>
+          <div id="tourPanel" class="tour-panel" hidden aria-live="polite"><div class="tour-copy"><div class="tour-count"><span id="tourSwatch" class="tour-swatch"></span><span id="tourLabel"></span></div><div id="tourName" class="tour-name"></div><div id="tourDistance" class="tour-distance"></div><p id="tourDescription" class="tour-description"></p><p class="tour-hint">La línea conecta los puntos. Las distancias a pie se estiman por cuadras.</p><div class="tour-progress"><span id="tourProgress"></span></div></div><div class="tour-buttons"><button id="tourPause" class="tour-control" title="Pausar recorrido" aria-label="Pausar recorrido">⏸</button><button id="tourStop" class="tour-control" title="Detener recorrido" aria-label="Detener recorrido">■</button><button id="tourDetail" class="tour-control" title="Ver ficha del lugar" aria-label="Ver ficha del lugar">ⓘ</button></div></div>
+          <details id="compareBox">
+            <summary>Medir distancia entre dos lugares</summary>
+            <div class="compare-fields">
+              <label>Desde<select id="distFrom"></select></label>
+              <button id="distSwap" type="button" aria-label="Intercambiar origen y destino">⇄</button>
+              <label>Hasta<select id="distTo"></select></label>
+            </div>
+            <div class="compare-readout"><div id="distResult" aria-live="polite"></div><a id="distLink" target="_blank" rel="noopener">Google Maps ↗</a></div>
+            <p id="distNote"></p>
+          </details>
+          <div class="track-box"><div class="track-title">Traza tu caminata con GPS</div><div id="trackStatus" class="track-status" aria-live="polite">Al iniciar, el navegador pedirá permiso. El trazo se borra al cerrar o recargar la página.</div><div class="track-actions"><button class="gps-btn primary" id="startTrack">Iniciar recorrido</button><button class="gps-btn" id="pauseTrack" disabled>Pausar</button><button class="gps-btn" id="clearTrack" disabled>Borrar trazo</button><button class="add-fab" id="addPlace">＋ Agregar lugar</button></div></div>
+        </div>
+      </section>
+    </section>
+    <section class="below"><article class="card">
+      <div class="full-head"><h2 style="margin:0">Recorridos por Antigua</h2><button class="route-link" id="openFull">Ver las 20 paradas ↑</button></div>
+      <h3 style="font-size:14px;margin:16px 0 4px">Alternativas cortas a pie</h3><p class="route-foot" style="margin:0 0 14px">Distancias aproximadas por cuadras, sin contar visitas interiores ni regreso. Toca un tramo para ver las indicaciones a pie en Google Maps.</p><div class="route-suggestions"><div class="route-option recommended"><h3><span class="route-swatch swatch-centro" aria-hidden="true"></span>⭐ Primera visita · centro clásico</h3><p>La más práctica para conocer lo esencial sin salir del casco central.</p><div class="route-stops">Parque Central → Catedral → Palacio → Arco → La Merced → Capuchinas → ChocoMuseo</div><div class="route-actions"><button class="route-link animate-route" data-animate-route="centro">▶ Recorrer animado</button><a class="route-link" data-walk-route="centro" target="_blank" rel="noopener">Abrir ruta caminando</a></div></div><div class="route-option"><h3><span class="route-swatch swatch-historia" aria-hidden="true"></span>Historia y ruinas</h3><p>Para dedicar más tiempo a conventos y monumentos.</p><div class="route-stops">Parque Central → Catedral → San Francisco → Santa Clara → Tanque La Unión → Capuchinas → La Recolección</div><div class="route-actions"><button class="route-link animate-route" data-animate-route="historia">▶ Recorrer animado</button><a class="route-link" data-walk-route="historia" target="_blank" rel="noopener">Abrir ruta caminando</a></div></div><div class="route-option"><h3><span class="route-swatch swatch-familia" aria-hidden="true"></span>Familiar y tranquila</h3><p>Paradas cortas, espacio para descansar y una actividad de chocolate.</p><div class="route-stops">Parque Central → ChocoMuseo → Nim Po’t → Mercado El Carmen → Parque San Sebastián → La Merced</div><div class="route-actions"><button class="route-link animate-route" data-animate-route="familia">▶ Recorrer animado</button><a class="route-link" data-walk-route="familia" target="_blank" rel="noopener">Abrir ruta caminando</a></div></div></div><p class="route-foot">Tiempos orientativos: centro clásico, 2–3 horas; historia y ruinas, 3–4 horas; familiar, 2–3 horas, contando visitas y descansos. Las indicaciones se abren en Google Maps en modo caminata y pueden ajustarse por cierres, pendientes o accesos del día. Hobbitenango queda fuera del casco urbano y conviene visitarlo en un traslado aparte.</p></article></section>
+    <p class="foot">Los marcadores son referencias aproximadas para orientarte. Confirma accesos, horarios y condiciones antes de salir. Referencias cartográficas © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap y colaboradores</a> · Imágenes de Esri y sus proveedores.</p>
+  </main>
+  <div id="detailBack" class="modal-back" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div id="placeDetail" class="modal place-detail-modal"></div></div>
+  <div id="modalBack" class="modal-back" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><form id="placeForm" class="modal"><h2 id="modalTitle">Agregar un lugar</h2><p>Haz clic en el mapa para escoger dónde ponerlo.</p><div class="field"><label for="placeName">Nombre</label><input id="placeName" required maxlength="70" placeholder="Ej. Café, museo o mirador"></div><div class="field"><label for="placeNote">Nota (opcional)</label><input id="placeNote" maxlength="100" placeholder="Qué quieres recordar"></div><p id="coordsHelp">Ubicación: selecciona un punto en el mapa.</p><div class="modal-actions"><button class="btn" type="button" id="cancelAdd">Cancelar</button><button class="btn primary" type="submit">Guardar lugar</button></div><div class="small-disclaimer">Los lugares que agregues se guardan únicamente en este navegador.</div></form></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    const seedPlaces=[
+      {id:'parque',name:'Parque Central',type:'Plaza y espacio público',category:'plaza',icon:'🌳',desc:'La plaza mayor y un buen punto para comenzar el recorrido.',lat:14.55683,lng:-90.73373,image:'Parque Central de Antigua.jpg'},
+      {id:'catedral',name:'Catedral de San José',type:'Arquitectura',category:'architecture',icon:'⛪',desc:'Frente al Parque Central; revisa acceso a fachada y ruinas.',lat:14.55677,lng:-90.73313,image:'Parroquia de San José Catedral, Antigua Guatemala, 2024. 07.jpg'},
+      {id:'palacio',name:'Palacio de los Capitanes Generales',type:'Arquitectura e historia',category:'architecture',icon:'🏛️',desc:'Monumento civil destacado, en el costado sur del Parque Central.',lat:14.55622,lng:-90.73367,image:'AntiguaG2.jpg'},
+      {id:'arco',name:'Arco de Santa Catalina',type:'Arquitectura e ícono',category:'architecture',icon:'🏛️',desc:'El arco colonial más fotografiado de Antigua, sobre la Calle del Arco.',lat:14.55959,lng:-90.73425,image:'Arco de Santa Catalina.jpg'},
+      {id:'merced',name:'Iglesia y convento de La Merced',type:'Arquitectura e historia',category:'architecture',icon:'⛪',desc:'Templo barroco al norte del centro; es una de las fachadas más reconocibles.',lat:14.56121,lng:-90.73435,image:'Antigua, Iglesia de Nuestra Señora de la Merced (15958750335).jpg'},
+      {id:'cruz',name:'Cerro de la Cruz',type:'Mirador',category:'view',icon:'🌄',desc:'Vista panorámica de Antigua y el volcán de Agua. Consulta el acceso del día.',lat:14.56453,lng:-90.73173,image:'Iglesia De La Merced.jpg'},
+      {id:'capuchinas',name:'Convento de las Capuchinas',type:'Arquitectura y ruinas',category:'architecture',icon:'🏛️',desc:'Conjunto histórico con patios y espacios conventuales.',lat:14.55968,lng:-90.73114,image:'Capuchinas.jpg'},
+      {id:'santaclara',name:'Convento de Santa Clara',type:'Arquitectura y ruinas',category:'architecture',icon:'🏛️',desc:'Ruinas conventuales amplias al sur del centro.',lat:14.55501,lng:-90.73089,image:'The ruins of Convento Santa Clara.jpg'},
+      {id:'sanfrancisco',name:'San Francisco el Grande',type:'Arquitectura e historia',category:'architecture',icon:'⛪',desc:'Iglesia y conjunto histórico vinculado a Santo Hermano Pedro.',lat:14.55389,lng:-90.72959,image:'San Francisco el Grande.jpg'},
+      {id:'santodomingo',name:'Casa Santo Domingo',type:'Museo, arte e historia',category:'museum',icon:'🎨',desc:'Hotel museo en el antiguo convento de Santo Domingo; confirma qué salas están abiertas al público.',lat:14.55994,lng:-90.72648,image:'Hotel Casa Santo Domingo.jpg'},
+      {id:'tanque',name:'Tanque La Unión',type:'Arquitectura y espacio público',category:'architecture',icon:'⛲',desc:'Antiguo lavadero público y uno de los espacios tradicionales de la ciudad.',lat:14.55522,lng:-90.73121,image:'130125 tanque de la union antigua luis figueroa.jpg'},
+      {id:'mercado',name:'Mercado artesanal de El Carmen',type:'Artesanías y recuerdos',category:'crafts',icon:'🧵',desc:'Puestos de artesanía junto a las ruinas de Nuestra Señora del Carmen.',lat:14.55843,lng:-90.73226,image:'Iglesia de Santa Teresa y mercado de artesanías.jpg'},
+      {id:'nim-pot',name:'Nim Po’t',type:'Artesanías, textiles y recuerdos',category:'crafts',icon:'🧵',desc:'Tienda grande de artesanías y textiles sobre la Calle del Arco.',lat:14.56003,lng:-90.73425,image:'Nim Po’t artisanal market, Antigua.jpg'},
+      {id:'recoleccion',name:'Ruinas de La Recolección',type:'Arquitectura y ruinas',category:'architecture',icon:'🏛️',desc:'Uno de los conjuntos de ruinas más grandes de Antigua.',lat:14.56077,lng:-90.74099,image:'AntiguaRuins.jpg'},
+      {id:'san-sebastian',name:'Parque Inclusivo San Sebastián',type:'Niños y familia',category:'kids',icon:'🧒',desc:'Parque infantil inclusivo con juegos, rampas y espacio para descansar; la fuente interactiva puede depender del funcionamiento del día.',lat:14.56424,lng:-90.73705,image:'Plazuela san sebastian (25531679177).jpg'},
+      {id:'choco',name:'ChocoMuseo Antigua',type:'Chocolate y actividad familiar',category:'food',icon:'🍫',desc:'Museo y tienda de cacao con un mini taller de chocolate para niños y familias. El taller es de reserva/horario; consulta disponibilidad.',lat:14.5574,lng:-90.73402,image:'Guatemala 1 419 Comidas Tipicas.jpg',url:'https://chocomuseo.com/guatemala/antigua/'},
+      {id:'comalote',name:'Restaurante El Comalote',type:'Restaurante · comida maya',category:'food',icon:'🍽️',desc:'Cocina guatemalteca y tortillas de maíz; queda al este del centro. Confirma horario antes de ir.',lat:14.5558,lng:-90.7266,image:'Guatemala 1 419 Comidas Tipicas.jpg'},
+      {id:'porton',name:'El Portón Típico',type:'Restaurante · comida guatemalteca',category:'food',icon:'🍽️',desc:'Comedor de comida típica en el centro, práctico para una parada de almuerzo.',lat:14.5550,lng:-90.7339,image:'Man Eating at the Market of Antigua, Guatemala.jpg'},
+      {id:'pitaya',name:'Pitaya Cocina Saludable y Mini Golf',type:'Restaurante y actividad familiar',category:'kids',icon:'⛳',desc:'Restaurante con mini golf y actividades familiares en el sector de San Pedro el Panorama, fuera del casco histórico.',lat:14.5486,lng:-90.7328,image:'Cafe Facade - Antigua Guatemala - Sacatepequez - Guatemala (15916134312).jpg',trip:true},
+      {id:'hobbitenango',name:'Hobbitenango',type:'Parque temático y actividades para niños',category:'kids',icon:'🧙',desc:'Ecoparque en Vuelta Grande, a unos 25 minutos de Antigua. No está en el casco histórico; el shuttle sale desde una oficina en Antigua.',lat:14.60153,lng:-90.70256,trip:true,image:'Hobbitenango.jpg',url:'https://hobbitenango.com.gt/es/day-pass/'}
+    ];
+    const storageKey='antigua-a-tu-paso-v1';let saved={};try{saved=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}}catch{}
+    let places=seedPlaces.map(p=>({...p,visited:!!saved.visited?.[p.id]}));if(Array.isArray(saved.custom))places.push(...saved.custom.map(p=>({...p,custom:true,visited:!!p.visited})));
+    const map=L.map('map',{zoomControl:false,scrollWheelZoom:true}).setView([14.5584,-90.7332],15);L.control.zoom({position:'bottomright'}).addTo(map);const streetLayer=L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});const satelliteLayer=L.tileLayer('https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles &copy; <a href="https://www.esri.com/" target="_blank" rel="noopener">Esri</a>, Maxar, Earthstar Geographics, and the GIS User Community'});satelliteLayer.addTo(map);document.getElementById('basemapToggle').addEventListener('click',e=>{const button=e.currentTarget;const satelliteOn=!map.hasLayer(satelliteLayer);if(satelliteOn){map.removeLayer(streetLayer);satelliteLayer.addTo(map);button.textContent='🗺️';button.title='Cambiar a mapa de calles';button.setAttribute('aria-label','Cambiar a mapa de calles')}else{map.removeLayer(satelliteLayer);streetLayer.addTo(map);button.textContent='🛰️';button.title='Cambiar a vista satelital';button.setAttribute('aria-label','Cambiar a vista satelital')}button.setAttribute('aria-pressed',String(satelliteOn));});
+    const markers=new Map();let currentFilter='all',currentCategory='all',pendingPoint=null;let gpsWatchId=null,trailPoints=[],trailLine=null,positionMarker=null;
+    function save(){const visits={};const custom=[];places.forEach(p=>{if(p.custom)custom.push({...p});else visits[p.id]=p.visited});localStorage.setItem(storageKey,JSON.stringify({visited:visits,custom}));}
+    const categoryNames={architecture:'Arquitectura y ruinas',museum:'Museos y cultura',food:'Restaurantes y chocolate',kids:'Niños y familia',crafts:'Artesanías y recuerdos',view:'Miradores',plaza:'Plazas y espacios públicos'};
+    function commonsImage(file){return 'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=1000'}
+    function commonsPage(file){return 'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file).replace(/%20/g,'_')}
+    function markerIcon(p){const bg=p.visited?'#173b35':p.trip?'#e9a951':p.category==='kids'?'#8058a4':p.category==='food'?'#c86e3c':p.category==='crafts'?'#247d75':p.category==='view'?'#477fa0':'#d95f4b';return L.divIcon({className:'',html:`<div class="map-pin" style="width:34px;height:34px;border-radius:50% 50% 50% 7px;transform:rotate(-45deg);background:${bg};border:3px solid white;box-shadow:0 3px 10px #10281f66;display:grid;place-items:center"><span style="transform:rotate(45deg);font-size:16px">${p.visited?'✓':p.icon||'📍'}</span></div>`,iconSize:[34,34],iconAnchor:[17,32],popupAnchor:[0,-29]});}
+    function navTarget(p){
+      const addresses={pitaya:'Pitaya Cocina Saludable y Mini Golf, Av. Luis Salguero 42',porton:'El Portón Típico, 3a Avenida Sur 4',comalote:'El Comalote, 4a Calle Oriente 47',hobbitenango:'Hobbitenango, Vuelta Grande',cruz:'Cerro de la Cruz'};
+      return addresses[p.id]?addresses[p.id]+', Antigua Guatemala, Guatemala':p.lat+','+p.lng;
+    }
+    function gmaps(p){return 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(navTarget(p))}
+    function escapeHTML(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+    function buildMarkers(){places.forEach(p=>{let m=markers.get(p.id);if(m){m.setIcon(markerIcon(p));return}m=L.marker([p.lat,p.lng],{icon:markerIcon(p)}).addTo(map);m.on('click',()=>showPlaceDetail(p));markers.set(p.id,m)});}
+    function render(){syncStages();buildMarkers();const query=document.getElementById('search').value.trim().toLowerCase();const category=currentCategory;const filtered=places.filter(p=>(currentFilter==='all'||(currentFilter==='visited'?p.visited:!p.visited))&&(category==='all'||p.category===category)&&(`${p.name} ${p.type} ${p.desc}`.toLowerCase().includes(query)));const visibleIds=new Set(filtered.map(p=>p.id));places.forEach(p=>{const marker=markers.get(p.id);if(marker){if(visibleIds.has(p.id)){if(!map.hasLayer(marker))marker.addTo(map)}else if(map.hasLayer(marker))map.removeLayer(marker)}});document.getElementById('places').innerHTML=filtered.map(p=>`<article class="place ${p.visited?'visited':''}" data-id="${p.id}"><span class="pin">${p.visited?'✓':p.icon||'📍'}</span><div><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.type)}${p.trip?' · fuera del centro':''}</p><div class="place-actions"><button class="mini" data-show="${p.id}">Ver en mapa</button><a class="mini" href="${gmaps(p)}" target="_blank" rel="noopener">Indicaciones</a></div></div><button class="status" data-toggle="${p.id}">${p.visited?'Visitado':'Pendiente'}</button></article>`).join('')||'<p style="padding:15px;color:#697872">No hay lugares con ese filtro.</p>';document.getElementById('shownCount').textContent=filtered.length;const visited=places.filter(p=>p.visited).length;document.getElementById('progressCount').textContent=`${visited} de ${places.length}`;}
+    function showPlaceDetail(p){if(tour&&!tour.paused)pauseTour(true);const back=document.getElementById('detailBack'),box=document.getElementById('placeDetail');const photo=p.image?`<img class="detail-photo" loading="lazy" src="${commonsImage(p.image)}" alt="${escapeHTML(p.name)}" onerror="this.style.display='none'"><p class="detail-credit">Foto: <a href="${commonsPage(p.image)}" target="_blank" rel="noopener">Wikimedia Commons</a></p>`:'';const more=p.url?`<a class="popup-btn" target="_blank" rel="noopener" href="${p.url}">Sitio del lugar</a>`:'';box.innerHTML=`<button class="detail-close" id="closeDetail" aria-label="Cerrar ficha">×</button><h2 id="detailTitle">${p.icon||'📍'} ${escapeHTML(p.name)}</h2><p><b>${escapeHTML(p.type||'Lugar guardado')}</b></p><p>${escapeHTML(p.desc||'')}</p>${photo}<div class="detail-actions"><a class="popup-btn" target="_blank" rel="noopener" href="${gmaps(p)}">Cómo llegar</a><button class="popup-btn" data-toggle="${p.id}">${p.visited?'Marcar pendiente':'Marcar visitado'}</button><button class="popup-btn" data-compare="${escapeHTML(p.id)}">Medir desde aquí</button>${more}</div>`;back.classList.add('open');document.getElementById('closeDetail').onclick=()=>back.classList.remove('open');}document.getElementById('detailBack').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.classList.remove('open')});
+    function updateTrackStatus(text){document.getElementById('trackStatus').textContent=text;document.getElementById('pauseTrack').disabled=gpsWatchId===null;document.getElementById('clearTrack').disabled=trailPoints.length===0;document.getElementById('startTrack').disabled=gpsWatchId!==null;}
+    function stopGps(){if(gpsWatchId!==null){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null}document.getElementById('pauseTrack').disabled=true;document.getElementById('startTrack').disabled=false;}
+    function beginGps(){if(!window.isSecureContext){updateTrackStatus('El GPS requiere abrir el mapa con HTTPS.');return}if(!navigator.geolocation){updateTrackStatus('Este navegador no ofrece ubicación GPS.');return}if(gpsWatchId!==null)return;updateTrackStatus('GPS activo: esperando señal…');gpsWatchId=navigator.geolocation.watchPosition(pos=>{const ll=L.latLng(pos.coords.latitude,pos.coords.longitude);const accuracy=Math.round(pos.coords.accuracy||0);if(!positionMarker){positionMarker=L.circleMarker(ll,{radius:8,color:'#fff',weight:3,fillColor:'#277db0',fillOpacity:1}).addTo(map);map.setView(ll,16)}else positionMarker.setLatLng(ll);if(accuracy<=80){const last=trailPoints.at(-1);if(!last||last.distanceTo(ll)>=7){trailPoints.push(ll);if(!trailLine)trailLine=L.polyline(trailPoints,{color:'#1678b8',weight:5,opacity:.9,lineCap:'round',lineJoin:'round'}).addTo(map);else trailLine.setLatLngs(trailPoints)}}const suffix=accuracy>80?' · precisión baja; punto omitido':'';updateTrackStatus(`GPS activo · ${trailPoints.length} puntos · precisión ±${accuracy} m${suffix}`);document.getElementById('clearTrack').disabled=trailPoints.length===0},err=>{stopGps();const msg=err.code===1?'Permiso de ubicación denegado; habilítalo en el navegador si quieres usar el trazo.':err.code===2?'No se pudo obtener una señal GPS. Intenta en un lugar abierto.':'La señal GPS tardó demasiado; vuelve a iniciar el recorrido.';updateTrackStatus(msg)},{enableHighAccuracy:true,maximumAge:2500,timeout:20000});document.getElementById('pauseTrack').disabled=false;document.getElementById('startTrack').disabled=true;}
+    document.getElementById('startTrack').addEventListener('click',beginGps);document.getElementById('pauseTrack').addEventListener('click',()=>{stopGps();updateTrackStatus(`Recorrido pausado · ${trailPoints.length} puntos guardados en esta sesión.`)});document.getElementById('clearTrack').addEventListener('click',()=>{stopGps();if(trailLine){map.removeLayer(trailLine);trailLine=null}if(positionMarker){map.removeLayer(positionMarker);positionMarker=null}trailPoints=[];updateTrackStatus('Trazo borrado. El GPS está apagado.')});
+    document.addEventListener('click',e=>{const t=e.target.closest('[data-toggle]');if(t){const p=places.find(x=>x.id===t.dataset.toggle);if(p){p.visited=!p.visited;save();render();if(tour&&tour.phase==='stop')emphasize(tour.places[tour.index],tour.colors[Math.max(0,tour.index-1)]);if(document.getElementById('detailBack').classList.contains('open'))showPlaceDetail(p)}return}const s=e.target.closest('[data-show]');if(s){stopTour();const p=places.find(x=>x.id===s.dataset.show);map.flyTo([p.lat,p.lng],p.trip?13:17,{duration:.6});showPlaceDetail(p)}});
+    document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>{x.classList.remove('active');x.setAttribute('aria-pressed','false')});b.classList.add('active');b.setAttribute('aria-pressed','true');currentFilter=b.dataset.filter;render()}));document.getElementById('search').addEventListener('input',render);document.querySelectorAll('.category-chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.category-chip').forEach(x=>{const active=x.dataset.category===b.dataset.category;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active))});currentCategory=b.dataset.category;render()}));document.getElementById('fit').onclick=()=>{
+      ui('search').value='';
+      document.querySelector('.chip[data-filter="all"]').click();
+      document.querySelector('.category-chip[data-category="all"]').click();
+      map.fitBounds(L.latLngBounds(fullOrder.map(id=>positionOf(byId(id)))),{padding:[38,44]});
+    };document.getElementById('locate').onclick=()=>map.locate({setView:true,maxZoom:16});map.on('locationerror',()=>alert('No se pudo obtener tu ubicación. Revisa el permiso de ubicación del navegador.'));
+    const back=document.getElementById('modalBack');function closeModal(){back.classList.remove('open');pendingPoint=null;map.getContainer().style.cursor='';}document.getElementById('addPlace').onclick=()=>{back.classList.add('open');document.getElementById('coordsHelp').textContent='Ubicación: selecciona un punto en el mapa.'};document.getElementById('cancelAdd').onclick=closeModal;back.addEventListener('click',e=>{if(e.target===back)closeModal()});map.on('click',e=>{if(back.classList.contains('open')){pendingPoint=e.latlng;document.getElementById('coordsHelp').textContent=`Ubicación seleccionada: ${e.latlng.lat.toFixed(5)}, ${e.latlng.lng.toFixed(5)}`;}});document.getElementById('placeForm').addEventListener('submit',e=>{e.preventDefault();if(!pendingPoint){document.getElementById('coordsHelp').textContent='Primero toca el mapa para elegir una ubicación.';return}const p={id:'custom-'+Date.now(),name:document.getElementById('placeName').value.trim(),desc:document.getElementById('placeNote').value.trim()||'Lugar agregado por ti.',type:'Lugar agregado por ti',category:'custom',icon:'📍',lat:pendingPoint.lat,lng:pendingPoint.lng,custom:true,visited:false};places.push(p);save();render();comparePlaces('parque',p.id);closeModal();e.target.reset();map.flyTo([p.lat,p.lng],17);showPlaceDetail(p)});
+    const walkingRoutes={centro:['parque','catedral','palacio','arco','merced','capuchinas','choco'],historia:['parque','catedral','sanfrancisco','santaclara','tanque','capuchinas','recoleccion'],familia:['parque','choco','nim-pot','mercado','san-sebastian','merced']};
+    const fullOrder=[
+      'pitaya','sanfrancisco','santaclara','tanque','porton','comalote','santodomingo',
+      'capuchinas','mercado','catedral','palacio','parque','choco','arco','nim-pot',
+      'merced','recoleccion','san-sebastian','cruz','hobbitenango'
+    ];
+    walkingRoutes.completa=fullOrder;
+    const routeLabels={completa:'Antigua completa',centro:'Centro clásico',historia:'Historia y ruinas',familia:'Familiar y tranquila'};
+    const palettes={
+      completa:['#dd5624','#1465d9','#a72579','#0c9965','#7148ce','#bc3c3c','#0387a3',
+        '#d88809','#395eca','#ad439e','#239443','#cf4021','#007dc1','#cf2962',
+        '#447927','#6a3aa8','#058272','#c87810','#174d94'],
+      centro:  ['#ed6518','#087ddb','#c02689','#009963','#8446d4','#dd3546'],
+      historia:['#8446d4','#ed6518','#008f88','#dd3546','#087ddb','#bd7800'],
+      familia: ['#009963','#c02689','#087ddb','#ed6518','#8446d4']
+    };
+    for(const [key,colors] of Object.entries(palettes)){
+      const bands=colors.map((c,i)=>c+' '+(100*i/colors.length)+'% '+(100*(i+1)/colors.length)+'%');
+      document.querySelector('.swatch-'+key).style.background='linear-gradient(to right,'+bands.join(',')+')';
+    }
+    const ui=id=>document.getElementById(id);
+    const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+    const tipPane=map.createPane('tourTip');
+    tipPane.style.zIndex=625;
+    tipPane.style.pointerEvents='none';
+    const stopMs=5000;
+    let tour=null;
+    function positionOf(p){return [p.lat,p.lng]}
+    const shortNames={
+      parque:'Parque Central',catedral:'Catedral',palacio:'Palacio',arco:'Arco',merced:'La Merced',
+      capuchinas:'Capuchinas',choco:'ChocoMuseo',sanfrancisco:'San Francisco',santaclara:'Santa Clara',
+      tanque:'Tanque La Unión',recoleccion:'La Recolección','nim-pot':'Nim Po’t',mercado:'El Carmen','san-sebastian':'San Sebastián'
+    };
+    const cityStops=new Set(seedPlaces.filter(p=>!p.trip && p.id!=='cruz').map(p=>p.id));
+    const byId=id=>places.find(p=>p.id===id);
+    function asLength(m){
+      if(m===0)return '0 m';
+      if(m<10)return 'menos de 10 m';
+      const rounded=Math.round(m/10)*10;
+      return rounded>=1000?(rounded/1000).toFixed(1).replace('.',',')+' km':rounded+' m';
+    }
+    function measure(a,b){
+      const meters=L.latLng(a.lat,a.lng).distanceTo(L.latLng(b.lat,b.lng));
+      if(!cityStops.has(a.id)||!cityStops.has(b.id))return {meters,walk:null};
+      // Approximate the two street directions in the old town. This does not predict crossings or closures.
+      const north=(b.lat-a.lat)*111195, east=(b.lng-a.lng)*111195*Math.cos((a.lat+b.lat)*Math.PI/360);
+      const angle=5*Math.PI/180;
+      const blocks=Math.abs(east*Math.cos(angle)+north*Math.sin(angle))+Math.abs(north*Math.cos(angle)-east*Math.sin(angle));
+      return {meters,walk:Math.round(Math.max(meters,blocks)/10)*10};
+    }
+    function directions(a,b){
+      const params=new URLSearchParams({api:'1',origin:navTarget(a),destination:navTarget(b)});
+      params.set('travelmode',a.trip||b.trip?'driving':'walking');
+      return 'https://www.google.com/maps/dir/?'+params;
+    }
+    function legType(a,b){
+      if(a.trip||b.trip)return 'Traslado';
+      if(b.id==='cruz')return 'Subida al mirador';
+      if(a.id==='cruz')return 'Bajada del mirador';
+      return 'A pie';
+    }
+    function fullItinerary(legs,total){
+      ui('fullWalk').textContent='≈ '+asLength(total);
+      const items=fullOrder.map((id,i)=>{
+        const p=byId(id),leg=legs[i-1];
+        const extra=leg&&leg.walk===null;
+        const desc=!leg?'Inicio · San Pedro el Panorama':
+          legType(leg.a,p)+' · ≈ '+asLength(leg.walk??leg.meters)+(extra?' en línea recta':'');
+        const url=leg?directions(leg.a,p):gmaps(p);
+        const nav=leg?'Indicaciones de '+leg.a.name+' a '+p.name:'Cómo llegar a '+p.name;
+        const color=i?palettes.completa[i-1]:'#173b35';
+        return '<li class="stage" data-stage="'+id+'" style="--leg:'+color+'">'+
+          '<button type="button" class="stage-action" data-stop="'+id+'"><span class="num-stop">'+(i+1)+'</span>'+
+          '<span class="stage-text">'+escapeHTML(p.name)+'<small class="'+(extra?'special':'')+'">'+desc+'</small></span></button>'+
+          '<a class="leg-go" target="_blank" rel="noopener" aria-label="'+escapeHTML(nav)+'" title="'+escapeHTML(nav)+'" href="'+escapeHTML(url)+'">↗</a></li>';
+      });
+      ui('fullStops').innerHTML=items.join('');
+      ui('fullStops').onclick=event=>{
+        const button=event.target.closest('[data-stop]');
+        if(button)showPlaceDetail(byId(button.dataset.stop));
+      };
+    }
+    function syncStages(){
+      document.querySelectorAll('[data-stage]').forEach(row=>{
+        row.classList.toggle('done',!!byId(row.dataset.stage)?.visited);
+      });
+    }
+    const distances={};
+    for(const [key,ids] of Object.entries(walkingRoutes)){
+      const legs=ids.slice(1).map((id,i)=>{
+        const a=byId(ids[i]),b=byId(id);
+        return {a,b,...measure(a,b)};
+      });
+      const total=legs.reduce((sum,x)=>sum+(x.walk??0),0);
+      distances[key]={legs,total};
+      if(key==='completa'){fullItinerary(legs,total);continue}
+      const list=document.querySelector('[data-walk-route="'+key+'"]').closest('.route-option').querySelector('.route-stops');
+      list.innerHTML='<div class="walk-total"><span>Caminata estimada</span><strong>≈ '+asLength(total)+'</strong></div>'+
+        legs.map(({a,b,walk},i)=>'<a class="walk-leg" target="_blank" rel="noopener" href="'+directions(a,b)+'" aria-label="Indicaciones de '+shortNames[a.id]+' a '+shortNames[b.id]+', unos '+asLength(walk)+'"><i style="background:'+palettes[key][i]+'"></i><span>'+shortNames[a.id]+' → '+shortNames[b.id]+'</span><b>'+asLength(walk)+'</b><span aria-hidden="true">↗</span></a>').join('');
+    }
+    function comparePlaces(a,b){
+      const from=ui('distFrom'),to=ui('distTo');
+      for(const select of [from,to]){
+        select.replaceChildren(...places.map(p=>new Option(p.name,p.id)));
+      }
+      from.value=a;
+      to.value=b;
+      refreshComparison();
+    }
+    function refreshComparison(){
+      const a=byId(ui('distFrom').value),b=byId(ui('distTo').value);
+      const result=ui('distResult'),link=ui('distLink');
+      link.hidden=a===b;
+      if(a===b){ui('distNote').textContent='';result.textContent='Elige dos lugares distintos.';return}
+      const {meters,walk}=measure(a,b);
+      result.innerHTML=(walk===null?'':'<span><strong>≈ '+asLength(walk)+'</strong> a pie por cuadras</span>')+
+        '<span><strong>≈ '+asLength(meters)+'</strong> en línea recta</span>';
+      link.href=directions(a,b);
+      ui('distNote').textContent=walk!==null?'Estimación según la orientación de las cuadras. Los accesos y desvíos pueden cambiar la distancia.':'Distancia directa entre marcadores. Consulta el trayecto en Google Maps para conocer la distancia por calles.';
+    }
+    comparePlaces('parque','arco');
+    ui('distFrom').onchange=ui('distTo').onchange=refreshComparison;
+    ui('distSwap').onclick=()=>comparePlaces(ui('distTo').value,ui('distFrom').value);
+    ui('placeDetail').addEventListener('click',ev=>{
+      const button=ev.target.closest('[data-compare]');
+      if(!button)return;
+      const id=button.dataset.compare;
+      ui('detailBack').classList.remove('open');
+      comparePlaces(id,id==='parque'?'arco':'parque');
+      ui('compareBox').open=true;
+      ui('compareBox').scrollIntoView({block:'center',behavior:reduced.matches?'instant':'smooth'});
+    });
+    function moveCamera(view){
+      tour.camera=view;
+      const options={animate:!reduced.matches,duration:view.seconds};
+      if(view.bounds){
+        const bounds=L.latLngBounds(view.bounds);
+        const zoom=Math.min(view.maxZoom,map.getBoundsZoom(bounds,false,L.point(88,104)));
+        map.flyTo(bounds.getCenter(),zoom,options);
+      }else map.flyTo(view.center,18,options);
+    }
+    function emphasize(p,color){
+      markers.forEach((marker,id)=>{
+        const active=id===p?.id;
+        marker.setZIndexOffset(active?1000:0);
+        const pin=marker.getElement()?.querySelector('.map-pin');
+        if(!pin)return;
+        pin.classList.toggle('tour-current',active);
+        if(active)pin.style.setProperty('--accent',color);
+      });
+    }
+    function caption(title,description,label,color){
+      ui('tourPanel').style.setProperty('--accent',color);
+      ui('tourLabel').textContent=routeLabels[tour.key]+' · '+label;
+      ui('tourName').textContent=title;
+      ui('tourDescription').textContent=description;
+    }
+    function highlightStop(){
+      const {index,places:stops,colors}=tour, p=stops[index];
+      const color=colors[Math.max(index-1,0)];
+      emphasize(p,color);
+      caption(p.icon+' '+p.name,p.desc||p.type,'Parada '+(index+1)+' de '+stops.length,color);
+      const {legs,total}=distances[tour.key];
+      const covered=legs.slice(0,index).reduce((sum,leg)=>sum+(leg.walk??0),0);
+      ui('tourDistance').textContent=index===0?'Ruta de ≈ '+asLength(total)+' a pie':'≈ '+asLength(covered)+' de '+asLength(total)+' a pie';
+      if(tour.key==='completa'){
+        const tag=index===0?'Inicio · Traslado al centro':index===1?'Inicio a pie':legType(stops[index-1],p);
+        ui('tourDistance').textContent=tag+' · Centro ≈ '+asLength(covered)+' de '+asLength(total);
+      }
+      moveCamera({center:positionOf(p),seconds:.95});
+      tour.phase='stop';
+    }
+    function beginLeg(){
+      const {index:i,places:stops,colors,points}=tour;
+      const next=stops[i+1],color=colors[i];
+      tour.phase='frame';
+      emphasize(null);
+
+      const {legs,total}=distances[tour.key];
+      const leg=legs[i],special=leg.walk===null;
+      const hint=next.id==='hobbitenango'?'Traslado aparte. El shuttle sale desde Antigua.':next.id==='cruz'?'Consulta el acceso al sendero.':stops[i].trip?'Traslado al casco histórico.':'Hacia la siguiente parada';
+      caption(stops[i].name+' → '+next.name,hint,'Tramo '+(i+1)+' de '+legs.length,color);
+      ui('tourDistance').textContent=special?legType(leg.a,leg.b)+' · ≈ '+asLength(leg.meters)+' en línea recta':'≈ '+asLength(leg.walk)+' a pie · Centro ≈ '+asLength(total);
+      moveCamera({bounds:[points[i],points[i+1]],maxZoom:17,seconds:.85});
+      const base={interactive:false,lineJoin:'round',lineCap:'round',smoothFactor:0,dashArray:special?'7 12':null};
+      tour.edges=[
+        L.polyline([],{...base,color:'#fff',weight:10,opacity:.95}).addTo(tour.layers),
+        L.polyline([],{...base,color,weight:6}).addTo(tour.layers)
+      ];
+      tour.dot=L.circleMarker(points[i],{pane:'tourTip',radius:7,weight:3,color:'#fff',fillColor:color,fillOpacity:1,interactive:false}).addTo(tour.layers);
+    }
+    function drawLeg(fraction){
+      const {points,index:i,edges,dot}=tour;
+      const a=points[i],b=points[i+1],t=fraction*fraction*(3-2*fraction);
+      const head=[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t];
+      edges.forEach(line=>line.setLatLngs([a,head]));
+      dot.setLatLng(head);
+      ui('tourProgress').children[i].style.transform='scaleX('+t+')';
+    }
+    function beginLap(){
+      ui('map').classList.remove('tour-overview');
+      tour.layers.clearLayers();
+      tour.index=0;
+      tour.elapsed=0;
+      ui('tourProgress').replaceChildren(...tour.colors.map((color,i)=>{
+        const bar=document.createElement('span');
+        bar.style.backgroundColor=color;
+        bar.title=tour.places[i].name+' → '+tour.places[i+1].name;
+        return bar;
+      }));
+      highlightStop();
+    }
+    function tick(now){
+      if(!tour||tour.paused)return;
+      const t=tour;
+      if(t.last!==null)t.elapsed+=Math.min(150,now-t.last);
+      t.last=now;
+      const finalStop=t.index===t.places.length-1;
+      if(finalStop){
+        if(t.elapsed>=stopMs)beginLap();
+        else if(t.elapsed>=1950&&t.phase==='stop'){
+          t.phase='overview';
+          ui('map').classList.add('tour-overview');
+          emphasize(null);
+          caption('Recorrido completo',t.places[0].name+' → '+t.places.at(-1).name,t.index+' tramos · Se repetirá','#173b35');
+          ui('tourDistance').textContent=(t.key==='completa'?'Centro a pie, sin subida ni traslados ≈ ':'Total estimado a pie ≈ ')+asLength(distances[t.key].total);
+          moveCamera({bounds:t.points,maxZoom:17,seconds:1.2});
+        }
+      }else{
+        if(t.elapsed>=1500&&t.phase==='stop')beginLeg();
+        if(t.elapsed>=2450){
+          const fraction=Math.min(1,(t.elapsed-2450)/(stopMs-2450));
+          drawLeg(reduced.matches?Number(fraction===1):fraction);
+          if(fraction===1){
+            t.layers.removeLayer(t.dot);
+            t.index++;
+            t.elapsed=0;
+            highlightStop();
+          }
+        }
+      }
+      t.frame=requestAnimationFrame(tick);
+    }
+    function pauseTour(paused=!tour?.paused){
+      if(!tour)return;
+      tour.paused=paused;
+      cancelAnimationFrame(tour.frame);
+      tour.last=null;
+      if(paused)map.stop();
+      else{
+        moveCamera({...tour.camera,seconds:.45});
+        tour.frame=requestAnimationFrame(tick);
+      }
+      const button=ui('tourPause');
+      button.textContent=paused?'▶':'⏸';
+      button.title=paused?'Reanudar recorrido':'Pausar recorrido';
+      button.setAttribute('aria-label',button.title);
+      ui('map').classList.toggle('tour-paused',paused);
+    }
+    function stopTour(){
+      if(!tour)return;
+      cancelAnimationFrame(tour.frame);
+      map.stop();
+      tour.layers.clearLayers();
+      map.removeLayer(tour.layers);
+      tour=null;
+      emphasize(null);
+      ui('map').classList.remove('tour-paused','tour-playing','tour-overview');
+      ui('tourPanel').hidden=true;
+      map.invalidateSize({pan:false});
+      markers.forEach(marker=>marker.setOpacity(1));
+    }
+    function startTour(key){
+      stopTour();
+      ui('search').value='';
+      document.querySelector('.chip[data-filter="all"]').click();
+      document.querySelector('.category-chip[data-category="all"]').click();
+      const stops=walkingRoutes[key].map(id=>places.find(p=>p.id===id));
+      tour={key,places:stops,points:stops.map(positionOf),colors:palettes[key],
+        layers:L.layerGroup().addTo(map),paused:false,last:null};
+      markers.forEach((m,id)=>m.setOpacity(walkingRoutes[key].includes(id)?1:.14));
+      ui('tourPanel').hidden=false;
+      ui('fullPlan').open=false;
+      document.querySelector('.tour-hint').textContent=key==='completa'?'Línea continua para el centro y punteada para la subida o el traslado. Trazos orientativos.':'La línea conecta los puntos. Las distancias a pie se estiman por cuadras.';
+      ui('map').classList.add('tour-playing');
+      ui('tourPause').textContent='⏸';
+      ui('tourPause').title='Pausar recorrido';
+      ui('tourPause').setAttribute('aria-label','Pausar recorrido');
+      map.invalidateSize({pan:false});
+      beginLap();
+      tour.frame=requestAnimationFrame(tick);
+      document.querySelector('.map-wrap').scrollIntoView({behavior:reduced.matches?'instant':'smooth',block:'start'});
+    }
+    document.querySelectorAll('.animate-route').forEach(button=>button.addEventListener('click',()=>startTour(button.dataset.animateRoute)));
+    ui('openFull').onclick=()=>{
+      ui('fullPlan').open=true;
+      ui('fullTour').scrollIntoView({block:'start',behavior:reduced.matches?'instant':'smooth'});
+    };
+    ui('tourPause').onclick=()=>pauseTour();
+    ui('tourStop').onclick=stopTour;
+    ui('tourDetail').onclick=()=>{if(tour)showPlaceDetail(tour.places[tour.index])};
+    document.addEventListener('visibilitychange',()=>{if(tour)tour.last=null});
+    map.on('dragstart',()=>{if(tour&&!tour.paused)pauseTour(true)});
+    document.querySelectorAll('.category-chip,.chip,#fit,#locate,#addPlace').forEach(b=>b.addEventListener('click',stopTour,true));
+    ui('search').addEventListener('input',stopTour,true);
+    document.querySelectorAll('[data-walk-route]').forEach(link=>{const routePlaces=walkingRoutes[link.dataset.walkRoute].map(id=>places.find(p=>p.id===id)).filter(Boolean);const origin=routePlaces[0],destination=routePlaces.at(-1),waypoints=routePlaces.slice(1,-1).map(p=>`${p.lat},${p.lng}`).join('|');const params=new URLSearchParams({api:'1',origin:`${origin.lat},${origin.lng}`,destination:`${destination.lat},${destination.lng}`,travelmode:'walking'});if(waypoints)params.set('waypoints',waypoints);link.href=`https://www.google.com/maps/dir/?${params.toString()}`;});
+    render();map.fitBounds(L.latLngBounds(places.filter(p=>!p.trip).map(p=>[p.lat,p.lng])),{padding:[55,55]});
+  </script>
+</body>
+</html>
