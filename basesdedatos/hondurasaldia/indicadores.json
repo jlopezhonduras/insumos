@@ -1,52 +1,52 @@
 {
-    "updatedAt": "2026-12-27T12:06:02+00:00",
-    "sourcesSucceeded": 4,
+    "updatedAt": "2026-12-28T12:04:22+00:00",
+    "sourcesSucceeded": 5,
     "items": [
         {
             "id": "euro",
             "label": "Euro de referencia",
-            "value": "L 28.7074",
+            "value": "L 28.6952",
             "date": "2026-12-24",
             "until": "2026-12-31T23:59:59-06:00",
-            "source": "BCH 2026-12-24 · BCE 2026-12-24",
+            "source": "BCH 2026-12-28 · BCE 2026-12-24",
             "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
             "category": "moneda"
         },
         {
             "id": "regular",
             "label": "Regular TGU",
-            "value": "L 115.05/gal",
-            "date": "2026-12-21",
-            "until": "2026-12-28T05:59:59-06:00",
+            "value": "L 115.68/gal",
+            "date": "2026-12-28",
+            "until": "2027-01-04T05:59:59-06:00",
             "source": "Secretaría de Energía (SEN)",
-            "url": "https://pbs.twimg.com/media/HZ6fgprWwAAAkjO.jpg"
+            "url": "https://pbs.twimg.com/media/Haei8r0W4AAwRV0.jpg"
         },
         {
             "id": "diesel",
             "label": "Diésel TGU",
-            "value": "L 128.59/gal",
-            "date": "2026-12-21",
-            "until": "2026-12-28T05:59:59-06:00",
+            "value": "L 123.42/gal",
+            "date": "2026-12-28",
+            "until": "2027-01-04T05:59:59-06:00",
             "source": "Secretaría de Energía (SEN)",
-            "url": "https://pbs.twimg.com/media/HZ6fgprWwAAAkjO.jpg"
+            "url": "https://pbs.twimg.com/media/Haei8r0W4AAwRV0.jpg"
         },
         {
             "id": "kerosene",
             "label": "Kerosene TGU",
-            "value": "L 112.90/gal",
-            "date": "2026-12-21",
-            "until": "2026-12-28T05:59:59-06:00",
+            "value": "L 108.82/gal",
+            "date": "2026-12-28",
+            "until": "2027-01-04T05:59:59-06:00",
             "source": "Secretaría de Energía (SEN)",
-            "url": "https://pbs.twimg.com/media/HZ6fgprWwAAAkjO.jpg"
+            "url": "https://pbs.twimg.com/media/Haei8r0W4AAwRV0.jpg"
         },
         {
             "id": "glp",
             "label": "GLP vehicular TGU",
-            "value": "L 58.25/gal",
-            "date": "2026-12-21",
-            "until": "2026-12-28T05:59:59-06:00",
+            "value": "L 58.17/gal",
+            "date": "2026-12-28",
+            "until": "2027-01-04T05:59:59-06:00",
             "source": "Secretaría de Energía (SEN)",
-            "url": "https://pbs.twimg.com/media/HZ6fgprWwAAAkjO.jpg"
+            "url": "https://pbs.twimg.com/media/Haei8r0W4AAwRV0.jpg"
         },
         {
             "id": "inflacion",
@@ -63,23 +63,23 @@
         {
             "id": "dolar",
             "label": "Dólar BCH",
-            "value": "L 26.8419 compra · L 26.9761 venta",
-            "date": "2026-12-24",
-            "until": "2026-12-31T23:59:59-06:00",
+            "value": "L 26.8305 compra · L 26.9647 venta",
+            "date": "2026-12-28",
+            "until": "2027-01-04T23:59:59-06:00",
             "source": "BCH · promedio diario",
             "url": "https://www.bch.hn/estadisticas-y-publicaciones-economicas/tipo-de-cambio-nominal",
             "category": "moneda",
-            "buy": 26.8419,
-            "sell": 26.9761
+            "buy": 26.8305,
+            "sell": 26.9647
         },
         {
             "id": "super",
             "label": "Súper TGU",
-            "value": "L 128.91/gal",
-            "date": "2026-12-21",
-            "until": "2026-12-28T05:59:59-06:00",
+            "value": "L 129.43/gal",
+            "date": "2026-12-28",
+            "until": "2027-01-04T05:59:59-06:00",
             "source": "Secretaría de Energía (SEN)",
-            "url": "https://pbs.twimg.com/media/HZ6fgprWwAAAkjO.jpg"
+            "url": "https://pbs.twimg.com/media/Haei8r0W4AAwRV0.jpg"
         }
     ]
 }
